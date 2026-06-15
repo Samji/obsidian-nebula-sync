@@ -1,11 +1,17 @@
 {
   "settings": {
-    "migrated": 4,
+    "migrated": 6,
     "iconPacksPath": ".obsidian/plugins/obsidian-icon-folder/icons",
     "fontSize": 16,
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "LiStickyNote",
+      "LiArchive",
+      "LiTarget",
+      "LiCalendar",
+      "LiGlobe",
+      "LiPlus",
       "〰",
       "LiStopCircle",
       "LiWaves",
@@ -14,11 +20,7 @@
       "🏜",
       "🎒",
       "💤",
-      "🔥",
-      "🍲",
-      "🌕",
-      "♻",
-      "🚀"
+      "🔥"
     ],
     "recentlyUsedIconsSize": 15,
     "rules": [],
@@ -28,17 +30,27 @@
       "bottom": 0,
       "left": 0
     },
-    "iconInTabsEnabled": false,
+    "iconInTabsEnabled": true,
     "iconInTitleEnabled": false,
     "iconInFrontmatterEnabled": false,
-    "iconsBackgroundCheckEnabled": false,
+    "iconsBackgroundCheckEnabled": true,
     "iconsInNotesEnabled": true,
     "iconsInLinksEnabled": true,
     "iconIdentifier": ":",
-    "debugMode": false
+    "debugMode": false,
+    "iconInTitlePosition": "above",
+    "iconInFrontmatterFieldName": "icon",
+    "iconColorInFrontmatterFieldName": "iconColor",
+    "lucideIconPackType": "native",
+    "useInternalPlugins": false
   },
   "Efforts/Ongoing": "♻",
   "Efforts/On": "🔥",
   "Efforts/Simmering": "〰",
-  "Efforts/Sleeping": "💤"
+  "Efforts/Sleeping": "💤",
+  "+": "LiStickyNote",
+  "Atlas": "LiGlobe",
+  "Calendar": "LiCalendar",
+  "Efforts": "LiTarget",
+  "x": "LiArchive"
 }

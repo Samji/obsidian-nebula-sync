@@ -43,7 +43,7 @@
             }
           },
           {
-            "id": "ce2638c8e01bd4e1",
+            "id": "e77751b54fb01b88",
             "type": "leaf",
             "pane-relief:history-v1": {
               "pos": 0,
@@ -51,25 +51,13 @@
                 {
                   "state": "{}",
                   "eState": "{}"
-                },
-                {
-                  "title": "2026-06-14",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Calendar/2026-06-14.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"2026-06-14\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":18,\"ch\":145},\"to\":{\"line\":18,\"ch\":145}}}"
-                },
-                {
-                  "title": "Graph view",
-                  "icon": "lucide-git-fork",
-                  "state": "{\"type\":\"graph\",\"state\":{},\"icon\":\"lucide-git-fork\",\"title\":\"Graph view\"}",
-                  "eState": "{}"
                 }
               ]
             },
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
+                "file": "x/+ About x.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -84,7 +72,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Home"
+              "title": "+ About x"
             }
           }
         ],
@@ -315,7 +303,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Home.md",
+                "file": "x/+ About x.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -325,7 +313,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Home"
+              "title": "Backlinks for + About x"
             }
           },
           {
@@ -376,14 +364,27 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "ce2638c8e01bd4e1",
+  "active": "e77751b54fb01b88",
   "lastOpenFiles": [
-    "Calendar/2026-06-14.md",
-    "x/Excalidraw/excalibrain.md",
     "Home.md",
+    "+/Untitled.md",
+    "+/2026 06 12 - A better way to structure my notes.md",
+    "+/2026 06 12 - MOOP Inheritance.md",
+    "Calendar/2026-06-15.md",
+    "Calendar/2026-06-14.md",
+    "x/Images/robert-mccall-space-ship-launch-narrower.png",
+    "x/Images/robert-mccall-space-ship-launch-narrow.jpg",
+    "x/Images/robert-mccall-space-ship-launch-mid.jpg",
+    "x/Images/robert-mccall-black-hole-concept-art-bottom.jpg",
+    "x/Images/robert-mccall-black-hole-concept-art copy.jpg",
+    "x/Images/robert-mccall-A_Decade_of_Achievement_narrow.png",
+    "x/Images/McCall-pen-sketch-narrow.jpg",
+    "x/Images/mckie-ship-and-sea-mid-narrow-.jpg",
+    "x/Images/mckie-ship-and-sea-mid-narrow.jpg",
+    "x/Images/pale-blue-dot-banner.jpg",
+    "x/Excalidraw/excalibrain.md",
     "x/Templates/Nick Milo's Custom Callouts.md",
     "Atlas/Dots/Things/ACE Folder Framework.md",
-    "+/Untitled.md",
     "Ideaverse Map.md",
     "Atlas/Maps/Thinking Map.md",
     "Atlas/Maps/Library.md",
@@ -401,28 +402,15 @@
     "Atlas/Dots/Sources/Writing Original Works.md",
     "Atlas/Dots/Sources/Ideaverse Pro.md",
     "Atlas/Maps/Songs.md",
-    "Atlas/Maps/Relate.md",
-    "Atlas/Maps/Psychology MOC (kit).md",
-    "Atlas/Maps/Plan and Review.md",
     "Atlas/Dots/Statements",
     "Efforts/Notes/My Videos",
-    "x/Images/lyt-kit-example-cooling-pad-.png",
-    "Atlas/Utilities/Images/lyt-kit-example-cooling-pad-.jpg",
     "Calendar/Notes/Past Years",
     "Calendar/Logs",
     "Calendar/Notes",
-    "x/Images/mckie-ship-and-sea-mid-narrow-.jpg",
-    "Atlas/Utilities/Images/mckie-ship-and-sea-mid-narrower.jpg",
-    "x/Images/robert-mccall-space-ship-launch-narrower.png",
     "Atlas/Dots/X",
     "Atlas/Dots/X",
     "Atlas/Dots/People",
     "Atlas/Dots",
-    "x/Images/whelan-space-station-1978-mod.jpg",
-    "x/Images/flight-school-hotkey-wide.jpg",
-    "x/Images/McCall-pen-sketch-narrow.jpg",
-    "x/Images/whelan-the-wave-1994.jpg",
-    "x/Images/robert-mccall-black-hole-concept-art-bottom.jpg",
     "Atlas/Sources/+/Tweets (Readwise)",
     "Atlas/Utilities/Canvases/2023-03-20 - Review, Brain Dump, Imagine, Prioritize.canvas",
     "Atlas/Utilities/Canvases/LYT W10 Calendar Canvas.canvas",
