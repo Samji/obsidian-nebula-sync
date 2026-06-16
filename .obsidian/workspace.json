@@ -283,7 +283,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -367,7 +367,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "+/Dry Code.md",
+                "file": "Calendar/2026-06-16.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -395,7 +395,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Graph of Dry Code"
+              "title": "Graph of 2026-06-16"
             }
           }
         ]
@@ -564,7 +564,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "+/Dry Code.md",
+                "file": "Calendar/2026-06-16.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -574,7 +574,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Dry Code"
+              "title": "Backlinks for 2026-06-16"
             }
           },
           {
@@ -625,10 +625,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "dda4e4ffa148d2df",
+  "active": "6af644076edba12c",
   "lastOpenFiles": [
-    "+/Object Oriented Programming.md",
+    "x/Images/Pasted image 20260616204517.png",
     "+/Dry Code.md",
+    "+/Object Oriented Programming.md",
     "+/Dandified YUM.md",
     "+/YUM (Yellowdog Updater, Modified).md",
     "Calendar/2026-06-16.md",
@@ -665,7 +666,6 @@
     "x/Templates/Nick Milo's Custom Callouts.md",
     "Atlas/Dots/Things/ACE Folder Framework.md",
     "Atlas/Maps/Thinking Map.md",
-    "Atlas/Maps/Library.md",
     "Atlas/Dots/Statements",
     "Efforts/Notes/My Videos",
     "Calendar/Notes/Past Years",
