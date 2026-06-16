@@ -6,6 +6,10 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "LiArmchair",
+      "LiAlignStartVertical",
+      "LiArrowUp",
+      "LiMapPin",
       "LiStickyNote",
       "LiArchive",
       "LiTarget",
@@ -16,11 +20,7 @@
       "LiStopCircle",
       "LiWaves",
       "🌊",
-      "🫧",
-      "🏜",
-      "🎒",
-      "💤",
-      "🔥"
+      "🫧"
     ],
     "recentlyUsedIconsSize": 15,
     "rules": [],
@@ -52,5 +52,7 @@
   "Atlas": "LiGlobe",
   "Calendar": "LiCalendar",
   "Efforts": "LiTarget",
-  "x": "LiArchive"
+  "x": "LiArchive",
+  "Maps": "LiMapPin",
+  "Sessions": "LiArmchair"
 }

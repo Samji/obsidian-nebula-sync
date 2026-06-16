@@ -1,0 +1,3 @@
+Yum Utilities (often installed as the `yum-utils` package) are a collection of advanced command-line tools and plugins that extend the functionality of the classic YUM (Yellowdog Updater, Modified) package manager on RPM-based Linux distributions like Red Hat Enterprise Linux (RHEL), CentOS, and Fedora.
+
+Only needed for backwards compatibility for software like Docker which tells users to use yum-utils and underlying old software that still depend on it

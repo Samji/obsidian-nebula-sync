@@ -1,0 +1,6 @@
+- **Key Concept:** The legacy package manager for RPM-based Linux systems.
+- **Status:** Deprecated / Obsolete.
+- **The "So What?" Rule:** If a guide says `yum install`, swap it to `dnf install`. 
+- **Links to Include:**
+    - [[Dandified YUM]] (The modern engine that completely replaces it).
+    - [[yum-utils]] (The advanced administrative toolkit built _for_ YUM).
