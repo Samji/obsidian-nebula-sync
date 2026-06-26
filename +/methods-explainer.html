@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Python Methods — Interactive Explainer</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --bg-secondary: #f5f5f3;
+    --text: #1a1a18;
+    --text-secondary: #5f5e5a;
+    --text-tertiary: #888780;
+    --border: rgba(0,0,0,0.12);
+    --border-secondary: rgba(0,0,0,0.22);
+    --highlight-bg: #CECBF6;
+    --highlight-text: #26215C;
+    --highlight-border: #AFA9EC;
+    --accent-bar: #AFA9EC;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --font-mono: 'Fira Code', 'Cascadia Code', 'Consolas', monospace;
+    --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1e1e1c;
+      --bg-secondary: #2a2a28;
+      --text: #e8e6e0;
+      --text-secondary: #b4b2a9;
+      --text-tertiary: #6e6d68;
+      --border: rgba(255,255,255,0.1);
+      --border-secondary: rgba(255,255,255,0.2);
+      --highlight-bg: #3C3489;
+      --highlight-text: #CECBF6;
+      --highlight-border: #534AB7;
+      --accent-bar: #534AB7;
+    }
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: var(--font-sans);
+    background: var(--bg);
+    color: var(--text);
+    padding: 1.5rem;
+    line-height: 1.6;
+  }
+
+  h1 {
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 4px;
+  }
+
+  .subtitle {
+    font-size: 13px;
+    color: var(--text-tertiary);
+    margin-bottom: 1.5rem;
+  }
+
+  .hint {
+    font-size: 12px;
+    color: var(--text-tertiary);
+    font-style: italic;
+    margin-bottom: 1rem;
+  }
+
+  .pills-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 1rem;
+  }
+
+  .concept-pill {
+    display: inline-block;
+    padding: 3px 12px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    border: 1.5px solid var(--border-secondary);
+    background: var(--bg-secondary);
+    color: var(--text);
+    transition: all 0.15s ease;
+    user-select: none;
+  }
+
+  .concept-pill:hover,
+  .concept-pill.active {
+    background: var(--highlight-bg);
+    color: var(--highlight-text);
+    border-color: var(--highlight-border);
+  }
+
+  .definition-block {
+    font-size: 13px;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    border-left: 3px solid var(--accent-bar);
+    padding: 8px 12px;
+    border-radius: 0 var(--radius-md) var(--radius-md) 0;
+    background: var(--bg-secondary);
+    margin-bottom: 1.5rem;
+    min-height: 38px;
+    transition: opacity 0.2s;
+  }
+
+  .section-label {
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-tertiary);
+    margin-bottom: 8px;
+  }
+
+  .code-block {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    line-height: 1.9;
+    background: var(--bg-secondary);
+    border: 0.5px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 1rem 1.25rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .code-token {
+    transition: opacity 0.2s ease, background 0.2s ease;
+    border-radius: 3px;
+    padding: 0 2px;
+  }
+
+  .dimmed { opacity: 0.15; }
+
+  .highlighted {
+    background: var(--highlight-bg);
+    color: var(--highlight-text);
+    opacity: 1;
+    border-radius: 3px;
+    padding: 1px 4px;
+  }
+</style>
+</head>
+<body>
+
+<h1>Methods</h1>
+<p class="subtitle">boot.dev — Object Oriented Programming</p>
+
+<p class="hint">Hover a concept to see it highlighted in the code</p>
+
+<div class="pills-row">
+  <span class="concept-pill" data-concept="tied-to-class">tied to a class</span>
+  <span class="concept-pill" data-concept="access-props">access to properties</span>
+  <span class="concept-pill" data-concept="defined-within">defined within class</span>
+  <span class="concept-pill" data-concept="dot-notation">dot notation</span>
+  <span class="concept-pill" data-concept="mutate">mutate properties</span>
+  <span class="concept-pill" data-concept="getter">getter — returns value</span>
+</div>
+
+<div id="definition" class="definition-block" style="opacity:0.4;">← hover a concept above</div>
+
+<p class="section-label">Basic method example</p>
+<div class="code-block">
+  <div><span class="code-token" data-group="tied-to-class defined-within">class Soldier:</span></div>
+  <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-token" data-group="access-props">health: int = 5</span></div>
+  <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-token" data-group="tied-to-class defined-within">def take_damage(self, damage: int) -&gt; None:</span></div>
+  <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-token" data-group="access-props mutate">self.health -= damage</span></div>
+</div>
+
+<div class="code-block">
+  <div><span class="code-token" data-group="tied-to-class">soldier_one = Soldier()</span></div>
+  <div><span class="code-token" data-group="dot-notation mutate">soldier_one.take_damage(2)</span></div>
+</div>
+
+<p class="section-label">Getter method example</p>
+<div class="code-block">
+  <div><span class="code-token" data-group="tied-to-class defined-within">class Soldier:</span></div>
+  <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-token" data-group="access-props">armor: int = 2</span></div>
+  <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-token" data-group="access-props">num_weapons: int = 2</span></div>
+  <div>&nbsp;</div>
+  <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-token" data-group="tied-to-class defined-within getter">def get_speed(self) -&gt; int:</span></div>
+  <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-token" data-group="getter">speed = 10</span></div>
+  <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-token" data-group="access-props getter">speed -= self.armor</span></div>
+  <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-token" data-group="access-props getter">speed -= self.num_weapons</span></div>
+  <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-token" data-group="getter">return speed</span></div>
+</div>
+
+<div class="code-block">
+  <div><span class="code-token" data-group="tied-to-class">soldier_one = Soldier()</span></div>
+  <div><span class="code-token" data-group="dot-notation getter">print(soldier_one.get_speed())</span></div>
+  <div style="color: var(--text-tertiary);"># prints "6"</div>
+</div>
+
+<script>
+const defs = {
+  "tied-to-class": "A method belongs to a class — it only exists as part of one. You can't call <code>take_damage()</code> in isolation; it lives on <code>Soldier</code>.",
+  "access-props": "<code>self.health</code>, <code>self.armor</code> — via <code>self</code>, a method can read and write any property the object holds.",
+  "defined-within": "The <code>def</code> sits inside the class block, indented under it. That indentation is what makes it a method, not a standalone function.",
+  "dot-notation": "<code>soldier_one.take_damage(2)</code> — you call a method by writing the object, a dot, then the method name. The object before the dot is passed in as <code>self</code>.",
+  "mutate": "Instead of returning a new value, this method updates <code>self.health</code> directly. The object changes in place — no return needed.",
+  "getter": "<code>get_speed()</code> calculates a value from the object's properties and returns it. It doesn't change anything — it just reads and computes."
+};
+
+let active = null;
+const pills = document.querySelectorAll('.concept-pill');
+const tokens = document.querySelectorAll('.code-token');
+const defBox = document.getElementById('definition');
+
+function activate(concept) {
+  active = concept;
+  pills.forEach(p => p.classList.toggle('active', p.dataset.concept === concept));
+  tokens.forEach(t => {
+    const groups = (t.dataset.group || '').split(' ');
+    if (groups.includes(concept)) {
+      t.classList.add('highlighted');
+      t.classList.remove('dimmed');
+    } else {
+      t.classList.add('dimmed');
+      t.classList.remove('highlighted');
+    }
+  });
+  defBox.innerHTML = defs[concept] || '';
+  defBox.style.opacity = '1';
+}
+
+function deactivate() {
+  active = null;
+  pills.forEach(p => p.classList.remove('active'));
+  tokens.forEach(t => { t.classList.remove('highlighted', 'dimmed'); });
+  defBox.innerHTML = '← hover a concept above';
+  defBox.style.opacity = '0.4';
+}
+
+pills.forEach(pill => {
+  pill.addEventListener('mouseenter', () => activate(pill.dataset.concept));
+  pill.addEventListener('mouseleave', deactivate);
+  pill.addEventListener('click', () => {
+    if (active === pill.dataset.concept) { deactivate(); } else { activate(pill.dataset.concept); }
+  });
+});
+</script>
+</body>
+</html>

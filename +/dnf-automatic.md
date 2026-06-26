@@ -4,7 +4,7 @@ I am waiting to see if it sends me an email tonight
 can i just run it off now as a test?
 
 SANDBOX: Installed
-LiveServer: Not Installed
+LiveServer: Installed
 
 # Installation
 ```bash

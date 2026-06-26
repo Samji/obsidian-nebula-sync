@@ -43,7 +43,7 @@
             }
           },
           {
-            "id": "6af644076edba12c",
+            "id": "6f6880e941800c5b",
             "type": "leaf",
             "pane-relief:history-v1": {
               "pos": 0,
@@ -53,23 +53,23 @@
                   "eState": "{}"
                 },
                 {
-                  "title": "Object Oriented Programming",
+                  "title": "2026-06-22",
                   "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/Object Oriented Programming.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Object Oriented Programming\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":3,\"ch\":47},\"to\":{\"line\":3,\"ch\":47}},\"scroll\":0}"
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Calendar/2026-06-22.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"2026-06-22\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":6,\"ch\":126},\"to\":{\"line\":6,\"ch\":126}}}"
                 },
                 {
-                  "title": "2026 06 12 - A better way to structure my notes",
+                  "title": "2026-06-18",
                   "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Sessions/2026 06 12 - A better way to structure my notes.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"2026 06 12 - A better way to structure my notes\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":50,\"ch\":2},\"to\":{\"line\":50,\"ch\":2}},\"scroll\":41.856119791666664}"
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Calendar/2026-06-18.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"2026-06-18\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":3,\"ch\":18},\"to\":{\"line\":3,\"ch\":18}}}"
                 }
               ]
             },
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Calendar/2026-06-16.md",
+                "file": "Calendar/2026-06-25.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -84,73 +84,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "2026-06-16"
-            }
-          },
-          {
-            "id": "fd1f7811dbe4ebb0",
-            "type": "leaf",
-            "pane-relief:history-v1": {
-              "pos": 0,
-              "stack": [
-                {
-                  "state": "{}",
-                  "eState": "{}"
-                }
-              ]
-            },
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "+/YUM (Yellowdog Updater, Modified).md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "YUM (Yellowdog Updater, Modified)"
-            }
-          },
-          {
-            "id": "db685af593d16d72",
-            "type": "leaf",
-            "pane-relief:history-v1": {
-              "pos": 0,
-              "stack": [
-                {
-                  "state": "{}",
-                  "eState": "{}"
-                }
-              ]
-            },
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "+/Dandified YUM.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Dandified YUM"
+              "title": "2026-06-25"
             }
           },
           {
@@ -162,6 +96,36 @@
                 {
                   "state": "{}",
                   "eState": "{}"
+                },
+                {
+                  "title": "Object",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/Object.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Object\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "Method",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/Method.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Method\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":6,\"ch\":72},\"to\":{\"line\":6,\"ch\":72}},\"scroll\":0}"
+                },
+                {
+                  "title": "Object",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/Object.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Object\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":18,\"ch\":0},\"to\":{\"line\":18,\"ch\":0}}}"
+                },
+                {
+                  "title": "Object Oriented Programming",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/Object Oriented Programming.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Object Oriented Programming\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":4,\"ch\":0},\"to\":{\"line\":4,\"ch\":0}}}"
+                },
+                {
+                  "title": "Dry Code",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/Dry Code.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Dry Code\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":4,\"ch\":0},\"to\":{\"line\":4,\"ch\":0}}}"
                 },
                 {
                   "title": "Object Oriented Programming",
@@ -186,7 +150,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "+/Dry Code.md",
+                "file": "+/Class.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -201,19 +165,97 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Dry Code"
+              "title": "Class"
             }
           },
           {
-            "id": "15c19a92044567fa",
+            "id": "dc54adb653eebdf3",
+            "type": "leaf",
+            "pane-relief:history-v1": {
+              "pos": 0,
+              "stack": [
+                {
+                  "state": "{}",
+                  "eState": "{}"
+                }
+              ]
+            },
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "+/Polymorphism.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Polymorphism"
+            }
+          },
+          {
+            "id": "b180552eb13af6af",
+            "type": "leaf",
+            "pane-relief:history-v1": {
+              "pos": 0,
+              "stack": [
+                {
+                  "state": "{}",
+                  "eState": "{}"
+                },
+                {
+                  "title": "2026 06 16 - Webserver Updates",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/2026 06 16 - Webserver Updates.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"2026 06 16 - Webserver Updates\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":47,\"ch\":29},\"to\":{\"line\":47,\"ch\":29}},\"scroll\":21.029296875}"
+                },
+                {
+                  "title": "Python",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/Python.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Python\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":11,\"ch\":33},\"to\":{\"line\":11,\"ch\":33}}}"
+                }
+              ]
+            },
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "+/dnf-automatic.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "dnf-automatic"
+            }
+          },
+          {
+            "id": "176970aa413db613",
             "type": "leaf",
             "pane-relief:history-v1": {
               "pos": 1,
               "stack": [
                 {
-                  "title": "yum-utils",
+                  "title": "dnf-automatic",
                   "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/yum-utils.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"yum-utils\"}",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/dnf-automatic.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"dnf-automatic\"}",
                   "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}},\"scroll\":0}"
                 },
                 {
@@ -221,10 +263,10 @@
                   "eState": "{}"
                 },
                 {
-                  "title": "dnf-automatic",
+                  "title": "Money",
                   "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/dnf-automatic.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"dnf-automatic\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}},\"scroll\":0}"
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/Money.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Money\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":10,\"ch\":41},\"to\":{\"line\":10,\"ch\":41}}}"
                 }
               ]
             },
@@ -248,42 +290,9 @@
               "icon": "lucide-file",
               "title": "2026 06 16 - Webserver Updates"
             }
-          },
-          {
-            "id": "10c1f43765fb827f",
-            "type": "leaf",
-            "pane-relief:history-v1": {
-              "pos": 0,
-              "stack": [
-                {
-                  "state": "{}",
-                  "eState": "{}"
-                }
-              ]
-            },
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "+/yum-utils.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "yum-utils"
-            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -367,7 +376,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Calendar/2026-06-16.md",
+                "file": "+/Polymorphism.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -390,12 +399,12 @@
                   "repelStrength": 10,
                   "linkStrength": 1,
                   "linkDistance": 250,
-                  "scale": 1.1173950358654106,
+                  "scale": 0.7046628712544053,
                   "close": true
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Graph of 2026-06-16"
+              "title": "Graph of Polymorphism"
             }
           }
         ]
@@ -428,10 +437,10 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "+/Dry Code.md"
+                "file": "+/Polymorphism.md"
               },
               "icon": "lucide-info",
-              "title": "File properties for Dry Code"
+              "title": "File properties for Polymorphism"
             }
           },
           {
@@ -564,7 +573,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Calendar/2026-06-16.md",
+                "file": "+/Polymorphism.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -574,7 +583,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for 2026-06-16"
+              "title": "Backlinks for Polymorphism"
             }
           },
           {
@@ -625,54 +634,54 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "6af644076edba12c",
+  "active": "dda4e4ffa148d2df",
   "lastOpenFiles": [
-    "x/Images/Pasted image 20260616204517.png",
-    "+/Dry Code.md",
-    "+/Object Oriented Programming.md",
-    "+/Dandified YUM.md",
-    "+/YUM (Yellowdog Updater, Modified).md",
-    "Calendar/2026-06-16.md",
+    "+/Polymorphism.md",
+    "+/Class.md",
+    "+/Inheritance.md",
+    "+/Object.md",
     "+/2026 06 16 - Webserver Updates.md",
-    "+/yum-utils.md",
-    "x/Images/Pasted image 20260616130819.png",
     "+/dnf-automatic.md",
-    "Home.md",
-    "Calendar/2026-06-15.md",
-    "Sessions/2026 06 12 - A better way to structure my notes.md",
-    "Maps/Relate.md",
-    "Maps/Calendar.md",
-    "Maps/Sessions.md",
-    "Maps/Add.md",
-    "Sessions",
-    "Ideaverse Lite - Release Notes.md",
-    "Ideaverse Map.md",
+    "+/Money.md",
+    "Calendar/2026-06-25.md",
+    "Calendar/2026-06-22.md",
+    "Calendar/2026-06-24.md",
+    "+/Method.md",
+    "+/Object Oriented Programming.md",
+    "+/Dry Code.md",
+    "AIOS/History/Dossier - Sam Benson.md",
+    "me.md",
+    "AIOS/Skills",
+    "AIOS/Maps",
+    "AIOS/History",
+    "AIOS",
+    "CLAUDE.md",
+    "x/HTML/methods-explainer.html",
+    "x/HTML",
+    "x/untitled folder",
+    "+/method test.md",
+    "methods-explainer.html",
+    "+/methods-explainer.html",
+    "x/Html Templates/methods-explainer.html",
+    "+/check-restarts script.md",
+    "+/msmtp.md",
+    "Efforts/On/Webservers.md",
+    "+/Python.md",
+    "Calendar/2026-06-18.md",
+    "+/Python Variable Types.md",
+    "x/Images/Pasted image 20260618135351.png",
+    "+/Dandified YUM.md",
+    "+/s-nail.md",
+    "+/sendmail.md",
+    "x/Images/Pasted image 20260616204517.png",
+    "x/Images/Pasted image 20260616130819.png",
     "x/Images/Pasted image 20260615184348.png",
-    "Atlas/Utilities/Images",
-    "Atlas/Utilities",
-    "Maps/Views.md",
-    "x/+ About x.md",
-    "+/2026 06 12 - MOOP Inheritance.md",
-    "Calendar/2026-06-14.md",
     "x/Images/robert-mccall-space-ship-launch-narrower.png",
     "x/Images/robert-mccall-space-ship-launch-narrow.jpg",
     "x/Images/robert-mccall-space-ship-launch-mid.jpg",
     "x/Images/robert-mccall-black-hole-concept-art-bottom.jpg",
     "x/Images/robert-mccall-black-hole-concept-art copy.jpg",
     "x/Images/robert-mccall-A_Decade_of_Achievement_narrow.png",
-    "x/Images/McCall-pen-sketch-narrow.jpg",
-    "x/Images/mckie-ship-and-sea-mid-narrow-.jpg",
-    "x/Excalidraw/excalibrain.md",
-    "x/Templates/Nick Milo's Custom Callouts.md",
-    "Atlas/Dots/Things/ACE Folder Framework.md",
-    "Atlas/Maps/Thinking Map.md",
-    "Atlas/Dots/Statements",
-    "Efforts/Notes/My Videos",
-    "Calendar/Notes/Past Years",
-    "Calendar/Logs",
-    "Calendar/Notes",
-    "Atlas/Dots/X",
-    "Atlas/Dots/X",
     "Atlas/Utilities/Canvases/2023-03-20 - Review, Brain Dump, Imagine, Prioritize.canvas",
     "Atlas/Utilities/Canvases/LYT W10 Calendar Canvas.canvas",
     "Atlas/Utilities/Canvases/LYT Ship Dashboard.canvas",
