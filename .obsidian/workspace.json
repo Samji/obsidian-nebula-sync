@@ -98,6 +98,18 @@
                   "eState": "{}"
                 },
                 {
+                  "title": "Method",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/Method.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Method\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "Class",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/Class.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Class\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":12,\"ch\":16},\"to\":{\"line\":12,\"ch\":16}}}"
+                },
+                {
                   "title": "Object",
                   "icon": "lucide-file",
                   "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/Object.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Object\"}",
@@ -150,7 +162,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "+/Class.md",
+                "file": "Calendar/2026-06-29.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -165,7 +177,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Class"
+              "title": "2026-06-29"
             }
           },
           {
@@ -292,7 +304,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -376,7 +388,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "+/Polymorphism.md",
+                "file": "Calendar/2026-06-29.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -404,7 +416,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Graph of Polymorphism"
+              "title": "Graph of 2026-06-29"
             }
           }
         ]
@@ -437,10 +449,10 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "+/Polymorphism.md"
+                "file": "+/Method.md"
               },
               "icon": "lucide-info",
-              "title": "File properties for Polymorphism"
+              "title": "File properties for Method"
             }
           },
           {
@@ -478,7 +490,9 @@
               "type": "tag",
               "state": {
                 "sortOrder": "alphabetical",
-                "useHierarchy": true
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-tags",
               "title": "Tags"
@@ -499,13 +513,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Home.md",
+                "file": "+/Method.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Home"
+              "title": "Outline of Method"
             }
           },
           {
@@ -573,7 +587,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "+/Polymorphism.md",
+                "file": "Calendar/2026-06-29.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -583,7 +597,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Polymorphism"
+              "title": "Backlinks for 2026-06-29"
             }
           },
           {
@@ -612,7 +626,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 252.5
+    "width": 267
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -636,9 +650,11 @@
   },
   "active": "dda4e4ffa148d2df",
   "lastOpenFiles": [
-    "+/Polymorphism.md",
+    "+/Method.md",
+    "Calendar/2026-06-29.md",
     "+/Class.md",
     "+/Inheritance.md",
+    "+/Polymorphism.md",
     "+/Object.md",
     "+/2026 06 16 - Webserver Updates.md",
     "+/dnf-automatic.md",
@@ -646,7 +662,6 @@
     "Calendar/2026-06-25.md",
     "Calendar/2026-06-22.md",
     "Calendar/2026-06-24.md",
-    "+/Method.md",
     "+/Object Oriented Programming.md",
     "+/Dry Code.md",
     "AIOS/History/Dossier - Sam Benson.md",
@@ -672,7 +687,6 @@
     "x/Images/Pasted image 20260618135351.png",
     "+/Dandified YUM.md",
     "+/s-nail.md",
-    "+/sendmail.md",
     "x/Images/Pasted image 20260616204517.png",
     "x/Images/Pasted image 20260616130819.png",
     "x/Images/Pasted image 20260615184348.png",
