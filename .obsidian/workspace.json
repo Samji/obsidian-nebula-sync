@@ -88,7 +88,7 @@
             }
           },
           {
-            "id": "0ce4427907bde26c",
+            "id": "f0370e5e45ecfa20",
             "type": "leaf",
             "pane-relief:history-v1": {
               "pos": 0,
@@ -102,7 +102,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "+/Idleon Tower Defence.md",
+                "file": "+/Python Dictionaries.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -117,11 +117,11 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Idleon Tower Defence"
+              "title": "Python Dictionaries"
             }
           },
           {
-            "id": "fd1f7811dbe4ebb0",
+            "id": "4a330b71b3f43224",
             "type": "leaf",
             "pane-relief:history-v1": {
               "pos": 0,
@@ -135,7 +135,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "+/YUM (Yellowdog Updater, Modified).md",
+                "file": "+/Python.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -150,11 +150,11 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "YUM (Yellowdog Updater, Modified)"
+              "title": "Python"
             }
           },
           {
-            "id": "db685af593d16d72",
+            "id": "20e9e77aa1f38823",
             "type": "leaf",
             "pane-relief:history-v1": {
               "pos": 0,
@@ -168,7 +168,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "+/Dandified YUM.md",
+                "file": "+/Python - Tuple.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -183,140 +183,11 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Dandified YUM"
-            }
-          },
-          {
-            "id": "d377ba1ced03fea2",
-            "type": "leaf",
-            "pane-relief:history-v1": {
-              "pos": 0,
-              "stack": [
-                {
-                  "state": "{}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Object Oriented Programming",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/Object Oriented Programming.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Object Oriented Programming\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}},\"scroll\":0}"
-                },
-                {
-                  "title": "Dry Code",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/Dry Code.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Dry Code\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":4,\"ch\":0},\"to\":{\"line\":4,\"ch\":0}},\"scroll\":1.191111111111111}"
-                },
-                {
-                  "title": "Object Oriented Programming",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/Object Oriented Programming.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Object Oriented Programming\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":6,\"ch\":0},\"to\":{\"line\":6,\"ch\":0}}}"
-                }
-              ]
-            },
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "+/Dry Code.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Dry Code"
-            }
-          },
-          {
-            "id": "15c19a92044567fa",
-            "type": "leaf",
-            "pane-relief:history-v1": {
-              "pos": 1,
-              "stack": [
-                {
-                  "title": "yum-utils",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/yum-utils.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"yum-utils\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}},\"scroll\":0}"
-                },
-                {
-                  "state": "{}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "dnf-automatic",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/dnf-automatic.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"dnf-automatic\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}},\"scroll\":0}"
-                }
-              ]
-            },
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "+/2026 06 16 - Webserver Updates.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "2026 06 16 - Webserver Updates"
-            }
-          },
-          {
-            "id": "10c1f43765fb827f",
-            "type": "leaf",
-            "pane-relief:history-v1": {
-              "pos": 0,
-              "stack": [
-                {
-                  "state": "{}",
-                  "eState": "{}"
-                }
-              ]
-            },
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "+/yum-utils.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "yum-utils"
+              "title": "Python - Tuple"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -400,7 +271,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "+/Idleon Tower Defence.md",
+                "file": "+/Python - Tuple.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -423,12 +294,12 @@
                   "repelStrength": 10,
                   "linkStrength": 1,
                   "linkDistance": 250,
-                  "scale": 1.1173950358654106,
+                  "scale": 0.7970104611389212,
                   "close": true
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Graph of Idleon Tower Defence"
+              "title": "Graph of Python - Tuple"
             }
           }
         ]
@@ -461,10 +332,10 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "+/Dry Code.md"
+                "file": "+/Python - Tuple.md"
               },
               "icon": "lucide-info",
-              "title": "File properties for Dry Code"
+              "title": "File properties for Python - Tuple"
             }
           },
           {
@@ -597,7 +468,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "+/Idleon Tower Defence.md",
+                "file": "+/Python - Tuple.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -607,7 +478,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Idleon Tower Defence"
+              "title": "Backlinks for Python - Tuple"
             }
           },
           {
@@ -658,11 +529,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "dda4e4ffa148d2df",
+  "active": "20e9e77aa1f38823",
   "lastOpenFiles": [
+    "+/Python - Tuple.md",
+    "+/Python Dictionaries.md",
+    "+/Python.md",
+    "+/Idleon Tower Defence.md",
     "Calendar/2026-06-29.md",
     "Calendar/2026-06-16.md",
-    "+/Idleon Tower Defence.md",
     "x/Images/Pasted image 20260618135351.png",
     "x/HTML/methods-explainer.html",
     "x/HTML",
@@ -684,7 +558,6 @@
     "+/method test.md",
     "+/check-restarts script.md",
     "+/Staff MacBook setup 2026.md",
-    "+/Python.md",
     "+/Python Variable Types.md",
     "+/Polymorphism.md",
     "+/Object.md",
@@ -693,8 +566,6 @@
     "+/Inheritance.md",
     "+/Class.md",
     "x/Images/Pasted image 20260616204517.png",
-    "+/Dry Code.md",
-    "+/Object Oriented Programming.md",
     "x/Images/Pasted image 20260616130819.png",
     "Sessions",
     "x/Images/Pasted image 20260615184348.png",
