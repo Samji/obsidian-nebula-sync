@@ -1,3 +1,7 @@
+---
+related:
+  - "[[Object Oriented Programming]]"
+---
 Very popular programming language
 great for:
 - backend web servers
