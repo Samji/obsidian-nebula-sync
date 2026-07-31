@@ -24,6 +24,10 @@ every hour buy more champs and shards for 5 and 6 star champ fodder
 farmer first build - lifesteal set
 ATK based damage dealer - CRIT RATE Gloves - ATK% chest - SPD boots
 
+**farming**
+commons - 1 brew plus enough commons to max level - no farming
+uncommons - farm
+
 
 forge - when you lvl 30 put your charms into the 6 star then just use them in 5 stars for early game
 
@@ -32,7 +36,7 @@ farming potions - aim for lvl 15 - most efficient level
 0 x weapons
 0 x helmets
 0 x shields
-0 x gauntlets
-0 x chestplates
-0 x boots
+0 x gauntlets 2* ATK%
+0 x chestplates 2* ATK%
+0 x boots 2* ATK%
 5 artifacts from stage 7

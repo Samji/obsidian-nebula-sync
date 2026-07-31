@@ -43,7 +43,7 @@
             }
           },
           {
-            "id": "dc54adb653eebdf3",
+            "id": "f0d78948d3ec11df",
             "type": "leaf",
             "pane-relief:history-v1": {
               "pos": 0,
@@ -57,7 +57,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "+/Polymorphism.md",
+                "file": "+/GTNH - Power.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -72,11 +72,11 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Polymorphism"
+              "title": "GTNH - Power"
             }
           },
           {
-            "id": "b180552eb13af6af",
+            "id": "f90519b464f96735",
             "type": "leaf",
             "pane-relief:history-v1": {
               "pos": 0,
@@ -86,66 +86,29 @@
                   "eState": "{}"
                 },
                 {
-                  "title": "Object Oriented Programming",
+                  "title": "GTNH - Tasks",
                   "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/Object Oriented Programming.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Object Oriented Programming\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":4,\"ch\":0},\"to\":{\"line\":4,\"ch\":0}}}"
-                },
-                {
-                  "title": "Python",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/Python.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Python\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":11,\"ch\":15},\"to\":{\"line\":11,\"ch\":15}},\"scroll\":0}"
-                },
-                {
-                  "title": "2026 06 16 - Webserver Updates",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/2026 06 16 - Webserver Updates.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"2026 06 16 - Webserver Updates\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":4,\"ch\":0},\"to\":{\"line\":4,\"ch\":0}},\"scroll\":22.350260416666668}"
-                },
-                {
-                  "title": "dnf-automatic",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/dnf-automatic.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"dnf-automatic\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
-                },
-                {
-                  "title": "2026 06 16 - Webserver Updates",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/2026 06 16 - Webserver Updates.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"2026 06 16 - Webserver Updates\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":47,\"ch\":29},\"to\":{\"line\":47,\"ch\":29}},\"scroll\":21.029296875}"
-                },
-                {
-                  "title": "Python",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/Python.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Python\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":11,\"ch\":33},\"to\":{\"line\":11,\"ch\":33}}}"
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/GTNH - Tasks.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"GTNH - Tasks\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":2,\"ch\":34},\"to\":{\"line\":2,\"ch\":34}}}"
                 }
               ]
             },
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "+/Python.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
+                "file": "GTNH.canvas",
+                "viewState": {
+                  "x": 0,
+                  "y": 0,
+                  "zoom": 0
                 }
               },
-              "icon": "lucide-file",
-              "title": "Python"
+              "icon": "lucide-layout-dashboard",
+              "title": "GTNH"
             }
           },
           {
-            "id": "2bed4ef8ec27b802",
+            "id": "cc2645488ef1c110",
             "type": "leaf",
             "pane-relief:history-v1": {
               "pos": 0,
@@ -153,25 +116,13 @@
                 {
                   "state": "{}",
                   "eState": "{}"
-                },
-                {
-                  "title": "Object Oriented Programming",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/Object Oriented Programming.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Object Oriented Programming\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":5,\"ch\":0},\"to\":{\"line\":5,\"ch\":0}}}"
-                },
-                {
-                  "title": "Functional Programming",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/Functional Programming.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Functional Programming\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":4,\"ch\":0},\"to\":{\"line\":4,\"ch\":0}}}"
                 }
               ]
             },
             "state": {
               "type": "markdown",
               "state": {
-                "file": "+/Functional Programming.md",
+                "file": "+/GTNH - Tasks.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -186,182 +137,11 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Functional Programming"
-            }
-          },
-          {
-            "id": "4afeca9c12b8fffd",
-            "type": "leaf",
-            "pane-relief:history-v1": {
-              "pos": 0,
-              "stack": [
-                {
-                  "state": "{}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Immutability",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/Immutability.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Immutability\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
-                }
-              ]
-            },
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "+/2026 06 12 - MOOP Inheritance.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "2026 06 12 - MOOP Inheritance"
-            }
-          },
-          {
-            "id": "53312e77ba5c30a8",
-            "type": "leaf",
-            "pane-relief:history-v1": {
-              "pos": 0,
-              "stack": [
-                {
-                  "state": "{}",
-                  "eState": "{}"
-                }
-              ]
-            },
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "+/Fibre Optic Cables.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Fibre Optic Cables"
-            }
-          },
-          {
-            "id": "46e7124b46398d30",
-            "type": "leaf",
-            "pane-relief:history-v1": {
-              "pos": 0,
-              "stack": [
-                {
-                  "state": "{}",
-                  "eState": "{}"
-                }
-              ]
-            },
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "+/Pig Iron.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Pig Iron"
-            }
-          },
-          {
-            "id": "a9e3ab943230b3e5",
-            "type": "leaf",
-            "pane-relief:history-v1": {
-              "pos": 0,
-              "stack": [
-                {
-                  "state": "{}",
-                  "eState": "{}"
-                }
-              ]
-            },
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "+/temp.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "temp"
-            }
-          },
-          {
-            "id": "6427cdad5f1f7db5",
-            "type": "leaf",
-            "pane-relief:history-v1": {
-              "pos": 0,
-              "stack": [
-                {
-                  "state": "{}",
-                  "eState": "{}"
-                }
-              ]
-            },
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "+/Cat6 Cables.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Cat6 Cables"
+              "title": "GTNH - Tasks"
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -445,7 +225,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "+/Fibre Optic Cables.md",
+                "file": "x/Images/GTNH - Wood Plates.png",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -473,7 +253,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Graph of Fibre Optic Cables"
+              "title": "Graph of GTNH - Wood Plates"
             }
           }
         ]
@@ -644,7 +424,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "+/Fibre Optic Cables.md",
+                "file": "x/Images/GTNH - Wood Plates.png",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -654,7 +434,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Fibre Optic Cables"
+              "title": "Backlinks for GTNH - Wood Plates"
             }
           },
           {
@@ -705,20 +485,31 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "dda4e4ffa148d2df",
+  "active": "f90519b464f96735",
   "lastOpenFiles": [
+    "x/Images/GTNH - Wood Plates.png",
+    "+/GTNH - Power.md",
+    "GTNH.canvas",
+    "x/Images/GTNH - Resistor.png",
+    "x/Images/GTNH - Soldering Iron - LV Circuit.png",
+    "x/Images/GTNH - Bending - Copper Foil.png",
+    "+/GTNH - Tasks.md",
+    "x/Images/GTNH - Circuit Board.png",
+    "x/Images/GTNH - Oxygen.png",
+    "+/RSL Day 1 plan.md",
+    "+/temp.md",
+    "+/Pig Iron.md",
+    "+/Fibre Optic Cables.md",
+    "+/2026 06 12 - MOOP Inheritance.md",
+    "x/Images/Pasted image 20260725100235.png",
+    "+/Cat6 Cables.md",
     "+/Python Dictionaries.md",
     "+/Python - Tuple.md",
     "+/Idleon Tower Defence.md",
-    "+/Cat6 Cables.md",
-    "+/temp.md",
-    "+/Pig Iron.md",
     "+/Untitled.md",
-    "+/Fibre Optic Cables.md",
     "x/Images/FG-TRAN-SX-C.jpg",
     "x/Images/IMG_8766.heic",
     "x/Images/Pasted image 20260713110424.png",
-    "+/2026 06 12 - MOOP Inheritance.md",
     "+/Immutability.md",
     "+/Functional Programming.md",
     "+/Object Oriented Programming.md",
@@ -732,10 +523,6 @@
     "+/Polymorphism.md",
     "+/Object.md",
     "+/Money.md",
-    "Calendar/2026-06-25.md",
-    "Calendar/2026-06-22.md",
-    "Calendar/2026-06-24.md",
-    "+/Dry Code.md",
     "AIOS/Skills",
     "AIOS/Maps",
     "AIOS/History",
@@ -747,12 +534,6 @@
     "+/methods-explainer.html",
     "x/Images/Pasted image 20260618135351.png",
     "x/Images/Pasted image 20260616204517.png",
-    "x/Images/Pasted image 20260616130819.png",
-    "x/Images/Pasted image 20260615184348.png",
-    "x/Images/robert-mccall-space-ship-launch-narrower.png",
-    "x/Images/robert-mccall-space-ship-launch-narrow.jpg",
-    "x/Images/robert-mccall-space-ship-launch-mid.jpg",
-    "x/Images/robert-mccall-black-hole-concept-art-bottom.jpg",
     "Atlas/Utilities/Canvases/2023-03-20 - Review, Brain Dump, Imagine, Prioritize.canvas",
     "Atlas/Utilities/Canvases/LYT W10 Calendar Canvas.canvas",
     "Atlas/Utilities/Canvases/LYT Ship Dashboard.canvas",
@@ -761,7 +542,6 @@
     "Atlas/Utilities/Canvases/Ship of the Sensemaker.canvas",
     "Atlas/Utilities/Canvases/LYT 2023 Rules.canvas",
     "Atlas/Utilities/Canvases/LYT Book Framing.canvas",
-    "Atlas/Utilities/Canvases/LYT Nick Weekly Schedule.canvas",
-    "Atlas/Utilities/Canvases/LYT Website Ideaverse.canvas"
+    "Atlas/Utilities/Canvases/LYT Nick Weekly Schedule.canvas"
   ]
 }

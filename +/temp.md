@@ -9,7 +9,7 @@ We have a cable at the music switch that goes straight from the server room - te
 untagged 1300 is across the switch but apparently vlan 1 is still needed on the new switch
 Nathan admitted he configured the switch wrong at the start and now hes plugging and unplugging cables
 he cant ping the main switch from the music switch - doesnt say much at all just thinking
-in he goes straioght to ive unplugged a cable from the main switch
+in he goes straight to ive unplugged a cable from the main switch
 trying to just say the obvioius - are you sure you plugged in the right temporary cable - WHA?! its connected bro
 Naths going to a doctors appointment 11:26 - now what you can do, can i trust you with it
 such confidence

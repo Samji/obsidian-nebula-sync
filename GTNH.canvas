@@ -1,0 +1,11 @@
+{
+	"nodes":[
+		{"id":"801d80bb9cd2796a","type":"file","file":"x/Images/GTNH - Oxygen.png","x":-260,"y":-240,"width":400,"height":259},
+		{"id":"d127375ff5cfc9e2","type":"file","file":"x/Images/GTNH - Circuit Board.png","x":-360,"y":100,"width":400,"height":260},
+		{"id":"fb4390056c8bc41a","type":"file","file":"x/Images/GTNH - Bending - Copper Foil.png","x":220,"y":-45,"width":280,"height":64},
+		{"id":"3afe6ff2f440fd5a","type":"file","file":"x/Images/GTNH - Soldering Iron - LV Circuit.png","x":180,"y":-400,"width":400,"height":267},
+		{"id":"f31a6d33d022f002","type":"file","file":"x/Images/GTNH - Resistor.png","x":140,"y":100,"width":400,"height":262},
+		{"id":"168fc27343eca56d","type":"file","file":"x/Images/GTNH - Wood Plates.png","x":-720,"y":-320,"width":400,"height":260}
+	],
+	"edges":[]
+}
