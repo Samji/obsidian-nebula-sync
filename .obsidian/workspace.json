@@ -79,8 +79,14 @@
             "id": "f90519b464f96735",
             "type": "leaf",
             "pane-relief:history-v1": {
-              "pos": 0,
+              "pos": 1,
               "stack": [
+                {
+                  "title": "Pasted image 20260802142038",
+                  "icon": "lucide-image",
+                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"x/Images/Pasted image 20260802142038.png\"},\"icon\":\"lucide-image\",\"title\":\"Pasted image 20260802142038\"}",
+                  "eState": "{}"
+                },
                 {
                   "state": "{}",
                   "eState": "{}"
@@ -98,9 +104,9 @@
               "state": {
                 "file": "GTNH.canvas",
                 "viewState": {
-                  "x": 0,
-                  "y": 0,
-                  "zoom": 0
+                  "x": -70,
+                  "y": -1.9699972870399165,
+                  "zoom": -0.12865260616766944
                 }
               },
               "icon": "lucide-layout-dashboard",
@@ -139,9 +145,48 @@
               "icon": "lucide-file",
               "title": "GTNH - Tasks"
             }
+          },
+          {
+            "id": "df5b66a5a24c8abc",
+            "type": "leaf",
+            "pane-relief:history-v1": {
+              "pos": 0,
+              "stack": [
+                {
+                  "state": "{}",
+                  "eState": "{}"
+                },
+                {
+                  "title": "Python",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/Python.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Python\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":4,\"ch\":0},\"to\":{\"line\":4,\"ch\":0}},\"scroll\":2.7022222222222223}"
+                }
+              ]
+            },
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "+/Functional Programming.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Functional Programming"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -171,7 +216,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -225,7 +272,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "x/Images/GTNH - Wood Plates.png",
+                "file": "+/Functional Programming.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -253,7 +300,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Graph of GTNH - Wood Plates"
+              "title": "Local graph"
             }
           }
         ]
@@ -424,7 +471,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "x/Images/GTNH - Wood Plates.png",
+                "file": "+/Functional Programming.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -434,7 +481,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for GTNH - Wood Plates"
+              "title": "Backlinks"
             }
           },
           {
@@ -485,35 +532,36 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "f90519b464f96735",
+  "active": "df5b66a5a24c8abc",
   "lastOpenFiles": [
+    "+/Python.md",
+    "GTNH.canvas",
+    "x/Images/GTNH - Polyethylene.png",
+    "x/Images/Pasted image 20260802142038.png",
+    "x/Images/GTNH - Sulfuric to Refinery Gas.png",
+    "x/Images/GTNH - Oil to Sulfuric Gas.png",
+    "x/Images/GTNH - Refinery Gas + Hydrogen Sulfide.png",
+    "x/Images/GTNH - Severely Steam-Cracked Refinery Gas.png",
+    "x/Images/GTNH - Ethylene.png",
+    "x/Images/GTNH - Polyethylene.png",
+    "x/Images/GTNH - Vacuum Tube.png",
+    "+/GTNH - Tasks.md",
     "x/Images/GTNH - Wood Plates.png",
     "+/GTNH - Power.md",
-    "GTNH.canvas",
-    "x/Images/GTNH - Resistor.png",
-    "x/Images/GTNH - Soldering Iron - LV Circuit.png",
-    "x/Images/GTNH - Bending - Copper Foil.png",
-    "+/GTNH - Tasks.md",
-    "x/Images/GTNH - Circuit Board.png",
-    "x/Images/GTNH - Oxygen.png",
     "+/RSL Day 1 plan.md",
     "+/temp.md",
     "+/Pig Iron.md",
     "+/Fibre Optic Cables.md",
     "+/2026 06 12 - MOOP Inheritance.md",
-    "x/Images/Pasted image 20260725100235.png",
     "+/Cat6 Cables.md",
     "+/Python Dictionaries.md",
     "+/Python - Tuple.md",
     "+/Idleon Tower Defence.md",
     "+/Untitled.md",
-    "x/Images/FG-TRAN-SX-C.jpg",
     "x/Images/IMG_8766.heic",
-    "x/Images/Pasted image 20260713110424.png",
     "+/Immutability.md",
     "+/Functional Programming.md",
     "+/Object Oriented Programming.md",
-    "+/Python.md",
     "+/2026 06 16 - Webserver Updates.md",
     "+/dnf-automatic.md",
     "Calendar/2026-06-29.md",
@@ -532,8 +580,6 @@
     "x/untitled folder",
     "methods-explainer.html",
     "+/methods-explainer.html",
-    "x/Images/Pasted image 20260618135351.png",
-    "x/Images/Pasted image 20260616204517.png",
     "Atlas/Utilities/Canvases/2023-03-20 - Review, Brain Dump, Imagine, Prioritize.canvas",
     "Atlas/Utilities/Canvases/LYT W10 Calendar Canvas.canvas",
     "Atlas/Utilities/Canvases/LYT Ship Dashboard.canvas",
