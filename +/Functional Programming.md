@@ -36,3 +36,24 @@ def add_border(document: str) -> str:
     return document.replace(title, title + "\n" + border)
 ```
 
+Functions are just values like strings, integers or objects:
+```python
+from collections.abc import Callable
+
+def add(x: int, y: int) -> int:
+	return x + y
+	
+print(add(2, 5))
+#7
+
+addition: Callable[[int, int], int] = add
+print(addition(2, 5))
+#7
+```
+
+Functions can be passed into other functions as parameters showing the function can be passed around, stored and later invoked
+
+**first-class function** - a function that is treated like any other value - a property of the language
+**higher-order function** - a function that accepts another function as an argument or returns a function - a property of a specific function
+
+[[Python - Anonymous Function|Anonymous functions]]
