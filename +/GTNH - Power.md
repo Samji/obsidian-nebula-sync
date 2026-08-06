@@ -8,3 +8,15 @@ currently 2x2x3 low pressure need 3 coke ovens
 steam generator output 1 Amp of power at their rated voltage so 1 packet of 32EU every tick
 Minecraft runs at 20 ticks/second
 32 EU/t x 20 t/s = 640 EU/s
+
+### Full beans power requirements
+currently 8 steam turbines = 12,416 L/s
+just the ebf - 6,208 L/s
+current production: 1600 L/s
+
+potin pipe can cover this - 6,000 L/s currently
+steam tank valve - 1000 L/t = 20,000 L/s
+
+3x3x3 HP boiler - 18 tanks - 90 L/s water
+14 coke ovens
+456,000 steam
