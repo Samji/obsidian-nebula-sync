@@ -157,6 +157,12 @@
                   "eState": "{}"
                 },
                 {
+                  "title": "Functional Programming",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/Functional Programming.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Functional Programming\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":5,\"ch\":0},\"to\":{\"line\":5,\"ch\":0}}}"
+                },
+                {
                   "title": "Python",
                   "icon": "lucide-file",
                   "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/Python.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Python\"}",
@@ -167,7 +173,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "+/Functional Programming.md",
+                "file": "+/Quiz Log - Anonymous Functions.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -182,11 +188,44 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Functional Programming"
+              "title": "Quiz Log - Anonymous Functions"
+            }
+          },
+          {
+            "id": "97e1b44c7770805c",
+            "type": "leaf",
+            "pane-relief:history-v1": {
+              "pos": 0,
+              "stack": [
+                {
+                  "state": "{}",
+                  "eState": "{}"
+                }
+              ]
+            },
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "+/Challenge - Lambda Functions - Build a Transformation Engine.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Challenge - Lambda Functions - Build a Transformation Engine"
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -272,7 +311,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "+/Functional Programming.md",
+                "file": "+/Challenge - Lambda Functions - Build a Transformation Engine.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -333,10 +372,10 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "+/Method.md"
+                "file": "+/Challenge - Lambda Functions - Build a Transformation Engine.md"
               },
               "icon": "lucide-info",
-              "title": "File properties for Method"
+              "title": "File properties"
             }
           },
           {
@@ -471,7 +510,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "+/Functional Programming.md",
+                "file": "+/Challenge - Lambda Functions - Build a Transformation Engine.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -532,8 +571,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "df5b66a5a24c8abc",
+  "active": "dda4e4ffa148d2df",
   "lastOpenFiles": [
+    "+/Quiz Log - Anonymous Functions.md",
+    "+/Challenge - Lambda Functions - Build a Transformation Engine.md",
+    "+/Functional Programming.md",
     "+/Python.md",
     "GTNH.canvas",
     "x/Images/GTNH - Polyethylene.png",
@@ -560,7 +602,6 @@
     "+/Untitled.md",
     "x/Images/IMG_8766.heic",
     "+/Immutability.md",
-    "+/Functional Programming.md",
     "+/Object Oriented Programming.md",
     "+/2026 06 16 - Webserver Updates.md",
     "+/dnf-automatic.md",
@@ -570,7 +611,6 @@
     "+/Inheritance.md",
     "+/Polymorphism.md",
     "+/Object.md",
-    "+/Money.md",
     "AIOS/Skills",
     "AIOS/Maps",
     "AIOS/History",

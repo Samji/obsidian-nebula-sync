@@ -9,7 +9,7 @@ need more challenges, i think my understanding is good but it may falter in a ha
 discerning types like tuples
 
 ##### challenge prompt:
-create me a challenge based on Learn Functional Programming - Chapter 2. First-Class Functions - Lesson 2. Anonymous Functions (3/10 difficulty) - that worked
+create me a challenge based on Learn Functional Programming - Chapter 2. First-Class Functions - Lesson 2. Anonymous Functions (3/10 difficulty) - that worked - (10/10) - slowin me down lol
 
 # 2026-08-05
 Ran a simple coding challenge on lambda functions, an easy light refresher, it seems list(map()) is used a lot with lambda functions
