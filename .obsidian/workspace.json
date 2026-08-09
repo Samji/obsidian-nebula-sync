@@ -104,9 +104,9 @@
               "state": {
                 "file": "GTNH.canvas",
                 "viewState": {
-                  "x": -70,
-                  "y": -1.9699972870399165,
-                  "zoom": -0.12865260616766944
+                  "x": -833.4967917029779,
+                  "y": -1781.083450088956,
+                  "zoom": -0.4619859395010028
                 }
               },
               "icon": "lucide-layout-dashboard",
@@ -225,7 +225,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -311,7 +311,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "+/Challenge - Lambda Functions - Build a Transformation Engine.md",
+                "file": "GTNH.canvas",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -510,7 +510,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "+/Challenge - Lambda Functions - Build a Transformation Engine.md",
+                "file": "GTNH.canvas",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -571,24 +571,25 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "dda4e4ffa148d2df",
+  "active": "f90519b464f96735",
   "lastOpenFiles": [
-    "+/Quiz Log - Anonymous Functions.md",
+    "x/Images/GTNH - Water Electrolysis.png",
+    "x/Images/GTNH - Hydrogen - Limonite dust.png",
+    "x/Images/GTNH - Hydrochloric Acid - Chlorine and Hydrogen.png",
+    "x/Images/GTNH - Iron III Chloride - Iron Dust.png",
+    "x/Images/GTNH - Iron III Chloride - Iron II Chloride.png",
+    "x/Images/GTNH - Good Circuit Board - Sodium Persulfate.png",
+    "x/Images/GTNH - Good Circuit Board - Iron III Chloride.png",
+    "+/GTNH - Tasks.md",
+    "GTNH.canvas",
     "+/Challenge - Lambda Functions - Build a Transformation Engine.md",
+    "+/Quiz Log - Anonymous Functions.md",
     "+/Functional Programming.md",
     "+/Python.md",
-    "GTNH.canvas",
     "x/Images/GTNH - Polyethylene.png",
     "x/Images/Pasted image 20260802142038.png",
     "x/Images/GTNH - Sulfuric to Refinery Gas.png",
     "x/Images/GTNH - Oil to Sulfuric Gas.png",
-    "x/Images/GTNH - Refinery Gas + Hydrogen Sulfide.png",
-    "x/Images/GTNH - Severely Steam-Cracked Refinery Gas.png",
-    "x/Images/GTNH - Ethylene.png",
-    "x/Images/GTNH - Polyethylene.png",
-    "x/Images/GTNH - Vacuum Tube.png",
-    "+/GTNH - Tasks.md",
-    "x/Images/GTNH - Wood Plates.png",
     "+/GTNH - Power.md",
     "+/RSL Day 1 plan.md",
     "+/temp.md",
@@ -610,7 +611,6 @@
     "+/Class.md",
     "+/Inheritance.md",
     "+/Polymorphism.md",
-    "+/Object.md",
     "AIOS/Skills",
     "AIOS/Maps",
     "AIOS/History",

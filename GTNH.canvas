@@ -11,7 +11,16 @@
 		{"id":"8ab851591e8238c5","type":"file","file":"x/Images/GTNH - Severely Steam-Cracked Refinery Gas.png","x":-660,"y":-1240,"width":400,"height":261},
 		{"id":"12a956506aa624b4","type":"file","file":"x/Images/GTNH - Oil to Sulfuric Gas.png","x":-180,"y":-1540,"width":399,"height":257},
 		{"id":"41f34d99f6fab34b","type":"file","file":"x/Images/GTNH - Sulfuric to Refinery Gas.png","x":-180,"y":-1240,"width":400,"height":260},
-		{"id":"cdd8603edfd0f8bd","type":"file","file":"x/Images/GTNH - Polyethylene.png","x":-181,"y":-937,"width":400,"height":262}
+		{"id":"cdd8603edfd0f8bd","type":"file","file":"x/Images/GTNH - Polyethylene.png","x":-181,"y":-937,"width":400,"height":262},
+		{"id":"1ffb4214997d8b00","type":"file","file":"x/Images/GTNH - Good Circuit Board - Iron III Chloride.png","x":-1340,"y":-2000,"width":400,"height":261},
+		{"id":"f324746c9a929574","type":"file","file":"x/Images/GTNH - Good Circuit Board - Sodium Persulfate.png","x":-1340,"y":-1700,"width":400,"height":258},
+		{"id":"ff16f9c0fc08efe5","type":"file","file":"x/Images/GTNH - Iron III Chloride - Iron Dust.png","x":-1780,"y":-2300,"width":400,"height":260},
+		{"id":"63395c8e8ad5b7a7","type":"file","file":"x/Images/GTNH - Iron III Chloride - Iron II Chloride.png","x":-1780,"y":-1940,"width":400,"height":258,"color":"1"},
+		{"id":"87eb5552ccf06582","type":"text","text":"Iron II Chloride\nChlorine\nNOPE - no recipe for Iron II Chloride","x":-1780,"y":-1670,"width":250,"height":99,"color":"1"},
+		{"id":"b25effa2ac24d7e3","type":"text","text":"Iron Dust\nHydrochloric Acid","x":-1780,"y":-2040,"width":250,"height":60},
+		{"id":"6ef6428190c7ed66","type":"file","file":"x/Images/GTNH - Hydrochloric Acid - Chlorine and Hydrogen.png","x":-2200,"y":-2300,"width":400,"height":258},
+		{"id":"834dfb677ec0cecb","type":"file","file":"x/Images/GTNH - Hydrogen - Limonite dust.png","x":-2640,"y":-2298,"width":400,"height":258},
+		{"id":"aaec5906fe1fdda9","x":-2640,"y":-2600,"width":400,"height":259,"type":"file","file":"x/Images/GTNH - Water Electrolysis.png"}
 	],
 	"edges":[]
 }
