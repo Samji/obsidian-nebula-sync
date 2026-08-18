@@ -104,8 +104,8 @@
               "state": {
                 "file": "GTNH.canvas",
                 "viewState": {
-                  "x": -833.4967917029779,
-                  "y": -1781.083450088956,
+                  "x": -892.5698365837262,
+                  "y": -199.6594464344191,
                   "zoom": -0.4619859395010028
                 }
               },
@@ -311,7 +311,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "GTNH.canvas",
+                "file": "x/Images/GTNH - Red Granite Electrolysis.png",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -510,7 +510,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "GTNH.canvas",
+                "file": "x/Images/GTNH - Red Granite Electrolysis.png",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -573,6 +573,8 @@
   },
   "active": "f90519b464f96735",
   "lastOpenFiles": [
+    "x/Images/GTNH - Clay Dust Electrolysis.png",
+    "x/Images/GTNH - Red Granite Electrolysis.png",
     "x/Images/GTNH - Water Electrolysis.png",
     "x/Images/GTNH - Hydrogen - Limonite dust.png",
     "x/Images/GTNH - Hydrochloric Acid - Chlorine and Hydrogen.png",
@@ -588,8 +590,6 @@
     "+/Python.md",
     "x/Images/GTNH - Polyethylene.png",
     "x/Images/Pasted image 20260802142038.png",
-    "x/Images/GTNH - Sulfuric to Refinery Gas.png",
-    "x/Images/GTNH - Oil to Sulfuric Gas.png",
     "+/GTNH - Power.md",
     "+/RSL Day 1 plan.md",
     "+/temp.md",
