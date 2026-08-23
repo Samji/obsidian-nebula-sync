@@ -104,8 +104,8 @@
               "state": {
                 "file": "GTNH.canvas",
                 "viewState": {
-                  "x": -892.5698365837262,
-                  "y": -199.6594464344191,
+                  "x": -4582.722546458161,
+                  "y": 443.60345595877266,
                   "zoom": -0.4619859395010028
                 }
               },
@@ -122,13 +122,19 @@
                 {
                   "state": "{}",
                   "eState": "{}"
+                },
+                {
+                  "title": "GTNH - Tasks",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/GTNH - Tasks.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"GTNH - Tasks\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
                 }
               ]
             },
             "state": {
               "type": "markdown",
               "state": {
-                "file": "+/GTNH - Tasks.md",
+                "file": "+/Quiz Log - First-Class Functions.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -143,7 +149,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "GTNH - Tasks"
+              "title": "Quiz Log - First-Class Functions"
             }
           },
           {
@@ -222,6 +228,39 @@
               },
               "icon": "lucide-file",
               "title": "Challenge - Lambda Functions - Build a Transformation Engine"
+            }
+          },
+          {
+            "id": "8efe431b7e9e3b0c",
+            "type": "leaf",
+            "pane-relief:history-v1": {
+              "pos": 0,
+              "stack": [
+                {
+                  "state": "{}",
+                  "eState": "{}"
+                }
+              ]
+            },
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "+/EVE - Apoc Pack.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "EVE - Apoc Pack"
             }
           }
         ],
@@ -311,7 +350,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "x/Images/GTNH - Red Granite Electrolysis.png",
+                "file": "GTNH.canvas",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -510,7 +549,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "x/Images/GTNH - Red Granite Electrolysis.png",
+                "file": "GTNH.canvas",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -573,23 +612,25 @@
   },
   "active": "f90519b464f96735",
   "lastOpenFiles": [
-    "x/Images/GTNH - Clay Dust Electrolysis.png",
-    "x/Images/GTNH - Red Granite Electrolysis.png",
-    "x/Images/GTNH - Water Electrolysis.png",
-    "x/Images/GTNH - Hydrogen - Limonite dust.png",
-    "x/Images/GTNH - Hydrochloric Acid - Chlorine and Hydrogen.png",
-    "x/Images/GTNH - Iron III Chloride - Iron Dust.png",
-    "x/Images/GTNH - Iron III Chloride - Iron II Chloride.png",
-    "x/Images/GTNH - Good Circuit Board - Sodium Persulfate.png",
-    "x/Images/GTNH - Good Circuit Board - Iron III Chloride.png",
+    "x/Images/GTNH - Biomass from Bio Chaff - Pyrolyse Oven.png",
+    "x/Images/GTNH - Distilled Water from Oxygen and Hydrogen.png",
+    "x/Images/GTNH - Distilled Water from Water.png",
+    "x/Images/GTNH - Biomass from Bio Chaff and Distilled Water.png",
+    "x/Images/GTNH - Fermented Biomass from Biomass.png",
+    "x/Images/GTNH - Bio Ethanol from Biomass.png",
+    "x/Images/GTNH - Bio Ethanol from Fermented Biomass.png",
+    "x/Images/GTNH - Sodium Hydroxide from Salt Water.png",
+    "x/Images/GTNH - Salt Water.png",
+    "x/Images/GTNH - Salt from Salty Root.png",
+    "x/Images/GTNH - Seed Oil.png",
+    "+/EVE - Apoc Pack.md",
+    "+/Quiz Log - First-Class Functions.md",
     "+/GTNH - Tasks.md",
-    "GTNH.canvas",
     "+/Challenge - Lambda Functions - Build a Transformation Engine.md",
     "+/Quiz Log - Anonymous Functions.md",
+    "GTNH.canvas",
     "+/Functional Programming.md",
     "+/Python.md",
-    "x/Images/GTNH - Polyethylene.png",
-    "x/Images/Pasted image 20260802142038.png",
     "+/GTNH - Power.md",
     "+/RSL Day 1 plan.md",
     "+/temp.md",
@@ -609,8 +650,6 @@
     "Calendar/2026-06-29.md",
     "+/Method.md",
     "+/Class.md",
-    "+/Inheritance.md",
-    "+/Polymorphism.md",
     "AIOS/Skills",
     "AIOS/Maps",
     "AIOS/History",

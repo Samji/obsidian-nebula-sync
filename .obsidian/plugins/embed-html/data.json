@@ -1,4 +1,13 @@
 {
+  "background": "",
+  "border": "",
+  "borderRadius": "",
   "defaultHeight": "100%",
-  "defaultWidth": "100%"
+  "defaultMaxHeight": "",
+  "defaultMaxWidth": "",
+  "defaultMinHeight": "",
+  "defaultMinWidth": "",
+  "defaultWidth": "100%",
+  "shouldOpenInNewTab": false,
+  "shouldShowOpenInExternalBrowserButton": true
 }
