@@ -137,8 +137,8 @@
               "state": {
                 "file": "GTNH.canvas",
                 "viewState": {
-                  "x": -4020.721616727367,
-                  "y": 1297.1349564381578,
+                  "x": -2555.7082564007906,
+                  "y": -352.99478138338895,
                   "zoom": -0.6666666666666667
                 }
               },
@@ -262,9 +262,42 @@
               "icon": "lucide-file",
               "title": "Challenge - Lambda Functions - Build a Transformation Engine"
             }
+          },
+          {
+            "id": "82112540db1f2484",
+            "type": "leaf",
+            "pane-relief:history-v1": {
+              "pos": 0,
+              "stack": [
+                {
+                  "state": "{}",
+                  "eState": "{}"
+                }
+              ]
+            },
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "+/GTNH - Bees.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "GTNH - Bees"
+            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 7
       }
     ],
     "direction": "vertical"
@@ -317,7 +350,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "[\"tags\"]",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -326,6 +359,27 @@
               },
               "icon": "lucide-search",
               "title": "Search"
+            }
+          },
+          {
+            "id": "2ca57d6199b2f8d5",
+            "type": "leaf",
+            "pane-relief:history-v1": {
+              "pos": 0,
+              "stack": [
+                {
+                  "state": "{}",
+                  "eState": "{}"
+                }
+              ]
+            },
+            "state": {
+              "type": "file-properties",
+              "state": {
+                "file": "+/GTNH - Chains.md"
+              },
+              "icon": "lucide-info",
+              "title": "File properties"
             }
           }
         ]
@@ -350,7 +404,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "GTNH.canvas",
+                "file": "+/GTNH - Bees.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -396,27 +450,6 @@
         "type": "tabs",
         "dimension": 62.64916467780429,
         "children": [
-          {
-            "id": "2ca57d6199b2f8d5",
-            "type": "leaf",
-            "pane-relief:history-v1": {
-              "pos": 0,
-              "stack": [
-                {
-                  "state": "{}",
-                  "eState": "{}"
-                }
-              ]
-            },
-            "state": {
-              "type": "file-properties",
-              "state": {
-                "file": "+/Challenge - Lambda Functions - Build a Transformation Engine.md"
-              },
-              "icon": "lucide-info",
-              "title": "File properties"
-            }
-          },
           {
             "id": "1dc0cb1cebc39098",
             "type": "leaf",
@@ -475,13 +508,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "+/Method.md",
+                "file": "+/GTNH - Chains.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Method"
+              "title": "Outline"
             }
           },
           {
@@ -525,9 +558,28 @@
               "icon": "git-pull-request",
               "title": "Source Control"
             }
+          },
+          {
+            "id": "0f9d3cb04408819b",
+            "type": "leaf",
+            "pane-relief:history-v1": {
+              "pos": 0,
+              "stack": [
+                {
+                  "state": "{}",
+                  "eState": "{}"
+                }
+              ]
+            },
+            "state": {
+              "type": "review-queue-list-view",
+              "state": {},
+              "icon": "SpacedRepIcon",
+              "title": "Notes Review Queue"
+            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       },
       {
         "id": "8e15cd93a6a4be64",
@@ -549,7 +601,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "GTNH.canvas",
+                "file": "+/GTNH - Bees.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -588,7 +640,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 267
+    "width": 346
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -607,13 +659,23 @@
       "obsidian42-brat:BRAT": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "callout-manager:Insert Callout": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "f90519b464f96735",
+  "active": "dda4e4ffa148d2df",
   "lastOpenFiles": [
+    "+/GTNH - Bees.md",
+    "+/Challenge - Lambda Functions - Build a Transformation Engine.md",
+    "+/2026 06 12 - MOOP Inheritance.md",
     "+/GTNH - Chains.md",
     "GTNH.canvas",
+    "Sessions/2026 06 12 - A better way to structure my notes.md",
+    "+/Python - Built-in Functions - map.md",
+    "+/Iterators - object, not class.md",
+    "+/temp.md",
+    "x/Images/GTNH - Wood - Charcoal + Wood Vinegar.png",
+    "x/Images/GTNH - Hydrogen + CO - Methanol.png",
     "x/Images/GTNH - Phosphate - Oxygen + Phosphorus Dust.png",
     "x/Images/GTNH - Compressed Air - Oxygen + Nitrogen.png",
     "x/Images/GTNH - Compressed Air - Oxygen + Nitrogen OLD.png",
@@ -623,32 +685,23 @@
     "x/Images/GTNH - Salt - Sodium + Chlorine.png",
     "+/GTNH - Power.md",
     "x/Images/GTNH - Ghast Tear - Salt Water.png",
-    "x/Images/GTNH - Ghast Tears - Salt Water.png",
-    "x/Images/GTNH - Sodium Dust + Water - Sodium Hydroxide + Hydrogen.png",
     "+/EVE - Apoc Pack.md",
     "+/Quiz Log - First-Class Functions.md",
     "+/GTNH - Tasks.md",
-    "+/Challenge - Lambda Functions - Build a Transformation Engine.md",
     "+/Quiz Log - Anonymous Functions.md",
     "+/Functional Programming.md",
     "+/Python.md",
     "+/RSL Day 1 plan.md",
-    "+/temp.md",
     "+/Pig Iron.md",
     "+/Fibre Optic Cables.md",
-    "+/2026 06 12 - MOOP Inheritance.md",
     "+/Cat6 Cables.md",
     "+/Python Dictionaries.md",
     "+/Python - Tuple.md",
     "+/Idleon Tower Defence.md",
-    "+/Untitled.md",
     "x/Images/IMG_8766.heic",
     "+/Immutability.md",
     "+/Object Oriented Programming.md",
     "+/2026 06 16 - Webserver Updates.md",
-    "+/dnf-automatic.md",
-    "Calendar/2026-06-29.md",
-    "+/Method.md",
     "AIOS/Skills",
     "AIOS/Maps",
     "AIOS/History",
