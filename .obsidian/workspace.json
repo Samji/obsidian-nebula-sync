@@ -297,7 +297,7 @@
             }
           }
         ],
-        "currentTab": 7
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -404,7 +404,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "+/GTNH - Bees.md",
+                "file": "+/GTNH - Chains.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -601,7 +601,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "+/GTNH - Bees.md",
+                "file": "+/GTNH - Chains.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -666,10 +666,10 @@
   "active": "dda4e4ffa148d2df",
   "lastOpenFiles": [
     "+/GTNH - Bees.md",
-    "+/Challenge - Lambda Functions - Build a Transformation Engine.md",
-    "+/2026 06 12 - MOOP Inheritance.md",
     "+/GTNH - Chains.md",
     "GTNH.canvas",
+    "+/Challenge - Lambda Functions - Build a Transformation Engine.md",
+    "+/2026 06 12 - MOOP Inheritance.md",
     "Sessions/2026 06 12 - A better way to structure my notes.md",
     "+/Python - Built-in Functions - map.md",
     "+/Iterators - object, not class.md",
