@@ -404,6 +404,7 @@
             "state": {
               "type": "localgraph",
               "state": {
+                "file": "+/GTNH - Chains.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -578,7 +579,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       },
       {
         "id": "8e15cd93a6a4be64",
@@ -600,6 +601,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "+/GTNH - Chains.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -661,7 +663,7 @@
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "0f9d3cb04408819b",
+  "active": "dda4e4ffa148d2df",
   "lastOpenFiles": [
     "+/GTNH - Chains.md",
     "+/GTNH - Bees.md",
