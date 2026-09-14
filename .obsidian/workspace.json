@@ -43,7 +43,7 @@
             }
           },
           {
-            "id": "f0d78948d3ec11df",
+            "id": "9cc7484c01261d24",
             "type": "leaf",
             "pane-relief:history-v1": {
               "pos": 0,
@@ -57,7 +57,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "+/GTNH - Power.md",
+                "file": "Calendar/2026-09-14.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -72,232 +72,11 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "GTNH - Power"
-            }
-          },
-          {
-            "id": "727552abd887bca4",
-            "type": "leaf",
-            "pane-relief:history-v1": {
-              "pos": 0,
-              "stack": [
-                {
-                  "state": "{}",
-                  "eState": "{}"
-                }
-              ]
-            },
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "+/GTNH - Chains.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "GTNH - Chains"
-            }
-          },
-          {
-            "id": "f90519b464f96735",
-            "type": "leaf",
-            "pane-relief:history-v1": {
-              "pos": 1,
-              "stack": [
-                {
-                  "title": "GTNH - Compressed Air - Oxygen + Nitrogen",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"x/Images/GTNH - Compressed Air - Oxygen + Nitrogen OLD.png\"},\"icon\":\"lucide-image\",\"title\":\"GTNH - Compressed Air - Oxygen + Nitrogen\"}",
-                  "eState": "{}"
-                },
-                {
-                  "state": "{}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "GTNH - Tasks",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/GTNH - Tasks.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"GTNH - Tasks\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":2,\"ch\":34},\"to\":{\"line\":2,\"ch\":34}}}"
-                }
-              ]
-            },
-            "state": {
-              "type": "canvas",
-              "state": {
-                "file": "GTNH.canvas",
-                "viewState": {
-                  "x": -2555.7082564007906,
-                  "y": -352.99478138338895,
-                  "zoom": -0.6666666666666667
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "GTNH"
-            }
-          },
-          {
-            "id": "cc2645488ef1c110",
-            "type": "leaf",
-            "pane-relief:history-v1": {
-              "pos": 0,
-              "stack": [
-                {
-                  "state": "{}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "GTNH - Tasks",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/GTNH - Tasks.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"GTNH - Tasks\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
-                }
-              ]
-            },
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "+/Quiz Log - First-Class Functions.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Quiz Log - First-Class Functions"
-            }
-          },
-          {
-            "id": "df5b66a5a24c8abc",
-            "type": "leaf",
-            "pane-relief:history-v1": {
-              "pos": 0,
-              "stack": [
-                {
-                  "state": "{}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Functional Programming",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/Functional Programming.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Functional Programming\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":5,\"ch\":0},\"to\":{\"line\":5,\"ch\":0}}}"
-                },
-                {
-                  "title": "Python",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/Python.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Python\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":4,\"ch\":0},\"to\":{\"line\":4,\"ch\":0}},\"scroll\":2.7022222222222223}"
-                }
-              ]
-            },
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "+/Quiz Log - Anonymous Functions.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Quiz Log - Anonymous Functions"
-            }
-          },
-          {
-            "id": "97e1b44c7770805c",
-            "type": "leaf",
-            "pane-relief:history-v1": {
-              "pos": 0,
-              "stack": [
-                {
-                  "state": "{}",
-                  "eState": "{}"
-                }
-              ]
-            },
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "+/Challenge - Lambda Functions - Build a Transformation Engine.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Challenge - Lambda Functions - Build a Transformation Engine"
-            }
-          },
-          {
-            "id": "82112540db1f2484",
-            "type": "leaf",
-            "pane-relief:history-v1": {
-              "pos": 0,
-              "stack": [
-                {
-                  "state": "{}",
-                  "eState": "{}"
-                }
-              ]
-            },
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "+/GTNH - Bees.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "GTNH - Bees"
+              "title": "2026-09-14"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -350,7 +129,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "[\"tags\"]",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -359,27 +138,6 @@
               },
               "icon": "lucide-search",
               "title": "Search"
-            }
-          },
-          {
-            "id": "2ca57d6199b2f8d5",
-            "type": "leaf",
-            "pane-relief:history-v1": {
-              "pos": 0,
-              "stack": [
-                {
-                  "state": "{}",
-                  "eState": "{}"
-                }
-              ]
-            },
-            "state": {
-              "type": "file-properties",
-              "state": {
-                "file": "+/GTNH - Chains.md"
-              },
-              "icon": "lucide-info",
-              "title": "File properties"
             }
           }
         ]
@@ -404,7 +162,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "+/GTNH - Chains.md",
+                "file": "Calendar/2026-09-14.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -450,6 +208,27 @@
         "type": "tabs",
         "dimension": 62.64916467780429,
         "children": [
+          {
+            "id": "2ca57d6199b2f8d5",
+            "type": "leaf",
+            "pane-relief:history-v1": {
+              "pos": 0,
+              "stack": [
+                {
+                  "state": "{}",
+                  "eState": "{}"
+                }
+              ]
+            },
+            "state": {
+              "type": "file-properties",
+              "state": {
+                "file": "Calendar/2026-08-10.md"
+              },
+              "icon": "lucide-info",
+              "title": "File properties for 2026-08-10"
+            }
+          },
           {
             "id": "1dc0cb1cebc39098",
             "type": "leaf",
@@ -508,13 +287,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "+/GTNH - Chains.md",
+                "file": "+/Method.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline"
+              "title": "Outline of Method"
             }
           },
           {
@@ -560,7 +339,7 @@
             }
           },
           {
-            "id": "0f9d3cb04408819b",
+            "id": "b29d10d6328b0fd8",
             "type": "leaf",
             "pane-relief:history-v1": {
               "pos": 0,
@@ -579,7 +358,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       },
       {
         "id": "8e15cd93a6a4be64",
@@ -601,7 +380,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "+/GTNH - Chains.md",
+                "file": "Calendar/2026-09-14.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -640,10 +419,11 @@
       }
     ],
     "direction": "horizontal",
-    "width": 346
+    "width": 267
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-spaced-repetition:Review flashcards": false,
       "bases:Create new base": false,
       "daily-notes:Open today's daily note": false,
       "publish:Publish changes...": false,
@@ -659,49 +439,50 @@
       "obsidian42-brat:BRAT": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "callout-manager:Insert Callout": false,
-      "obsidian-git:Open Git source control": false,
-      "obsidian-spaced-repetition:Review flashcards": false
+      "obsidian-git:Open Git source control": false
     }
   },
   "active": "dda4e4ffa148d2df",
   "lastOpenFiles": [
-    "+/GTNH - Chains.md",
-    "+/GTNH - Bees.md",
-    "GTNH.canvas",
-    "+/Challenge - Lambda Functions - Build a Transformation Engine.md",
-    "+/2026 06 12 - MOOP Inheritance.md",
-    "Sessions/2026 06 12 - A better way to structure my notes.md",
-    "+/Python - Built-in Functions - map.md",
-    "+/Iterators - object, not class.md",
-    "+/temp.md",
+    "Calendar/2026-09-14.md",
+    "+/Pig Iron.md",
     "x/Images/GTNH - Wood - Charcoal + Wood Vinegar.png",
     "x/Images/GTNH - Hydrogen + CO - Methanol.png",
-    "x/Images/GTNH - Phosphate - Oxygen + Phosphorus Dust.png",
-    "x/Images/GTNH - Compressed Air - Oxygen + Nitrogen.png",
-    "x/Images/GTNH - Compressed Air - Oxygen + Nitrogen OLD.png",
-    "x/Images/GTNH - Sugar - Oxygen.png",
+    "+/Iterators - object, not class.md",
+    "+/GTNH - Bees.md",
+    "+/RSL Day 1 plan.md",
+    "+/Quiz Log - First-Class Functions.md",
+    "+/Quiz Log - Anonymous Functions.md",
+    "Calendar/2026-08-10.md",
+    "x/Images/GTNH - Water Electrolysis OLD.png",
+    "x/Images/GTNH - Wasteful Fermented Biomass to Ethanol.png",
     "x/Images/GTNH - Sugar Cane - Sugar.png",
     "x/Images/GTNH - Sugar Beet - Sugar.png",
-    "x/Images/GTNH - Salt - Sodium + Chlorine.png",
-    "+/GTNH - Power.md",
-    "x/Images/GTNH - Ghast Tear - Salt Water.png",
+    "x/Images/GTNH - Sugar - Oxygen.png",
+    "x/Images/GTNH - Sodium Hydroxide from Salt Water.png",
+    "x/Images/GTNH - Sodium Dust + Water - Sodium Hydroxide + Hydrogen.png",
+    "x/Images/GTNH - Seed Oil.png",
+    "+/GTNH - Chains.md",
     "+/EVE - Apoc Pack.md",
-    "+/Quiz Log - First-Class Functions.md",
+    "+/Challenge - Lambda Functions - Build a Transformation Engine.md",
+    "Communism.canvas",
+    "+/First-Class functions - quiz-log.md",
+    "+/first-class functions.md",
+    "GTNH.canvas",
+    "+/Python - Built-in Functions - map.md",
+    "+/Python - Anonymous Function.md",
     "+/GTNH - Tasks.md",
-    "+/Quiz Log - Anonymous Functions.md",
-    "+/Functional Programming.md",
-    "+/Python.md",
-    "+/RSL Day 1 plan.md",
-    "+/Pig Iron.md",
+    "+/GTNH - Power.md",
+    "+/Challenges - Python - Prepare Adventurer Rankings.md",
+    "+/temp.md",
+    "+/Challenge - Tuples - Count Market Items.md",
     "+/Fibre Optic Cables.md",
-    "+/Cat6 Cables.md",
     "+/Python Dictionaries.md",
     "+/Python - Tuple.md",
     "+/Idleon Tower Defence.md",
+    "+/Cat6 Cables.md",
+    "+/Untitled.md",
     "x/Images/IMG_8766.heic",
-    "+/Immutability.md",
-    "+/Object Oriented Programming.md",
-    "+/2026 06 16 - Webserver Updates.md",
     "AIOS/Skills",
     "AIOS/Maps",
     "AIOS/History",
@@ -718,7 +499,6 @@
     "Atlas/Utilities/Canvases/Obsidian Canvas MOC.canvas",
     "Atlas/Utilities/Canvases/Ship of the Sensemaker.canvas",
     "Atlas/Utilities/Canvases/LYT 2023 Rules.canvas",
-    "Atlas/Utilities/Canvases/LYT Book Framing.canvas",
-    "Atlas/Utilities/Canvases/LYT Nick Weekly Schedule.canvas"
+    "Atlas/Utilities/Canvases/LYT Book Framing.canvas"
   ]
 }
