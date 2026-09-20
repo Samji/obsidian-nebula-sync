@@ -1,5 +1,6 @@
 Leporine / Merry / Arid / Gnawing / Skeletal / Rusty / Lustere / Emerald / Growing / Maroon / Stannum / Rooted / Blue / Tipsy / Rural / Decaying / Leaden / Farmed / Corroded / Galvanized / Frigid / Fermented / Frugal / Austere / Ruby / Skulking / Yellow / Industrious / Tolerant / River / Ocean / Energetic / Tarnished / Malicious
 
+covered = all the children are listed
 ### Forest - covered
 - Arid - frugal drone
 - Gnawing - barren drone
@@ -8,19 +9,19 @@ Leporine / Merry / Arid / Gnawing / Skeletal / Rusty / Lustere / Emerald / Growi
 - Lustere - resilient drone
 - Emerald - lapis drone
 - ~~Growing - diligent drone~~
-- Maroon - valiant drone
+- Maroon - valiant drone - waiting on valiant stabilize
 - ~~Blue - diligent drone~~
 
 ### Marshy - covered
-==Miry - noble drone==
+==Miry - noble drone== - in progress
 Boggy - miry drone
 Decomposing - barren drone
-Sepia - valiant drone
+Sepia - valiant drone - waiting on valiant stabilize
 Slimeball - clay drone
-==Derpious - cultivated drone==
+==Derpious - cultivated drone== - being fixed
 ### Meadows - covered
-- ==Leporine - forest drones==
-- ==Rural - diligent drone==
+- ==Leporine - forest drones== - fixing
+- ~~Rural - diligent drone~~
 - Decaying - desolate drone
 - Leaden - resilient drone
 - Saffron - valiant drone - find valiant habitat
@@ -44,16 +45,16 @@ Tarnished - resilient drone
 Infectious - malicious drone
 Natural - valiant drone
 Spidery - skulking drone
-==Brown - diligent drone==
+~~Brown - diligent drone~~
 
 ### Unusual
-Eldritch - cultivated drone
+Eldritch - cultivated drone - fixing
 Mutable - Eldritch drone
 Transmuting - mutable drone
 Crumbling - mutable drone
 
 ### Valiant
-Excited - cultivated drone
+==Excited - cultivated drone== - waiting for valiant stockpile
 
 ### Water - covered
 Sapphire - lapis drone
@@ -92,7 +93,7 @@ Aware - attuned drones
 ### Fiendish
 Furious - embittered drone
 
-### Industrious
+### Industrious - stabilizing
 Stannum - forest drones
 Cuprum - meadows drone
 Icy - wintry drone
@@ -104,6 +105,13 @@ Rooted - forest drones
 ### Farmerly
 Farmed - meadows drone
 Fermented - meadows drone
+
+### Rural
+==Farmerly - unweary drone==
+Fossilised - primeval drone
+Sugary - sweetened drone
+Peat - clay drone
+Apatine - cuprum drone
 
 ### Sinister
 Fiendish - embittered drones
