@@ -112,23 +112,11 @@
             "id": "f90519b464f96735",
             "type": "leaf",
             "pane-relief:history-v1": {
-              "pos": 1,
+              "pos": 0,
               "stack": [
-                {
-                  "title": "GTNH - Compressed Air - Oxygen + Nitrogen",
-                  "icon": "lucide-image",
-                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"x/Images/GTNH - Compressed Air - Oxygen + Nitrogen OLD.png\"},\"icon\":\"lucide-image\",\"title\":\"GTNH - Compressed Air - Oxygen + Nitrogen\"}",
-                  "eState": "{}"
-                },
                 {
                   "state": "{}",
                   "eState": "{}"
-                },
-                {
-                  "title": "GTNH - Tasks",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/GTNH - Tasks.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"GTNH - Tasks\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":2,\"ch\":34},\"to\":{\"line\":2,\"ch\":34}}}"
                 }
               ]
             },
@@ -155,12 +143,6 @@
                 {
                   "state": "{}",
                   "eState": "{}"
-                },
-                {
-                  "title": "GTNH - Tasks",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/GTNH - Tasks.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"GTNH - Tasks\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
                 }
               ]
             },
@@ -168,7 +150,7 @@
               "type": "markdown",
               "state": {
                 "file": "+/Quiz Log - First-Class Functions.md",
-                "mode": "source",
+                "mode": "preview",
                 "source": false,
                 "backlinks": true,
                 "backlinkOpts": {
@@ -194,18 +176,6 @@
                 {
                   "state": "{}",
                   "eState": "{}"
-                },
-                {
-                  "title": "Functional Programming",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/Functional Programming.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Functional Programming\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":5,\"ch\":0},\"to\":{\"line\":5,\"ch\":0}}}"
-                },
-                {
-                  "title": "Python",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/Python.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Python\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":4,\"ch\":0},\"to\":{\"line\":4,\"ch\":0}},\"scroll\":2.7022222222222223}"
                 }
               ]
             },
@@ -272,13 +242,19 @@
                 {
                   "state": "{}",
                   "eState": "{}"
+                },
+                {
+                  "title": "GTNH - Bees",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/GTNH - Bees.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"GTNH - Bees\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
                 }
               ]
             },
             "state": {
               "type": "markdown",
               "state": {
-                "file": "+/GTNH - Bees.md",
+                "file": "Calendar/2026-09-29.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -293,11 +269,10 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "GTNH - Bees"
+              "title": "2026-09-29"
             }
           }
-        ],
-        "currentTab": 7
+        ]
       }
     ],
     "direction": "vertical"
@@ -404,7 +379,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "+/GTNH - Bees.md",
+                "file": "Home.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -601,7 +576,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "+/GTNH - Bees.md",
+                "file": "Home.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -656,21 +631,25 @@
       "periodic-notes:Open today's daily note": false,
       "darlal-switcher-plus:Open in Headings Mode": false,
       "darlal-switcher-plus:Open Symbols for the active editor": false,
-      "obsidian42-brat:BRAT": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "callout-manager:Insert Callout": false,
+      "obsidian42-brat:BRAT": false,
       "obsidian-git:Open Git source control": false,
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
   "active": "dda4e4ffa148d2df",
   "lastOpenFiles": [
+    "Calendar/2026-09-29.md",
+    "+/GTNH - Power.md",
+    "+/GTNH - Chains.md",
+    "GTNH.canvas",
+    "+/Quiz Log - First-Class Functions.md",
+    "+/Quiz Log - Anonymous Functions.md",
+    "+/Challenge - Lambda Functions - Build a Transformation Engine.md",
+    "+/GTNH - Bees.md",
     "Calendar/2026-09-14.md",
     "Calendar/2026-08-10.md",
-    "+/GTNH - Chains.md",
-    "+/GTNH - Bees.md",
-    "GTNH.canvas",
-    "+/Challenge - Lambda Functions - Build a Transformation Engine.md",
     "+/2026 06 12 - MOOP Inheritance.md",
     "Sessions/2026 06 12 - A better way to structure my notes.md",
     "+/Python - Built-in Functions - map.md",
@@ -685,12 +664,9 @@
     "x/Images/GTNH - Sugar Cane - Sugar.png",
     "x/Images/GTNH - Sugar Beet - Sugar.png",
     "x/Images/GTNH - Salt - Sodium + Chlorine.png",
-    "+/GTNH - Power.md",
     "x/Images/GTNH - Ghast Tear - Salt Water.png",
     "+/EVE - Apoc Pack.md",
-    "+/Quiz Log - First-Class Functions.md",
     "+/GTNH - Tasks.md",
-    "+/Quiz Log - Anonymous Functions.md",
     "+/Functional Programming.md",
     "+/Python.md",
     "+/RSL Day 1 plan.md",
@@ -701,8 +677,6 @@
     "+/Python - Tuple.md",
     "+/Idleon Tower Defence.md",
     "x/Images/IMG_8766.heic",
-    "+/Immutability.md",
-    "+/Object Oriented Programming.md",
     "AIOS/Skills",
     "AIOS/Maps",
     "AIOS/History",
