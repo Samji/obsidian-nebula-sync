@@ -1,5 +1,7 @@
 Leporine / Merry / Arid / Gnawing / Skeletal / Rusty / Lustere / Emerald / Growing / Maroon / Stannum / Rooted / Blue / Tipsy / Rural / Decaying / Leaden / Farmed / Corroded / Galvanized / Frigid / Fermented / Frugal / Austere / Ruby / Skulking / Yellow / Industrious / Tolerant / River / Ocean / Energetic / Tarnished / Malicious
 
+Thauminite (Ordered (Ethereal (Arcane / Supernatural) / Arcane (Esoteric (~~Cultivated~~ / ==Eldritch==) / Mysterious (~~Eldritch~~ / Esoteric))) / Thaumium Dust (Ignis (Fiery (Supernatural (Charmed (~~Cultivated~~ / ==Elderitch==) / Enchanted (==Eldritch== / Charmed)) / Ethereal (Arcane / Supernatural)) / Fiery) / Edenic (Exotic (Austere (~~Modest~~ / Frugal (~~Modest~~ / ==Sinister==)) / ~~Tropical~~) / ~~Tropical~~)))
+
 covered = all the children are listed
 ### Forest - covered
 - Arid - frugal drone
