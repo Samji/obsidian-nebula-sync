@@ -1,3 +1,7 @@
+---
+up:
+  - "[[Python]]"
+---
 A function defined without being bound to a name at creation time
 
 lambda - Python's specific syntax for implementing that concept
