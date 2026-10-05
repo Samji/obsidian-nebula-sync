@@ -12,7 +12,7 @@ GregTech: New Horizons — chains, power, and bee breeding notes.
 - [[GTNH - Power]]
 - [[GTNH - Bees]]
 - [[GTNH - Tasks]]
-- [[Pig Iron]]
+- [[GTNH.canvas]]
 
 ---
 

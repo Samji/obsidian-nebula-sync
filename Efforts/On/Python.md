@@ -1,6 +1,6 @@
 ---
 related:
-  - "[[Python & OOP MOC]]"
+  - "[[Python & OOP]]"
 rank: 5
 ---
 Very popular programming language
@@ -16,4 +16,4 @@ not so good at:
 
 use snake_case for variable names
 
-Atlas: [[Python & OOP MOC]]
+Atlas: [[Python & OOP]]

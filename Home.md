@@ -10,9 +10,9 @@ Your launchpad and home base. That's here. That's **home**.
 > - To do inspired work, go to [[Add]] and [[Relate]].
 >   
 > ![[mckie-ship-and-sea-mid-narrow-.jpg|400]]
-> - IT, servers, networking, device management » [[IT Infrastructure MOC]]
-> - Python, OOP, functional programming » [[Python & OOP MOC]]
-> - GTNH and other games » [[GTNH MOC]]
+> - IT, servers, networking, device management » [[IT Infrastructure]]
+> - Python, OOP, functional programming » [[Python & OOP]]
+> - GTNH and other games » [[GTNH]]
 > - Not sure yet? Drop it in [[Add]] — it'll cool off there until it's ready to be filed.
 > - For training, [[Ideaverse Map]].
 >
