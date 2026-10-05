@@ -43,50 +43,38 @@
             }
           },
           {
-            "id": "1308f87f0aed0aef",
+            "id": "afcb978886d965d1",
             "type": "leaf",
             "pane-relief:history-v1": {
-              "pos": 0,
+              "pos": 1,
               "stack": [
+                {
+                  "title": "GTNH MOC",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Maps/GTNH MOC.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"GTNH MOC\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":7,\"ch\":0},\"to\":{\"line\":7,\"ch\":0}},\"scroll\":0}"
+                },
                 {
                   "state": "{}",
                   "eState": "{}"
                 },
                 {
-                  "title": "Python - Anonymous Function",
+                  "title": "Home",
                   "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/Python - Anonymous Function.md\",\"mode\":\"preview\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Python - Anonymous Function\"}",
-                  "eState": "{}"
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Home.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Home\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":3,\"ch\":0},\"to\":{\"line\":3,\"ch\":0}},\"scroll\":10.68038939928038}"
                 },
                 {
-                  "title": "Quiz Log - Anonymous Functions",
+                  "title": "Python & OOP MOC",
                   "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/Quiz Log - Anonymous Functions.md\",\"mode\":\"preview\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Quiz Log - Anonymous Functions\"}",
-                  "eState": "{}"
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Python & OOP/Python & OOP MOC.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Python & OOP MOC\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":9,\"ch\":0},\"to\":{\"line\":9,\"ch\":0}},\"scroll\":10.625}"
                 },
                 {
-                  "title": "Challenge - Lambda Functions - Build a Transformation Engine",
+                  "title": "Python",
                   "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/Challenge - Lambda Functions - Build a Transformation Engine.md\",\"mode\":\"preview\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Challenge - Lambda Functions - Build a Transformation Engine\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Cat6 Cables",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/Cat6 Cables.md\",\"mode\":\"preview\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Cat6 Cables\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "2026 06 16 - Webserver Updates",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Sessions/2026 06 16 - Webserver Updates.md\",\"mode\":\"preview\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"2026 06 16 - Webserver Updates\"}",
-                  "eState": "{\"scroll\":0}"
-                },
-                {
-                  "title": "2026 06 12 - MOOP Inheritance",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Sessions/2026 06 12 - MOOP Inheritance.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"2026 06 12 - MOOP Inheritance\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Efforts/On/Python.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Python\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":5,\"ch\":0},\"to\":{\"line\":5,\"ch\":0}}}"
                 }
               ]
             },
@@ -94,7 +82,7 @@
               "type": "markdown",
               "state": {
                 "file": "Efforts/On/Python.md",
-                "mode": "preview",
+                "mode": "source",
                 "source": false,
                 "backlinks": true,
                 "backlinkOpts": {
@@ -110,9 +98,42 @@
               "icon": "lucide-file",
               "title": "Python"
             }
+          },
+          {
+            "id": "f5fd72f6d213ead9",
+            "type": "leaf",
+            "pane-relief:history-v1": {
+              "pos": 0,
+              "stack": [
+                {
+                  "state": "{}",
+                  "eState": "{}"
+                }
+              ]
+            },
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "x/+ About x.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "+ About x"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -219,7 +240,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Efforts/On/Python.md",
+                "file": "x/+ About x.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -242,7 +263,7 @@
                   "repelStrength": 10,
                   "linkStrength": 1,
                   "linkDistance": 250,
-                  "scale": 0.7046628712544053,
+                  "scale": 0.7046628712544051,
                   "close": true
                 }
               },
@@ -416,7 +437,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Efforts/On/Python.md",
+                "file": "x/+ About x.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -480,35 +501,41 @@
   },
   "active": "dddbab8b18fd423a",
   "lastOpenFiles": [
-    "+/Python - Anonymous Function.md",
-    "Efforts/On/Python.md",
-    "+/Quiz Log - Anonymous Functions.md",
-    "+/Challenge - Lambda Functions - Build a Transformation Engine.md",
-    "+/Cat6 Cables.md",
-    "Sessions/2026 06 16 - Webserver Updates.md",
-    "Sessions/2026 06 12 - MOOP Inheritance.md",
-    "AIOS/History/Dossier - Sam Benson.md",
-    "Efforts/On/Webservers.md",
+    "x/Canvases",
     "Home.md",
+    "Efforts/On/Python.md",
+    "Maps/GTNH MOC.md",
+    "Atlas/Python & OOP/Python & OOP MOC.md",
+    "Maps/Python & OOP MOC.md",
+    "Maps/IT Infrastructure MOC.md",
     "Maps/Views.md",
-    "Maps/Sessions.md",
-    "Maps/Relate.md",
-    "Maps/Calendar.md",
-    "Maps/Add.md",
-    "Ideaverse Lite - Release Notes.md",
-    "Ideaverse Map.md",
-    "Home Basic.md",
+    "+/methods-explainer.html",
+    "+/method test.md",
+    "Atlas/Python & OOP/Object.md",
+    "Sessions/2026 06 16 - Webserver Updates.md",
+    "Atlas/Gaming/GTNH/GTNH MOC.md",
+    "Atlas/IT Infrastructure/IT Infrastructure MOC.md",
+    "Atlas/Gaming/GTNH/Pig Iron.md",
+    "Atlas/Gaming/GTNH/GTNH - Tasks.md",
+    "Atlas/Gaming/GTNH/GTNH - Power.md",
+    "Atlas/Gaming/GTNH/GTNH - Chains.md",
+    "Atlas/Gaming/GTNH/GTNH - Bees.md",
+    "Atlas/Python & OOP/Challenges - Python - Prepare Adventurer Rankings.md",
+    "Atlas/Python & OOP/Challenge - Tuples - Count Market Items.md",
+    "Atlas/Python & OOP/Challenge - Lambda Functions - Build a Transformation Engine.md",
+    "Atlas/Python & OOP/Quiz Log - First-Class Functions.md",
+    "Atlas/Python & OOP/Quiz Log - Anonymous Functions.md",
+    "Atlas/Python & OOP/first-class functions.md",
+    "Atlas/Python & OOP/Python Variable Types.md",
+    "Atlas/Python & OOP/Python Dictionaries.md",
+    "Atlas/Gaming/GTNH",
+    "Atlas/Gaming",
+    "Atlas/Python & OOP",
+    "Atlas/IT Infrastructure",
+    "Atlas",
     "x/Images/Pasted image 20260925093938.png",
     "x/Images/Pasted image 20260924164700.png",
-    "Calendar/2026-09-29.md",
-    "+/GTNH - Power.md",
-    "+/GTNH - Chains.md",
-    "GTNH.canvas",
-    "+/Quiz Log - First-Class Functions.md",
-    "+/GTNH - Bees.md",
-    "Calendar/2026-09-14.md",
-    "Calendar/2026-08-10.md",
-    "Sessions/2026 06 12 - A better way to structure my notes.md",
+    "x/Canvases/GTNH.canvas",
     "x/Images/GTNH - Wood - Charcoal + Wood Vinegar.png",
     "x/Images/GTNH - Hydrogen + CO - Methanol.png",
     "x/Images/GTNH - Phosphate - Oxygen + Phosphorus Dust.png",
@@ -521,12 +548,6 @@
     "AIOS/Skills",
     "AIOS/Maps",
     "AIOS/History",
-    "AIOS",
-    "x/HTML/methods-explainer.html",
-    "x/HTML",
-    "x/untitled folder",
-    "methods-explainer.html",
-    "+/methods-explainer.html",
     "Atlas/Utilities/Canvases/2023-03-20 - Review, Brain Dump, Imagine, Prioritize.canvas",
     "Atlas/Utilities/Canvases/LYT W10 Calendar Canvas.canvas",
     "Atlas/Utilities/Canvases/LYT Ship Dashboard.canvas",
