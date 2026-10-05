@@ -14,13 +14,13 @@ Why is map() considered a higher-order function?
 ?
 Because it takes a function as one of its arguments
 map() is higher-order because it accepts a function as an input. It returns a map object (an iterator), not a function.
-<!--SR:!2026-08-31,3,250-->
+<!--SR:!2026-09-30,8,250-->
 
 What happens the moment you write doubled = map(lambda x: x * 2, [1, 2, 3]), before anything else runs?
 ?
 Nothing is computed — a map object is created holding func and iter([1,2,3])
 map() is lazy — creating the map object does zero work on the values. It just stores references to func and the iterable's iterator.
-<!--SR:!2026-08-29,1,230-->
+<!--SR:!2026-09-23,1,210-->
 
 letters_iter = iter(['a','b']); shouted = map(str.upper, letters_iter). After calling next(shouted) once, what state is letters_iter in?
 ?
