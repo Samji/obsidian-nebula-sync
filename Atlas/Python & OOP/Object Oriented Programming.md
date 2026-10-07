@@ -1,6 +1,6 @@
 ---
 related:
-  - "[[Python]]"
+  - "[[Efforts/On/Python]]"
   - "[[Functional Programming]]"
 ---
 A pattern for writing clean and maintainable code

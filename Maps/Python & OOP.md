@@ -2,7 +2,7 @@
 up:
   - "[[Home]]"
 related:
-  - "[[Python]]"
+  - "[[Efforts/On/Python]]"
 created: 2026-10-05
 in:
   - "[[Views]]"
