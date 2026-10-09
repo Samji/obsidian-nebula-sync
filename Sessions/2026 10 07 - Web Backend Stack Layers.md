@@ -1,4 +1,4 @@
-{runtime layer}Language Specification(Frameworks/Librarys):
+webserver->database connector->{runtime layer}Language Specification(Frameworks/Librarys):
 Apache->{PHP-FPM}PHP(Laravel, Symphony, Joomla, Wordpress)
 Apache->Gunicorn->{CPython}Python(Django, Flask, FastAPI)
 Apache->Go
@@ -9,7 +9,7 @@ Kotlin
 Rust(Axum, Actix Web)
 Elixir(Phoenix)
 Perl
-Apache->{Node.js}Javascript(Express,js, Nest.js, Fastify, Koa.js, Hapi.js, Adonis.js)
+Apache->Prisma/Sequelize/Mongoose->{Node.js}Javascript(Express,js, Nest.js, Fastify, Koa.js, Hapi.js, Adonis.js)
 
 Apache forwards http requests to the app server (Puma, Gunicorn, a Node process) or to PHP-FPM, which runs the code
 
