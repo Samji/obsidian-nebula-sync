@@ -43,7 +43,7 @@
             }
           },
           {
-            "id": "1308f87f0aed0aef",
+            "id": "0c75e9b9e2bb4210",
             "type": "leaf",
             "pane-relief:history-v1": {
               "pos": 0,
@@ -51,50 +51,14 @@
                 {
                   "state": "{}",
                   "eState": "{}"
-                },
-                {
-                  "title": "Python - Anonymous Function",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/Python - Anonymous Function.md\",\"mode\":\"preview\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Python - Anonymous Function\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Quiz Log - Anonymous Functions",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/Quiz Log - Anonymous Functions.md\",\"mode\":\"preview\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Quiz Log - Anonymous Functions\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Challenge - Lambda Functions - Build a Transformation Engine",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/Challenge - Lambda Functions - Build a Transformation Engine.md\",\"mode\":\"preview\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Challenge - Lambda Functions - Build a Transformation Engine\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "Cat6 Cables",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/Cat6 Cables.md\",\"mode\":\"preview\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Cat6 Cables\"}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "2026 06 16 - Webserver Updates",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Sessions/2026 06 16 - Webserver Updates.md\",\"mode\":\"preview\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"2026 06 16 - Webserver Updates\"}",
-                  "eState": "{\"scroll\":0}"
-                },
-                {
-                  "title": "2026 06 12 - MOOP Inheritance",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Sessions/2026 06 12 - MOOP Inheritance.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"2026 06 12 - MOOP Inheritance\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
                 }
               ]
             },
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Efforts/On/Python.md",
-                "mode": "preview",
+                "file": "+/expressjs.md",
+                "mode": "source",
                 "source": false,
                 "backlinks": true,
                 "backlinkOpts": {
@@ -108,7 +72,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Python"
+              "title": "expressjs"
             }
           }
         ],
@@ -165,7 +129,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "[\"tags\"]",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -219,7 +183,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Efforts/On/Python.md",
+                "file": "+/expressjs.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -416,7 +380,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Efforts/On/Python.md",
+                "file": "+/expressjs.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -471,44 +435,34 @@
       "periodic-notes:Open today's daily note": false,
       "darlal-switcher-plus:Open in Headings Mode": false,
       "darlal-switcher-plus:Open Symbols for the active editor": false,
+      "obsidian42-brat:BRAT": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "callout-manager:Insert Callout": false,
-      "obsidian42-brat:BRAT": false,
       "obsidian-git:Open Git source control": false,
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "dddbab8b18fd423a",
+  "active": "0c75e9b9e2bb4210",
   "lastOpenFiles": [
-    "+/Python - Anonymous Function.md",
-    "Efforts/On/Python.md",
-    "+/Quiz Log - Anonymous Functions.md",
-    "+/Challenge - Lambda Functions - Build a Transformation Engine.md",
-    "+/Cat6 Cables.md",
+    "Home.md",
+    "Sessions/2026 06 12 - A better way to structure my notes.md",
     "Sessions/2026 06 16 - Webserver Updates.md",
     "Sessions/2026 06 12 - MOOP Inheritance.md",
-    "AIOS/History/Dossier - Sam Benson.md",
-    "Efforts/On/Webservers.md",
-    "Home.md",
-    "Maps/Views.md",
-    "Maps/Sessions.md",
-    "Maps/Relate.md",
-    "Maps/Calendar.md",
-    "Maps/Add.md",
-    "Ideaverse Lite - Release Notes.md",
-    "Ideaverse Map.md",
-    "Home Basic.md",
+    "Efforts/On/Python.md",
+    "+/expressjs.md",
+    "+/Challenge - Lambda Functions - Build a Transformation Engine.md",
     "x/Images/Pasted image 20260925093938.png",
     "x/Images/Pasted image 20260924164700.png",
     "Calendar/2026-09-29.md",
-    "+/GTNH - Power.md",
-    "+/GTNH - Chains.md",
-    "GTNH.canvas",
-    "+/Quiz Log - First-Class Functions.md",
     "+/GTNH - Bees.md",
     "Calendar/2026-09-14.md",
     "Calendar/2026-08-10.md",
-    "Sessions/2026 06 12 - A better way to structure my notes.md",
+    "+/GTNH - Chains.md",
+    "GTNH.canvas",
+    "+/2026 06 12 - MOOP Inheritance.md",
+    "+/Python - Built-in Functions - map.md",
+    "+/Iterators - object, not class.md",
+    "+/temp.md",
     "x/Images/GTNH - Wood - Charcoal + Wood Vinegar.png",
     "x/Images/GTNH - Hydrogen + CO - Methanol.png",
     "x/Images/GTNH - Phosphate - Oxygen + Phosphorus Dust.png",
@@ -517,6 +471,16 @@
     "x/Images/GTNH - Sugar - Oxygen.png",
     "x/Images/GTNH - Sugar Cane - Sugar.png",
     "x/Images/GTNH - Sugar Beet - Sugar.png",
+    "+/GTNH - Power.md",
+    "+/EVE - Apoc Pack.md",
+    "+/Quiz Log - First-Class Functions.md",
+    "+/GTNH - Tasks.md",
+    "+/Quiz Log - Anonymous Functions.md",
+    "+/Functional Programming.md",
+    "+/Python.md",
+    "+/RSL Day 1 plan.md",
+    "+/Pig Iron.md",
+    "+/Fibre Optic Cables.md",
     "x/Images/IMG_8766.heic",
     "AIOS/Skills",
     "AIOS/Maps",
