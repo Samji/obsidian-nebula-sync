@@ -1,6 +1,6 @@
 ---
 up:
-  - "[[Python]]"
+  - "[[Efforts/On/Python]]"
 ---
 Used to store data values in `key` -> `value` pairs.
 Dictionaries are a great way to store groups of information

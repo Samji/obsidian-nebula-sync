@@ -5,14 +5,27 @@ obsidianUIMode: preview
 Your launchpad and home base. That's here. That's **home**.
 
 > [!Map]- # Atlas
-> > *Where would you like to go?*
+> > *Where would you like to go, and where does new stuff belong?*
 > 
-> - To do inspired work, go to [[Add]], [[Relate]], and [[Communicate]].
+> - To do inspired work, go to [[Add]] and [[Relate]].
 >   
 > ![[mckie-ship-and-sea-mid-narrow-.jpg|400]]
-> - To launch into your knowledge, try out: [[Library]] | [[People Map]] | [[Sources]].
-> - To catalyze your mind, go to your [[Thinking Map]] and [[Concepts]]. 
-> - For grounding, [[Life Map]]. For training, [[Ideaverse Map]]. For rules, [[Meta PKM]].
+> - IT, servers, networking, device management » [[IT Infrastructure]]
+> - Python, OOP, functional programming » [[Python & OOP]]
+> - GTNH and other games » [[GTNH]]
+> - Not sure yet? Drop it in [[Add]] — it'll cool off there until it's ready to be filed.
+> - For training, [[Ideaverse Map]].
+>
+> > [!Box]+ ### Recently touched (last 30 days)
+> > ``` dataview
+> > TABLE WITHOUT ID
+> >  file.link as "",
+> >  file.mtime as "Updated"
+> > FROM "Atlas" OR "Efforts" OR "Sessions"
+> > WHERE file.mtime >= date(today) - dur(30 days)
+> > SORT file.mtime desc
+> > LIMIT 15
+> > ```
 
 > [!Calendar]- # Calendar
 > > *What's on your mind?* 

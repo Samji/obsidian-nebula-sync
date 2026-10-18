@@ -1,6 +1,6 @@
 ---
 related:
-  - "[[Python]]"
+  - "[[Efforts/On/Python]]"
   - "[[Object Oriented Programming]]"
 ---
 Compose Functions instead of mutating state

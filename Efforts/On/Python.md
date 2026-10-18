@@ -1,6 +1,7 @@
 ---
 related:
-  - "[[Object Oriented Programming]]"
+  - "[[Python & OOP]]"
+rank: 5
 ---
 Very popular programming language
 great for:
@@ -14,3 +15,5 @@ not so good at:
 - graphical user interfaces
 
 use snake_case for variable names
+
+Atlas: [[Python & OOP]]

@@ -1,6 +1,6 @@
 ---
 up:
-  - "[[Python]]"
+  - "[[Efforts/On/Python]]"
 ---
 A function defined without being bound to a name at creation time
 
