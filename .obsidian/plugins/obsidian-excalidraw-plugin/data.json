@@ -62,6 +62,7 @@
   "penModeDoubleTapEraser": true,
   "penModeSingleFingerPanning": true,
   "penModeCrosshairVisible": false,
+  "panWithRightMouseButton": false,
   "renderImageInMarkdownReadingMode": false,
   "renderImageInHoverPreviewForMDNotes": false,
   "renderImageInMarkdownToPDF": false,
@@ -61214,7 +61215,6 @@
     "margin": "normal"
   },
   "disableContextMenu": false,
-  "panWithRightMouseButton": false,
   "onceOffGPTVersionReset": true,
   "autosave": true,
   "autosaveInterval": 15000,

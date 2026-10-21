@@ -41,174 +41,8 @@
               "icon": "lucide-file",
               "title": "Home"
             }
-          },
-          {
-            "id": "8478734cc5bcb9d4",
-            "type": "leaf",
-            "pane-relief:history-v1": {
-              "pos": 0,
-              "stack": [
-                {
-                  "state": "{}",
-                  "eState": "{}"
-                },
-                {
-                  "title": "nodejs",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/nodejs.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"nodejs\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
-                },
-                {
-                  "title": "expressjs",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/expressjs.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"expressjs\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":4,\"ch\":8},\"to\":{\"line\":4,\"ch\":8}},\"scroll\":0}"
-                },
-                {
-                  "title": "nodejs",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/nodejs.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"nodejs\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":21},\"to\":{\"line\":0,\"ch\":21}}}"
-                },
-                {
-                  "title": "Node - expressjs - pug",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Efforts/On/Node - expressjs - pug.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Node - expressjs\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}},\"scroll\":0}"
-                },
-                {
-                  "title": "2026 10 07 - Web Backend Stack Layers",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Sessions/2026 10 07 - Web Backend Stack Layers.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"2026 10 07 - Web Backend Stack Layers\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":67,\"ch\":75},\"to\":{\"line\":67,\"ch\":75}},\"scroll\":42.338541666666664}"
-                },
-                {
-                  "title": "Python",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/Programming Languages/Python.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Python\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}},\"scroll\":1.8333333333333335}"
-                },
-                {
-                  "title": "Website Styling - Bursley",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/Website Styling - Bursley.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Website Styling - Bursley\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":9,\"ch\":46},\"to\":{\"line\":9,\"ch\":46}},\"scroll\":0}"
-                },
-                {
-                  "title": "2026 06 16 - Webserver Updates",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Sessions/2026 06 16 - Webserver Updates.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"2026 06 16 - Webserver Updates\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":4,\"ch\":0},\"to\":{\"line\":4,\"ch\":0}},\"scroll\":210.03580729166666}"
-                },
-                {
-                  "title": "check-restarts script",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Atlas/IT Infrastructure/check-restarts script.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"check-restarts script\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}},\"scroll\":144.38095238095238}"
-                },
-                {
-                  "title": "Website Styling - Bursley",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"+/Website Styling - Bursley.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"Website Styling - Bursley\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":6,\"ch\":61},\"to\":{\"line\":6,\"ch\":61}},\"scroll\":0}"
-                }
-              ]
-            },
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "+/expressjs.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "expressjs"
-            }
-          },
-          {
-            "id": "d1c368e6c508da8b",
-            "type": "leaf",
-            "pane-relief:history-v1": {
-              "pos": 1,
-              "stack": [
-                {
-                  "title": "2026-10-21",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Calendar/2026-10-21.md\",\"mode\":\"source\",\"source\":false,\"backlinks\":true,\"backlinkOpts\":{\"collapseAll\":false,\"extraContext\":false,\"sortOrder\":\"alphabetical\",\"showSearch\":false,\"searchQuery\":\"\",\"backlinkCollapsed\":false,\"unlinkedCollapsed\":true}},\"icon\":\"lucide-file\",\"title\":\"2026-10-21\"}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
-                },
-                {
-                  "state": "{}",
-                  "eState": "{}"
-                }
-              ]
-            },
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Efforts/On/Node - expressjs - pug.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Node - expressjs - pug"
-            }
-          },
-          {
-            "id": "a3669aa4b6c8c7ac",
-            "type": "leaf",
-            "pane-relief:history-v1": {
-              "pos": 0,
-              "stack": [
-                {
-                  "state": "{}",
-                  "eState": "{}"
-                }
-              ]
-            },
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Calendar/2026-10-21.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "2026-10-21"
-            }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -261,7 +95,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "node",
+                "query": "[\"tags\"]",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -287,7 +121,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "+/GTNH - Chains.md"
+                "file": "Atlas/Gaming/GTNH/GTNH - Chains.md"
               },
               "icon": "lucide-info",
               "title": "File properties"
@@ -315,7 +149,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "Calendar/2026-10-21.md",
+                "file": "Home.md",
                 "options": {
                   "collapse-filter": true,
                   "search": "",
@@ -338,7 +172,7 @@
                   "repelStrength": 10,
                   "linkStrength": 1,
                   "linkDistance": 250,
-                  "scale": 0.4697752475029367,
+                  "scale": 0.7046628712544053,
                   "close": true
                 }
               },
@@ -512,7 +346,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Calendar/2026-10-21.md",
+                "file": "Home.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -567,62 +401,63 @@
       "periodic-notes:Open today's daily note": false,
       "darlal-switcher-plus:Open in Headings Mode": false,
       "darlal-switcher-plus:Open Symbols for the active editor": false,
+      "obsidian42-brat:BRAT": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "callout-manager:Insert Callout": false,
-      "obsidian42-brat:BRAT": false,
       "obsidian-git:Open Git source control": false,
       "obsidian-spaced-repetition:Review flashcards": false
     }
   },
-  "active": "a3669aa4b6c8c7ac",
+  "active": "dda4e4ffa148d2df",
   "lastOpenFiles": [
-    "Efforts/On/Node - expressjs - pug.md",
-    "Calendar/2026-10-21.md",
-    "Calendar/2026-10-20.md",
-    "x/Images/Pasted image 20261020140608.png",
-    "x/Images/Pasted image 20261020103454.png",
-    "+/expressjs.md",
-    "x/Images/Pasted image 20261019154751.png",
-    "x/Images/Pasted image 20261019154714.png",
-    "+/nodejs.md",
-    "x/Images/Pasted image 20261019150538.png",
-    "x/Images/Pasted image 20261019150443.png",
-    "x/Images/Pasted image 20261019150337.png",
+    "+/Website Styling - Bursley.md",
+    "+/CCSC - New Staff.md",
+    "x/Canvases/GTNH.canvas",
+    "Atlas/Gaming/GTNH/GTNH - Chains.md",
+    "Home.md",
+    "Atlas/Gaming/GTNH/GTNH - Oil.md",
+    "+/Idleon Tower Defence.md",
+    "Atlas/Gaming/GTNH/GTNH - Power.md",
+    "Atlas/Gaming/GTNH/GTNH - Tasks.md",
+    "Atlas/Gaming/GTNH/GTNH - Bees.md",
     "Sessions/2026 10 07 - Web Backend Stack Layers.md",
     "Atlas/Programming Languages/Python.md",
-    "+/Website Styling - Bursley.md",
-    "Atlas/Gaming/GTNH/GTNH - Oil.md",
-    "x/Images/Bursley Footer box-shadow.png",
-    "Sessions/2026 06 16 - Webserver Updates.md",
-    "Atlas/IT Infrastructure/check-restarts script.md",
-    "Home.md",
-    "+/CCSC - New Staff.md",
-    "Efforts/On/Webservers.md",
     "Atlas/Programming Languages",
-    "Maps/Python & OOP.md",
-    "Sessions/2026 06 12 - MOOP Inheritance.md",
-    "+/temp.md",
-    "Calendar/2026-06-14.md",
-    "Calendar/2026-06-15.md",
-    "Calendar/2026-06-16.md",
-    "Calendar/2026-06-17.md",
-    "Calendar/2026-06-18.md",
-    "Calendar/2026-06-22.md",
-    "Calendar/2026-06-24.md",
-    "Calendar/2026-06-24 - Money.md",
-    "Maps/GTNH.md",
+    "+/nodejs.md",
+    "+/expressjs.md",
+    "+/GTNH - Chains.md",
     "x/Canvases",
-    "+/methods-explainer.html",
+    "Atlas/Python & OOP/Quiz Log - First-Class Functions.md",
+    "Atlas/Python & OOP/Quiz Log - Anonymous Functions.md",
+    "Atlas/Python & OOP/Python Variable Types.md",
+    "Atlas/Python & OOP/Python Dictionaries.md",
+    "Atlas/Python & OOP/Python - Tuple.md",
+    "Atlas/Python & OOP/Python - Built-in Functions - map.md",
+    "Atlas/Python & OOP/Python - Anonymous Function.md",
+    "Atlas/Python & OOP/Polymorphism.md",
+    "Atlas/Python & OOP/Object.md",
+    "Atlas/Python & OOP/Object Oriented Programming.md",
+    "Atlas/Python & OOP/Iterators - object, not class.md",
+    "Atlas/Python & OOP/Method.md",
     "Atlas/Gaming/GTNH",
-    "Atlas/Gaming",
     "Atlas/Python & OOP",
     "Atlas/IT Infrastructure",
+    "Atlas/Gaming",
     "Atlas",
+    "GTNH.canvas",
     "x/Images/Pasted image 20260925093938.png",
     "x/Images/Pasted image 20260924164700.png",
-    "x/Canvases/GTNH.canvas",
+    "x/Images/GTNH - Wood - Charcoal + Wood Vinegar.png",
+    "x/Images/GTNH - Hydrogen + CO - Methanol.png",
+    "x/Images/GTNH - Phosphate - Oxygen + Phosphorus Dust.png",
+    "x/Images/GTNH - Compressed Air - Oxygen + Nitrogen.png",
+    "x/Images/GTNH - Compressed Air - Oxygen + Nitrogen OLD.png",
+    "x/Images/GTNH - Sugar - Oxygen.png",
+    "x/Images/GTNH - Sugar Cane - Sugar.png",
+    "x/Images/GTNH - Sugar Beet - Sugar.png",
     "x/Images/IMG_8766.heic",
     "AIOS/Skills",
+    "AIOS/Maps",
     "Atlas/Utilities/Canvases/2023-03-20 - Review, Brain Dump, Imagine, Prioritize.canvas",
     "Atlas/Utilities/Canvases/LYT W10 Calendar Canvas.canvas",
     "Atlas/Utilities/Canvases/LYT Ship Dashboard.canvas",
@@ -630,7 +465,6 @@
     "Atlas/Utilities/Canvases/Obsidian Canvas MOC.canvas",
     "Atlas/Utilities/Canvases/Ship of the Sensemaker.canvas",
     "Atlas/Utilities/Canvases/LYT 2023 Rules.canvas",
-    "Atlas/Utilities/Canvases/LYT Book Framing.canvas",
-    "Atlas/Utilities/Canvases/LYT Nick Weekly Schedule.canvas"
+    "Atlas/Utilities/Canvases/LYT Book Framing.canvas"
   ]
 }

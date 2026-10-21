@@ -61,11 +61,6 @@ Raw Gasoline
 | Severe   | 10      | 10     | 300      | 700     | 100    |
 
 #### Light Fuel
-
-| LCR(circuit) | Sulfuric Light Fuel | Hydrogen | ->  | Light Fuel | Hydrogen Sulfide |
-| ------------ | ------------------- | -------- | --- | ---------- | ---------------- |
-| 4            | 12000               | 2000     |     | 12000      | 1000             |
-
 Diesel (Light Fuel + Heavy Fuel)
 
 ##### Cracking (distillation tower)
@@ -84,10 +79,6 @@ Diesel (Light Fuel + Heavy Fuel)
 
 ----
 #### Heavy Fuel
-
-| LCR(circuit) | Sulfuric Light Fuel | Hydrogen | ->  | Light Fuel | Hydrogen Sulfide |
-| ------------ | ------------------- | -------- | --- | ---------- | ---------------- |
-| 4            | 8000                | 2000     |     | 8000       | 1000             |
 
 Diesel (Light Fuel + Heavy Fuel)
 
