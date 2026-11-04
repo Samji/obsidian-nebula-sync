@@ -3,8 +3,9 @@ change the font and font styling
 add the css templates
 turn on articles showing headings in global article config
 rename parent information menu item to parents
-rearrange the left or right menu drop downs for each dropdown in main menu so it looks nice
-add a background colour and make the footer white background?
+rearrange the left or right menu drop downs for each dropdown in main menu so it looks nice:
+![[Pasted image 20261104130032.png]]
+add a background colour and make the footer white background
 
 ### Main Template
 Basic -> Page Settings -> Background Color: :) E9EAEA
