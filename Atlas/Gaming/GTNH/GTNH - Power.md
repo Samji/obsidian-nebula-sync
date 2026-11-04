@@ -1,3 +1,9 @@
+LV DOWN - 4 x HV
+MV Upstairs - 1 x MV
+MV DOWN - 1 x HV 5 x MV 3 x LV
+HV UP 1 x HV
+Power Rm - 2 x MV 5 x LV
+
 20 ticks per second
 currently 2x2x3 low pressure need 3 coke ovens
 

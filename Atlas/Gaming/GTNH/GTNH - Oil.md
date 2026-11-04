@@ -33,14 +33,13 @@ Raw Gasoline
 
 
 ----
-#### Naphtheric Acid
+#### Naphtheric Acid - void
 Weed-EX 9000
 Cobalt II Naphthenate Dust
 
 ----
-#### Refinery Gas (Sulfuric Gas)
+#### Refinery Gas (Sulfuric Gas) - severe steam crack
 Raw Gasoline
-
 ##### Distillation
 
 |      | Butane | Propane | Ethane | Methane | Helium |
@@ -78,7 +77,7 @@ Diesel (Light Fuel + Heavy Fuel)
 | Severe   | 50         | 100     | 30      | 150     | 65     | 50        | 50      | 250     | 50     | 250      | 250     |
 
 ----
-#### Heavy Fuel
+#### Heavy Fuel - distil into Toluene Benzene Phenol
 
 Diesel (Light Fuel + Heavy Fuel)
 
