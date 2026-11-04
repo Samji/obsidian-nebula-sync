@@ -16,16 +16,28 @@ height: 200
 
 Here's the full Astroid settings table for Bursley, with the colours and typography together:
 
-**Colours**
+# Colours
+**Bursley**
 
-|Setting|Value|
-|---|---|
-|Body text|`#212529`|
-|Body link|`#1772cc`|
-|Link hover|`#104e8b`|
-|Heading colour|`#104e8b`|
+| Setting        | Value     |
+| -------------- | --------- |
+| Body text      | `#212529` |
+| Body link      | `#1772cc` |
+| Link hover     | `#104e8b` |
+| Heading colour | `#104e8b` |
+**Chesterton**
 
-**Typography** (set on Global only, and clear the other screen sizes)
+| Setting                        | Value     |
+| ------------------------------ | --------- |
+| Body text                      | `#212529` |
+| Body link                      | `#e01a29` |
+| Link hover                     | `#a9131f` |
+| Heading colour                 | `#c41724` |
+| Dropdown link active and hover | `#a9131f` |
+
+
+# Typography
+(set on Global only, and clear the other screen sizes)
 
 | Element | Font      | Size    | Weight                          | Line height                                    |
 | ------- | --------- | ------- | ------------------------------- | ---------------------------------------------- |
