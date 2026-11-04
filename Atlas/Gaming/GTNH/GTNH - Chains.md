@@ -25,3 +25,5 @@ always remember you may need a worse circuit to make the next tier circuits unti
 
 chlorine needs automating through salty root / water
 ethylene needs automating
+
+Flourine - Bastnasite Dust (6 x dust = 1000L) Topaz Dust Blue Topaz Dust Lepidolite
