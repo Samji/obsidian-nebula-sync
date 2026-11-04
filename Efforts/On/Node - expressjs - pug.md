@@ -53,3 +53,36 @@ Node invokes the callback handed to http.createServer() - in this case 'app' - a
 ##### routes/index.js
 ![[Pasted image 20261020140608.png]]
 
+Express's app function is really a dispatcher over an internal array of everything that was registered with app.use() in the order they were added in app.js.
+Each entry either calls:
+- next() - meaning I'm done pass it to the next one in line
+- ends the response itself - stop here nothing after me runs for this request
+
+for the three example initial requests the walk starts the same way:
+**app.use(logger('dev'))**
+- logger('dev') **(Morgan)** - registers a hook that will log the request/response summary once the response finishes then immediately calls next() to let the request keep moving
+	- this accounts for the status code
+	- this accounts for the timing
+	- its logged on completion, not entry, even though the hook attaches at the start of the chain
+**app.use(express.json())**
+- checks the Content-Type header - these are get requests with no body - nothing to parse
+- calls next()
+**app.use(express.urlencoded({ extended: false }))**
+- no form body - nothing to parse
+- calls next()
+**app.use(cookieParser())**
+- parses any Cookie header into req.cookies
+- calls next()
+
+##### GET /
+**app.use(express.static(path.join(dirname, 'public')))**
+- checks the public folder for a file that matches the url path / 
+- there is no public/index.html
+- calls next()
+
+**app.use('/', indexRouter)**
+- var indexRouter = require('./routes/index')
+- indexRouter is invoked as a function passing it the req and res objects that have been flowing through the whole chain since Node's HTTP parser first created them plus a next function that if called resumes the outer apps stack
+**res.render('index', { title: 'Express' })**
+- renders the pug view
+- ends the response

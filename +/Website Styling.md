@@ -3,8 +3,9 @@ change the font and font styling
 add the css templates
 turn on articles showing headings in global article config
 rename parent information menu item to parents
-rearrange the left or right menu drop downs for each dropdown in main menu so it looks nice
-add a background colour and make the footer white background?
+rearrange the left or right menu drop downs for each dropdown in main menu so it looks nice:
+![[Pasted image 20261104130032.png]]
+add a background colour and make the footer white background
 
 ### Main Template
 Basic -> Page Settings -> Background Color: :) E9EAEA
@@ -15,16 +16,28 @@ height: 200
 
 Here's the full Astroid settings table for Bursley, with the colours and typography together:
 
-**Colours**
+# Colours
+**Bursley**
 
-|Setting|Value|
-|---|---|
-|Body text|`#212529`|
-|Body link|`#1772cc`|
-|Link hover|`#104e8b`|
-|Heading colour|`#104e8b`|
+| Setting        | Value     |
+| -------------- | --------- |
+| Body text      | `#212529` |
+| Body link      | `#1772cc` |
+| Link hover     | `#104e8b` |
+| Heading colour | `#104e8b` |
+**Chesterton**
 
-**Typography** (set on Global only, and clear the other screen sizes)
+| Setting                        | Value     |
+| ------------------------------ | --------- |
+| Body text                      | `#212529` |
+| Body link                      | `#e01a29` |
+| Link hover                     | `#a9131f` |
+| Heading colour                 | `#c41724` |
+| Dropdown link active and hover | `#a9131f` |
+
+
+# Typography
+(set on Global only, and clear the other screen sizes)
 
 | Element | Font      | Size    | Weight                          | Line height                                    |
 | ------- | --------- | ------- | ------------------------------- | ---------------------------------------------- |
