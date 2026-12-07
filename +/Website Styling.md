@@ -5,8 +5,8 @@ turn on articles showing headings in global article config
 rename parent information menu item to parents
 rearrange the left or right menu drop downs for each dropdown in main menu so it looks nice:
 ![[Pasted image 20261104130032.png]]
-add a background colour and make the footer white background
-
+add a background colour in the template settings and make the footer white background
+![[Pasted image 20261125100411.png]]
 ### Main Template
 Basic -> Page Settings -> Background Color: :) E9EAEA
 
@@ -26,6 +26,15 @@ Here's the full Astroid settings table for Bursley, with the colours and typogra
 | Link hover     | `#104e8b` |
 | Heading colour | `#104e8b` |
 **Chesterton**
+
+| Setting                        | Value     |
+| ------------------------------ | --------- |
+| Body text                      | `#212529` |
+| Body link                      | `#e01a29` |
+| Link hover                     | `#a9131f` |
+| Heading colour                 | `#c41724` |
+| Dropdown link active and hover | `#a9131f` |
+**Churchfields**
 
 | Setting                        | Value     |
 | ------------------------------ | --------- |
