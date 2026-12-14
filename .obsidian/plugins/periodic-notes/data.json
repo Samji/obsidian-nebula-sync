@@ -11,21 +11,21 @@
         "format": "",
         "folder": "Calendar",
         "openAtStartup": false,
-        "templatePath": "Atlas/Utilities/Templates/Template, Properties, Daily Note (Kit).md"
+        "templatePath": "x/Templates/Template, Properties, Daily Note (Kit).md"
       },
       "week": {
         "enabled": true,
         "format": "YYYY-MM-[w]ww",
         "folder": "Calendar",
         "openAtStartup": false,
-        "templatePath": "Atlas/Utilities/Templates/Template, Properties, Daily Note (Kit).md"
+        "templatePath": "x/Templates/Template, Properties, Daily Note (Kit).md"
       },
       "month": {
         "enabled": true,
         "format": "",
         "folder": "Calendar",
         "openAtStartup": false,
-        "templatePath": "Atlas/Utilities/Templates/Template, Properties, Daily Note (Kit).md"
+        "templatePath": "x/Templates/Template, Properties, Daily Note (Kit).md"
       },
       "quarter": {
         "enabled": false,
