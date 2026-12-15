@@ -1,0 +1,12 @@
+# Obsidian: per-device state, never synced
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspace
+.obsidian/appearance.json
+.obsidian/themes/Omarchy/
+.obsidian/plugins/obsidian-spaced-repetition/data.json
+conflict-files-obsidian-git.md
+.obsidian/plugins/obsidian-git/obsidian_askpass.sh
+
+# macOS
+.DS_Store
