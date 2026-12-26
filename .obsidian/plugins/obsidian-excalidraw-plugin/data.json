@@ -1,703 +1,126 @@
 {
-  "addDummyTextElement": false,
-  "additionalFonts": [],
-  "aiDefaultImageGenerationModel": "dall-e-3",
-  "aiDefaultMaxOutgoingTokens": 0,
-  "aiDefaultMaxResponseTokens": 0,
-  "aiDefaultMultimodalModel": "gpt-5-mini",
-  "aiDefaultTextModel": "gpt-3.5-turbo-1106",
-  "aiEnabled": true,
-  "aiImageModelConfigs": {
-    "dall-e-2": {
-      "model": "dall-e-2",
-      "providerId": "OpenAI",
-      "supportedSizes": [
-        "256x256",
-        "512x512",
-        "1024x1024"
-      ],
-      "supportsMaskImageEdits": true,
-      "supportsPromptImageTransforms": true
-    },
-    "dall-e-3": {
-      "model": "dall-e-3",
-      "providerId": "OpenAI",
-      "supportedSizes": [
-        "1024x1024",
-        "1792x1024",
-        "1024x1792"
-      ],
-      "supportsMaskImageEdits": false,
-      "supportsPromptImageTransforms": false
-    },
-    "gemini-2.5-flash-image": {
-      "model": "gemini-2.5-flash-image",
-      "providerId": "Google Gemini",
-      "supportedSizes": [
-        "1024x1024",
-        "848x1264",
-        "1264x848",
-        "896x1200",
-        "1200x896",
-        "928x1152",
-        "1152x928",
-        "768x1376",
-        "1376x768",
-        "1584x672"
-      ],
-      "supportsMaskImageEdits": false,
-      "supportsPromptImageTransforms": true
-    },
-    "gemini-3-pro-image-preview": {
-      "model": "gemini-3-pro-image-preview",
-      "providerId": "Google Gemini",
-      "supportedSizes": [
-        "1024x1024",
-        "2048x2048",
-        "4096x4096",
-        "848x1264",
-        "1696x2528",
-        "3392x5056",
-        "1264x848",
-        "2528x1696",
-        "5056x3392",
-        "896x1200",
-        "1792x2400",
-        "3584x4800",
-        "1200x896",
-        "2400x1792",
-        "4800x3584",
-        "928x1152",
-        "1856x2304",
-        "3712x4608",
-        "1152x928",
-        "2304x1856",
-        "4608x3712",
-        "768x1376",
-        "1536x2752",
-        "3072x5504",
-        "1376x768",
-        "2752x1536",
-        "5504x3072",
-        "1584x672",
-        "3168x1344",
-        "6336x2688"
-      ],
-      "supportsMaskImageEdits": false,
-      "supportsPromptImageTransforms": true
-    },
-    "gemini-3.1-flash-image-preview": {
-      "model": "gemini-3.1-flash-image-preview",
-      "providerId": "Google Gemini",
-      "supportedSizes": [
-        "512x512",
-        "1024x1024",
-        "2048x2048",
-        "4096x4096",
-        "424x632",
-        "848x1264",
-        "1696x2528",
-        "3392x5056",
-        "632x424",
-        "1264x848",
-        "2528x1696",
-        "5056x3392",
-        "448x600",
-        "896x1200",
-        "1792x2400",
-        "3584x4800",
-        "600x448",
-        "1200x896",
-        "2400x1792",
-        "4800x3584",
-        "464x576",
-        "928x1152",
-        "1856x2304",
-        "3712x4608",
-        "576x464",
-        "1152x928",
-        "2304x1856",
-        "4608x3712",
-        "384x688",
-        "768x1376",
-        "1536x2752",
-        "3072x5504",
-        "688x384",
-        "1376x768",
-        "2752x1536",
-        "5504x3072",
-        "792x168",
-        "1584x672",
-        "3168x1344",
-        "6336x2688",
-        "256x1024",
-        "512x2048",
-        "1024x4096",
-        "2048x8192",
-        "192x1536",
-        "384x3072",
-        "768x6144",
-        "1536x12288",
-        "1024x256",
-        "2048x512",
-        "4096x1024",
-        "8192x2048",
-        "1536x192",
-        "3072x384",
-        "6144x768",
-        "12288x1536"
-      ],
-      "supportsMaskImageEdits": false,
-      "supportsPromptImageTransforms": true
-    },
-    "gpt-image-1": {
-      "model": "gpt-image-1",
-      "providerId": "OpenAI",
-      "supportedSizes": [
-        "1024x1024",
-        "1536x1024",
-        "1024x1536"
-      ],
-      "supportsMaskImageEdits": true,
-      "supportsPromptImageTransforms": true
-    },
-    "gpt-image-1-mini": {
-      "model": "gpt-image-1-mini",
-      "providerId": "OpenAI",
-      "supportedSizes": [
-        "1024x1024",
-        "1536x1024",
-        "1024x1536"
-      ],
-      "supportsMaskImageEdits": true,
-      "supportsPromptImageTransforms": true
-    },
-    "gpt-image-1.5": {
-      "model": "gpt-image-1.5",
-      "providerId": "OpenAI",
-      "supportedSizes": [
-        "1024x1024",
-        "1536x1024",
-        "1024x1536"
-      ],
-      "supportsMaskImageEdits": true,
-      "supportsPromptImageTransforms": true
-    },
-    "gpt-image-2": {
-      "model": "gpt-image-2",
-      "providerId": "OpenAI",
-      "supportedSizes": [
-        "1024x1024",
-        "1536x1024",
-        "1024x1536",
-        "2048x2048"
-      ],
-      "supportsMaskImageEdits": true,
-      "supportsPromptImageTransforms": true
-    },
-    "grok-imagine-image-pro": {
-      "model": "grok-imagine-image-pro",
-      "providerId": "xAI",
-      "supportedSizes": [
-        "1024x1024"
-      ],
-      "supportsMaskImageEdits": false,
-      "supportsPromptImageTransforms": true
-    },
-    "grok-imagine-image-quality": {
-      "model": "grok-imagine-image-quality",
-      "providerId": "xAI",
-      "supportedSizes": [
-        "1024x1024"
-      ],
-      "supportsMaskImageEdits": false,
-      "supportsPromptImageTransforms": true
-    }
-  },
-  "aiProviderProfiles": {
-    "Anthropic": {
-      "apiKey": "",
-      "baseURL": "https://api.anthropic.com/v1",
-      "provider": "anthropic"
-    },
-    "Google Gemini": {
-      "apiKey": "",
-      "baseURL": "https://generativelanguage.googleapis.com/v1beta",
-      "provider": "google"
-    },
-    "OpenAI": {
-      "apiKey": "",
-      "baseURL": "https://api.openai.com/v1",
-      "provider": "openai"
-    },
-    "OpenAI-compatible": {
-      "apiKey": "",
-      "baseURL": "https://api.openai.com/v1",
-      "provider": "openai-compatible"
-    },
-    "xAI": {
-      "apiKey": "",
-      "baseURL": "https://api.x.ai/v1",
-      "provider": "xai"
-    }
-  },
-  "aiTextModelConfigs": {
-    "claude-sonnet-4-5": {
-      "endpoint": "",
-      "model": "claude-sonnet-4-5",
-      "multimodalSupport": true,
-      "providerId": "Anthropic"
-    },
-    "gemini-2.5-pro": {
-      "endpoint": "",
-      "model": "gemini-2.5-pro",
-      "multimodalSupport": true,
-      "providerId": "Google Gemini"
-    },
-    "gpt-3.5-turbo-1106": {
-      "endpoint": "",
-      "model": "gpt-3.5-turbo-1106",
-      "multimodalSupport": true,
-      "providerId": "OpenAI"
-    },
-    "gpt-5-mini": {
-      "endpoint": "",
-      "model": "gpt-5-mini",
-      "multimodalSupport": true,
-      "providerId": "OpenAI"
-    },
-    "grok-4-fast": {
-      "endpoint": "",
-      "model": "grok-4-fast",
-      "multimodalSupport": true,
-      "providerId": "xAI"
-    }
-  },
-  "aiVerboseLogging": false,
-  "allowCtrlClick": true,
-  "allowImageCache": true,
-  "allowImageCacheInScene": true,
-  "allowJavaScriptFiles": false,
-  "allowPinchZoom": false,
-  "allowWheelZoom": false,
+  "showTabTitlebarButtons": true,
+  "copyLinkToElemenetAnchorTo100": false,
+  "copyFrameLinkByName": false,
+  "disableDoubleClickTextEditing": false,
+  "phoneFooterSafeAreaPadding": false,
+  "tabletFooterSafeAreaPadding": false,
+  "folder": "Atlas/Special/Excalidraw",
+  "libraryFolderPath": "Excalidraw/Libraries",
+  "libraryFileName": "local-library",
+  "libraryStorageMode": "data-json",
+  "libraryMigrationStatus": "pending",
+  "libraryMigrationSnoozeUntil": 0,
+  "cropFolder": "",
   "annotateFolder": "",
-  "annotatePrefix": "annotated_",
-  "annotatePreserveSize": false,
-  "annotateSuffix": "",
-  "areaZoomLimit": 1,
-  "autoExportLightAndDark": false,
-  "autoexportExcalidraw": false,
-  "autoexportPNG": false,
-  "autoexportSVG": false,
-  "autosave": true,
-  "autosaveInterval": 15000,
+  "embedUseExcalidrawFolder": false,
+  "templateFilePath": "Atlas/Special/Excalidraw/Template, Plain.excalidraw",
+  "scriptFolderPath": "Atlas/Special/Excalidraw/Scripts",
+  "allowJavaScriptFiles": false,
+  "storeScriptFilesAsJavaScript": false,
+  "fontAssetsPath": "Excalidraw/CJK Fonts",
+  "loadChineseFonts": false,
+  "loadJapaneseFonts": false,
+  "loadKoreanFonts": false,
+  "compress": true,
+  "decompressForMDView": false,
+  "onceOffCompressFlagReset": true,
   "autosaveIntervalDesktop": 15000,
   "autosaveIntervalMobile": 10000,
-  "autostartScriptFailures": {},
-  "autostartScripts": {},
-  "canvasImmersiveEmbed": true,
-  "compareManifestToPluginVersion": true,
-  "compatibilityMode": false,
-  "compress": true,
-  "copyFrameLinkByName": false,
-  "copyLinkToElemenetAnchorTo100": false,
-  "cropFolder": "",
-  "cropPrefix": "cropped_",
+  "drawingFilenamePrefix": "",
+  "drawingEmbedPrefixWithFilename": true,
+  "drawingFilnameEmbedPostfix": " ",
+  "drawingFilenameDateTime": "YYYY_MM_DD",
+  "useExcalidrawExtension": true,
   "cropSuffix": "",
-  "customPens": [
-    {
-      "backgroundColor": "transparent",
-      "fillStyle": "hachure",
-      "freedrawOnly": false,
-      "penOptions": {
-        "constantPressure": false,
-        "hasOutline": false,
-        "highlighter": false,
-        "options": {
-          "easing": "easeOutSine",
-          "end": {
-            "cap": true,
-            "easing": "linear",
-            "taper": 0
-          },
-          "smoothing": 0.5,
-          "start": {
-            "cap": true,
-            "easing": "linear",
-            "taper": 0
-          },
-          "streamline": 0.5,
-          "thinning": 0.6
-        },
-        "outlineWidth": 1
-      },
-      "roughness": 0,
-      "strokeColor": "#000000",
-      "strokeWidth": 0,
-      "type": "default"
-    },
-    {
-      "backgroundColor": "#FFC47C",
-      "fillStyle": "solid",
-      "freedrawOnly": true,
-      "penOptions": {
-        "constantPressure": true,
-        "hasOutline": true,
-        "highlighter": true,
-        "options": {
-          "easing": "linear",
-          "end": {
-            "cap": true,
-            "easing": "linear",
-            "taper": 0
-          },
-          "smoothing": 0.5,
-          "start": {
-            "cap": true,
-            "easing": "linear",
-            "taper": 0
-          },
-          "streamline": 0.5,
-          "thinning": 1
-        },
-        "outlineWidth": 4
-      },
-      "roughness": null,
-      "strokeColor": "#FFC47C",
-      "strokeWidth": 2,
-      "type": "highlighter"
-    },
-    {
-      "backgroundColor": "transparent",
-      "fillStyle": "hachure",
-      "freedrawOnly": false,
-      "penOptions": {
-        "constantPressure": true,
-        "hasOutline": false,
-        "highlighter": false,
-        "options": {
-          "easing": "linear",
-          "end": {
-            "cap": false,
-            "easing": "linear",
-            "taper": 5
-          },
-          "smoothing": 0.4,
-          "start": {
-            "cap": false,
-            "easing": "linear",
-            "taper": 5
-          },
-          "streamline": 0.4,
-          "thinning": -0.5
-        },
-        "outlineWidth": 1
-      },
-      "roughness": 0,
-      "strokeColor": "#3E6F8D",
-      "strokeWidth": 0.5,
-      "type": "finetip"
-    },
-    {
-      "backgroundColor": "transparent",
-      "fillStyle": "hachure",
-      "freedrawOnly": false,
-      "penOptions": {
-        "constantPressure": false,
-        "hasOutline": false,
-        "highlighter": false,
-        "options": {
-          "easing": "easeInOutSine",
-          "end": {
-            "cap": true,
-            "easing": "linear",
-            "taper": 1
-          },
-          "smoothing": 0.2,
-          "start": {
-            "cap": true,
-            "easing": "linear",
-            "taper": 150
-          },
-          "streamline": 0.2,
-          "thinning": 0.6
-        },
-        "outlineWidth": 1
-      },
-      "roughness": 0,
-      "strokeColor": "#000000",
-      "strokeWidth": 2,
-      "type": "fountain"
-    },
-    {
-      "backgroundColor": "#FF7C7C",
-      "fillStyle": "dashed",
-      "freedrawOnly": true,
-      "penOptions": {
-        "constantPressure": true,
-        "hasOutline": true,
-        "highlighter": false,
-        "options": {
-          "easing": "linear",
-          "end": {
-            "cap": true,
-            "easing": "linear",
-            "taper": 0
-          },
-          "smoothing": 0.5,
-          "start": {
-            "cap": true,
-            "easing": "linear",
-            "taper": 0
-          },
-          "streamline": 0.5,
-          "thinning": 1
-        },
-        "outlineWidth": 4
-      },
-      "roughness": 3,
-      "strokeColor": "#B83E3E",
-      "strokeWidth": 2,
-      "type": "marker"
-    },
-    {
-      "backgroundColor": "transparent",
-      "fillStyle": "hachure",
-      "freedrawOnly": true,
-      "penOptions": {
-        "constantPressure": true,
-        "hasOutline": false,
-        "highlighter": true,
-        "options": {
-          "easing": "linear",
-          "end": {
-            "cap": true,
-            "easing": "linear",
-            "taper": true
-          },
-          "smoothing": 0.5,
-          "start": {
-            "cap": true,
-            "easing": "linear",
-            "taper": 0
-          },
-          "streamline": 0.5,
-          "thinning": 1
-        },
-        "outlineWidth": 1
-      },
-      "roughness": null,
-      "strokeColor": "#CECDCC",
-      "strokeWidth": 0,
-      "type": "thick-thin"
-    },
-    {
-      "backgroundColor": "transparent",
-      "fillStyle": "hachure",
-      "freedrawOnly": true,
-      "penOptions": {
-        "constantPressure": true,
-        "hasOutline": false,
-        "highlighter": true,
-        "options": {
-          "easing": "linear",
-          "end": {
-            "cap": true,
-            "easing": "linear",
-            "taper": true
-          },
-          "smoothing": 0.5,
-          "start": {
-            "cap": true,
-            "easing": "linear",
-            "taper": true
-          },
-          "streamline": 0.5,
-          "thinning": 1
-        },
-        "outlineWidth": 1
-      },
-      "roughness": null,
-      "strokeColor": "#CECDCC",
-      "strokeWidth": 0,
-      "type": "thin-thick-thin"
-    },
-    {
-      "backgroundColor": "transparent",
-      "fillStyle": "hachure",
-      "freedrawOnly": false,
-      "penOptions": {
-        "constantPressure": false,
-        "hasOutline": false,
-        "highlighter": false,
-        "options": {
-          "easing": "easeOutSine",
-          "end": {
-            "cap": true,
-            "easing": "linear",
-            "taper": 0
-          },
-          "smoothing": 0.5,
-          "start": {
-            "cap": true,
-            "easing": "linear",
-            "taper": 0
-          },
-          "streamline": 0.5,
-          "thinning": 0.6
-        },
-        "outlineWidth": 1
-      },
-      "roughness": 0,
-      "strokeColor": "#000000",
-      "strokeWidth": 0,
-      "type": "default"
-    },
-    {
-      "backgroundColor": "transparent",
-      "fillStyle": "hachure",
-      "freedrawOnly": false,
-      "penOptions": {
-        "constantPressure": false,
-        "hasOutline": false,
-        "highlighter": false,
-        "options": {
-          "easing": "easeOutSine",
-          "end": {
-            "cap": true,
-            "easing": "linear",
-            "taper": 0
-          },
-          "smoothing": 0.5,
-          "start": {
-            "cap": true,
-            "easing": "linear",
-            "taper": 0
-          },
-          "streamline": 0.5,
-          "thinning": 0.6
-        },
-        "outlineWidth": 1
-      },
-      "roughness": 0,
-      "strokeColor": "#000000",
-      "strokeWidth": 0,
-      "type": "default"
-    },
-    {
-      "backgroundColor": "transparent",
-      "fillStyle": "hachure",
-      "freedrawOnly": false,
-      "penOptions": {
-        "constantPressure": false,
-        "hasOutline": false,
-        "highlighter": false,
-        "options": {
-          "easing": "easeOutSine",
-          "end": {
-            "cap": true,
-            "easing": "linear",
-            "taper": 0
-          },
-          "smoothing": 0.5,
-          "start": {
-            "cap": true,
-            "easing": "linear",
-            "taper": 0
-          },
-          "streamline": 0.5,
-          "thinning": 0.6
-        },
-        "outlineWidth": 1
-      },
-      "roughness": 0,
-      "strokeColor": "#000000",
-      "strokeWidth": 0,
-      "type": "default"
-    }
-  ],
-  "decompressForMDView": false,
+  "cropPrefix": "cropped_",
+  "annotateSuffix": "",
+  "annotatePrefix": "annotated_",
+  "annotatePreserveSize": false,
+  "displaySVGInPreview": true,
+  "previewImageType": "SVGIMG",
+  "renderingConcurrency": 3,
+  "imageCacheRetentionDays": 30,
+  "allowImageCache": true,
+  "allowImageCacheInScene": true,
+  "displayExportedImageIfAvailable": false,
+  "previewMatchObsidianTheme": false,
+  "width": "700",
+  "height": "",
+  "overrideObsidianFontSize": false,
+  "dynamicStyling": "colorful",
+  "isLeftHanded": false,
+  "desktopUIMode": "tray",
+  "tabletUIMode": "compact",
+  "phoneUIMode": "mobile",
+  "iframeMatchExcalidrawTheme": false,
+  "matchTheme": false,
+  "matchThemeAlways": false,
+  "matchThemeTrigger": false,
   "defaultMode": "normal",
   "defaultPenMode": "never",
-  "defaultTrayMode": false,
-  "desktopUIMode": "tray",
-  "disableContextMenu": false,
-  "disableDoubleClickTextEditing": false,
-  "displayExportedImageIfAvailable": false,
-  "displaySVGInPreview": true,
+  "penModeDoubleTapEraser": true,
+  "penModeSingleFingerPanning": true,
+  "penModeCrosshairVisible": false,
+  "renderImageInMarkdownReadingMode": false,
+  "renderImageInHoverPreviewForMDNotes": false,
+  "renderImageInMarkdownToPDF": false,
+  "allowPinchZoom": false,
+  "allowWheelZoom": false,
+  "zoomToFitOnOpen": true,
+  "zoomToFitOnResize": true,
+  "zoomToFitMaxLevel": 2,
+  "zoomStep": 0.05,
+  "zoomMin": 0.1,
+  "zoomMax": 30,
+  "linkPrefix": "📍",
+  "urlPrefix": "🌐",
+  "parseTODO": false,
+  "todo": "☐",
   "done": "🗹",
-  "doubleClickLinkOpenViewMode": true,
-  "drawingEmbedPrefixWithFilename": true,
-  "drawingFilenameDateTime": "YYYY_MM_DD",
-  "drawingFilenamePrefix": "",
-  "drawingFilnameEmbedPostfix": " ",
-  "drawingOpenCount": 0,
-  "dynamicStyling": "colorful",
-  "embedMarkdownCommentLinks": true,
-  "embedPlaceholderImage": true,
-  "embedType": "excalidraw",
-  "embedUseExcalidrawFolder": false,
-  "embedWikiLink": true,
-  "embeddableMarkdownDefaults": {
-    "backgroundColor": "#fff",
-    "backgroundMatchCanvas": false,
-    "backgroundMatchElement": true,
-    "backgroundOpacity": 60,
-    "borderColor": "#fff",
-    "borderMatchElement": true,
-    "borderOpacity": 0,
-    "filenameVisible": false,
-    "useObsidianDefaults": false
-  },
-  "enableCommandLinks": false,
-  "enableOnloadScripts": true,
-  "excalidrawMasteryPromoCollapsed": false,
-  "experimantalFourthFont": "Virgil",
-  "experimentalEnableFourthFont": false,
-  "experimentalFileTag": "✏️",
-  "experimentalFileType": false,
-  "experimentalLivePreview": true,
-  "exportEmbedScene": false,
-  "exportPaddingSVG": 10,
-  "exportWithBackground": true,
-  "exportWithTheme": true,
-  "fadeOutExcalidrawMarkup": false,
-  "fieldSuggester": true,
-  "fieldSuggestor": true,
-  "fixInfinitePreviewLoop": false,
-  "focusOnFileTab": false,
-  "folder": "Atlas/Special/Excalidraw",
-  "fontAssetsPath": "Excalidraw/CJK Fonts",
-  "forceWrap": false,
-  "frameworkCatalog": [],
-  "frameworkCatalogCheckedAt": 0,
-  "frameworkFolder": "",
-  "frameworkInstalls": {},
-  "frameworksOnBlank": true,
-  "gridSettings": {
-    "COLOR": "#000000",
-    "DYNAMIC_COLOR": true,
-    "GRID_DIRECTION": {
-      "horizontal": true,
-      "vertical": true
-    },
-    "OPACITY": 50
-  },
-  "height": "",
   "hoverPreviewWithoutCTRL": false,
-  "iframeMatchExcalidrawTheme": false,
-  "imageCacheRetentionDays": 30,
-  "imageElementNotice": false,
-  "isLeftHanded": false,
+  "linkOpacity": 1,
+  "openInAdjacentPane": true,
+  "showSecondOrderLinks": true,
+  "focusOnFileTab": false,
+  "openInMainWorkspace": true,
+  "showLinkBrackets": true,
+  "syncElementLinkWithText": false,
+  "allowCtrlClick": true,
+  "forceWrap": false,
+  "pageTransclusionCharLimit": 200,
+  "wordWrappingDefault": 0,
+  "removeTransclusionQuoteSigns": true,
+  "oEmbedAllowed": false,
+  "pngExportScale": 3,
+  "exportWithTheme": true,
+  "exportWithBackground": true,
+  "exportPaddingSVG": 10,
+  "exportEmbedScene": false,
   "keepInSync": false,
-  "laserSettings": {
-    "COLOR": "#ff0000",
-    "DECAY_LENGTH": 50,
-    "DECAY_TIME": 1000
-  },
-  "latexBoilerplate": "\\color{blue}",
-  "latexPreambleLocation": "preamble.sty",
-  "legacyVaultFontPath": null,
+  "autoexportSVG": false,
+  "autoexportPNG": false,
+  "autoExportLightAndDark": false,
+  "autoexportExcalidraw": false,
+  "embedType": "excalidraw",
+  "embedMarkdownCommentLinks": true,
+  "embedWikiLink": true,
+  "embedPlaceholderImage": true,
+  "syncExcalidraw": false,
+  "experimentalFileType": false,
+  "experimentalFileTag": "✏️",
+  "experimentalLivePreview": true,
+  "fadeOutExcalidrawMarkup": false,
+  "loadPropertySuggestions": false,
+  "experimentalEnableFourthFont": false,
+  "experimantalFourthFont": "Virgil",
+  "addDummyTextElement": false,
+  "zoteroCompatibility": false,
+  "fieldSuggester": true,
+  "enableOnloadScripts": true,
+  "enableCommandLinks": false,
+  "compatibilityMode": false,
+  "drawingOpenCount": 0,
   "library": "deprecated",
   "library2": {
     "libraryItems": [
@@ -60674,55 +60097,802 @@
     "type": "excalidrawlib",
     "version": 2
   },
-  "libraryFileName": "local-library",
-  "libraryFolderPath": "Excalidraw/Libraries",
-  "libraryMigrationSnoozeUntil": 0,
-  "libraryMigrationStatus": "pending",
-  "libraryStorageMode": "data-json",
-  "linkOpacity": 1,
-  "linkPrefix": "📍",
-  "loadChineseFonts": false,
-  "loadCount": 1,
-  "loadJapaneseFonts": false,
-  "loadKoreanFonts": false,
-  "loadPropertySuggestions": false,
-  "longPressDesktop": 500,
-  "longPressMobile": 500,
-  "markdownImageDeletionPreference": "ask",
-  "markdownImageSettings": {
-    "defaults": {
-      "border": {
-        "color": "Black",
-        "enabled": false
-      },
-      "css": "",
-      "fontColor": "Black",
-      "fontFamily": "Virgil",
-      "paddingBottom": 10,
-      "transclusion": {
-        "border": {
-          "color": "Black",
-          "enabled": false
-        },
-        "css": "",
-        "enabled": false,
-        "fontColor": "Black",
-        "fontFamily": "Cascadia"
-      },
-      "width": 500
-    }
-  },
-  "markdownNodeOneClickEditing": false,
-  "matchTheme": false,
-  "matchThemeAlways": false,
-  "matchThemeTrigger": false,
-  "mathjaxSourceURL": "https://cdn.jsdelivr.net/npm/mathjax@3.2.1/es5/tex-svg.js",
-  "mdBorderColor": "Black",
-  "mdCSS": "",
+  "imageElementNotice": false,
+  "mdSVGwidth": 500,
+  "mdSVGmaxHeight": 800,
   "mdFont": "Virgil",
   "mdFontColor": "Black",
-  "mdSVGmaxHeight": 800,
-  "mdSVGwidth": 500,
+  "mdBorderColor": "Black",
+  "mdCSS": "",
+  "markdownImageSettings": {
+    "defaults": {
+      "width": 500,
+      "paddingBottom": 10,
+      "fontFamily": "Virgil",
+      "fontColor": "Black",
+      "border": {
+        "enabled": false,
+        "color": "Black"
+      },
+      "css": "",
+      "transclusion": {
+        "enabled": false,
+        "fontFamily": "Cascadia",
+        "fontColor": "Black",
+        "border": {
+          "enabled": false,
+          "color": "Black"
+        },
+        "css": ""
+      }
+    }
+  },
+  "markdownImageDeletionPreference": "ask",
+  "scriptEngineSettings": {
+    "Downloaded/TheBrain-navigation": {
+      "Breadcrumbs-node background color": {
+        "description": "Any legal HTML color (#000000, rgb, color-name, etc.).",
+        "value": "#1E1F24"
+      },
+      "Breadcrumbs-node color": {
+        "description": "Any legal HTML color (#000000, rgb, color-name, etc.).",
+        "value": "#d669bc"
+      },
+      "Canvas color": {
+        "description": "Any legal HTML color (#000000, rgb, color-name, etc.).",
+        "value": "#2d3039"
+      },
+      "Central font size": {
+        "description": "Font size of the central node",
+        "value": 30
+      },
+      "Central-node background color": {
+        "description": "Any legal HTML color (#000000, rgb, color-name, etc.).",
+        "value": "#c7c400"
+      },
+      "Central-node color": {
+        "description": "Any legal HTML color (#000000, rgb, color-name, etc.).",
+        "value": "#2d3039"
+      },
+      "Confirmation prompt at startup": {
+        "description": "Prompt me to confirm starting of the script because it will overwrite the current active drawing. You can disable this warning by turning off this switch",
+        "value": false
+      },
+      "Display alias if available": {
+        "description": "Displays the page alias instead of the filename if it is specified in the page's front matter. ",
+        "value": false
+      },
+      "Font family": {
+        "value": "Normal",
+        "valueset": [
+          "Hand-drawn",
+          "Normal",
+          "Code",
+          "Fourth (custom) Font"
+        ]
+      },
+      "Font size": {
+        "description": "Font size of jumps, children and parents",
+        "value": 20
+      },
+      "Gate color": {
+        "description": "Any legal HTML color (#000000, rgb, color-name, etc.).",
+        "value": "white"
+      },
+      "Gate offset": {
+        "description": "The offset to the left and right of the parent and child gates.",
+        "value": 15
+      },
+      "Gate radius": {
+        "description": "The radius of the 3 small circles (alias: gates) serving as connection points for nodes",
+        "value": 5
+      },
+      "Graph settings JSON": {
+        "description": "This may contain two elements:\n\t<ol>\n\t  <li>A specification of your breadcrumbs hierarchy. Note, that if you have the Breadcrumbs plugin installed and enabled then <code>TheBrain-navigation</code> script will take your hierarchy settings from Breadcrumbs. If Breadcrumbs is disabled, this specification will be used.</li>\n\t  <li>Formatting of nodes based on page tags. You can specify special formatting rules for tags. If multiple tags are present on the page the first matching a specification will be used. You may provide partial specifications as well. e.g. if you only specify <code>prefix</code>, the other attributes will follow your default settings.</li>\n    </ol>\n\t<div style=\"user-select: text;background: #202020; overflow:auto;width:auto;border:solid gray;border-width:.1em .1em .1em .8em;padding:.2em .6em;\"><pre style=\"margin: 0; line-height: 125%\"><span style=\"color: #d0d0d0\">{</span>\n  <span style=\"color: #6ab825; font-weight: bold\">&quot;breadcrumbs&quot;</span><span style=\"color: #d0d0d0\">:</span> <span style=\"color: #d0d0d0\">{</span>\n    <span style=\"color: #6ab825; font-weight: bold\">&quot;down&quot;</span><span style=\"color: #d0d0d0\">:</span> <span style=\"color: #d0d0d0\">[</span><span style=\"color: #ed9d13\">&quot;children&quot;</span><span style=\"color: #d0d0d0\">,</span> <span style=\"color: #ed9d13\">&quot;child&quot;</span><span style=\"color: #d0d0d0\">],</span>\n    <span style=\"color: #6ab825; font-weight: bold\">&quot;up&quot;</span><span style=\"color: #d0d0d0\">:</span> <span style=\"color: #d0d0d0\">[</span><span style=\"color: #ed9d13\">&quot;parents&quot;</span><span style=\"color: #d0d0d0\">,</span> <span style=\"color: #ed9d13\">&quot;parent&quot;</span><span style=\"color: #d0d0d0\">],</span>\n    <span style=\"color: #6ab825; font-weight: bold\">&quot;jump&quot;</span><span style=\"color: #d0d0d0\">:</span> <span style=\"color: #d0d0d0\">[</span><span style=\"color: #ed9d13\">&quot;jump&quot;</span><span style=\"color: #d0d0d0\">,</span> <span style=\"color: #ed9d13\">&quot;jumps&quot;</span><span style=\"color: #d0d0d0\">]</span>\n  <span style=\"color: #d0d0d0\">},</span>\n  <span style=\"color: #6ab825; font-weight: bold\">&quot;tags&quot;</span><span style=\"color: #d0d0d0\">:</span> <span style=\"color: #d0d0d0\">{</span>\n    <span style=\"color: #6ab825; font-weight: bold\">&quot;#excalidraw&quot;</span><span style=\"color: #d0d0d0\">:</span> <span style=\"color: #d0d0d0\">{</span>\n      <span style=\"color: #6ab825; font-weight: bold\">&quot;nodeColor&quot;</span><span style=\"color: #d0d0d0\">:</span> <span style=\"color: #ed9d13\">&quot;hsl(59, 80%, 77%)&quot;</span><span style=\"color: #d0d0d0\">,</span>\n      <span style=\"color: #6ab825; font-weight: bold\">&quot;gateColor&quot;</span><span style=\"color: #d0d0d0\">:</span> <span style=\"color: #ed9d13\">&quot;#fd7e14&quot;</span><span style=\"color: #d0d0d0\">,</span>\n      <span style=\"color: #6ab825; font-weight: bold\">&quot;borderColor&quot;</span><span style=\"color: #d0d0d0\">:</span> <span style=\"color: #ed9d13\">&quot;black&quot;</span><span style=\"color: #d0d0d0\">,</span>\n      <span style=\"color: #6ab825; font-weight: bold\">&quot;backgroundColor&quot;</span><span style=\"color: #d0d0d0\">:</span> <span style=\"color: #ed9d13\">&quot;rgba(50,50,50,0.5)&quot;</span><span style=\"color: #d0d0d0\">,</span>\n      <span style=\"color: #6ab825; font-weight: bold\">&quot;prefix&quot;</span><span style=\"color: #d0d0d0\">:</span> <span style=\"color: #ed9d13\">&quot;🎨 &quot;</span>\n    <span style=\"color: #d0d0d0\">},</span>\n    <span style=\"color: #6ab825; font-weight: bold\">&quot;#dnp&quot;</span><span style=\"color: #d0d0d0\">:</span> <span style=\"color: #d0d0d0\">{</span>\n      <span style=\"color: #6ab825; font-weight: bold\">&quot;prefix&quot;</span><span style=\"color: #d0d0d0\">:</span> <span style=\"color: #ed9d13\">&quot;🗓 &quot;</span>\n    <span style=\"color: #d0d0d0\">}</span>\n  <span style=\"color: #d0d0d0\">}</span>\n<span style=\"color: #d0d0d0\">}</span>\n</pre></div>",
+        "height": "450px",
+        "value": "{\n  \"breadcrumbs\": {\n    \"down\": [\"child\", \"children\", \"offshoot\", \"tomorrow\", \"next\", \"influenced\"],\n    \"up\": [\"parent\", \"parents\", \"up\", \"MOC\", \"top\", \"LYT\", \"proto\", \"prev\", \"this week\"],\n    \"jump\": [\"jumps\", \"jump\", \"people\", \"relevant\", \"influences\", \"artifact\"]\n  },\n  \"tags\": {\n    \"#excalidraw\": {\n      \"nodeColor\": \"hsl(59, 80%, 77%)\",\n\t  \"gateColor\": \"#fd7e14\",\n\t  \"borderColor\": \"black\",\n\t  \"backgroundColor\": \"#2d3039\",\n\t  \"prefix\": \"🎨 \"\n    },\n    \"#people\": {\n      \"prefix\": \"👤 \"\n    },\n    \"#MOC\": {\n      \"prefix\": \"🗺 \"\n    },\n    \"#MOC/scope\": {\n      \"prefix\": \"🔬 \"\n    },\n    \"#concept\": {\n      \"prefix\": \"💡 \"\n    },\n    \"#dnp\": {\n      \"prefix\": \"🗓 \"\n    }\n  }\n}"
+      },
+      "Hide attachments": {
+        "description": "Hide attachments. Will only have an effect if Infer non-Breadcrumbs links is turned on.",
+        "value": true
+      },
+      "Infer non-Breadcrumbs links": {
+        "description": "Links on the page are children, backlinks to the page are parents. Breadcrumbs take priority.",
+        "value": true
+      },
+      "Link color": {
+        "description": "Any legal HTML color (#000000, rgb, color-name, etc.).",
+        "value": "#5dbcd2"
+      },
+      "Max label length": {
+        "description": "Maximum number of characters to display from node title. Longer nodes will end with '...'",
+        "value": 30
+      },
+      "Max number of nodes/domain": {
+        "description": "Maximum number of items to show in each domain: parents, children, siblings, jumps.",
+        "value": 40
+      },
+      "Non-breadcrumbs-node background color": {
+        "description": "Any legal HTML color (#000000, rgb, color-name, etc.).",
+        "value": "#1E1F24"
+      },
+      "Non-breadcrumbs-node color": {
+        "description": "Any legal HTML color (#000000, rgb, color-name, etc.).",
+        "value": "#67c073"
+      },
+      "Padding": {
+        "description": "Padding of the node rectangle",
+        "value": 10
+      },
+      "Rectangle stroke sharpness": {
+        "value": "round",
+        "valueset": [
+          "sharp",
+          "round"
+        ]
+      },
+      "Siblings font size": {
+        "description": "Font size of siblings",
+        "value": 15
+      },
+      "Stroke roughness": {
+        "value": "Architect",
+        "valueset": [
+          "Architect",
+          "Artist",
+          "Cartoonist"
+        ]
+      },
+      "Virtual-node background color": {
+        "description": "Any legal HTML color (#000000, rgb, color-name, etc.).",
+        "value": "#1E1F24"
+      },
+      "Virtual-node color": {
+        "description": "Any legal HTML color (#000000, rgb, color-name, etc.).",
+        "value": "#b9adff"
+      }
+    }
+  },
+  "autostartScripts": {},
+  "autostartScriptFailures": {},
+  "previousRelease": "1.7.18",
+  "showReleaseNotes": false,
+  "useDeclarativeSettings": true,
+  "excalidrawMasteryPromoCollapsed": false,
+  "compareManifestToPluginVersion": true,
+  "showNewVersionNotification": true,
+  "latexBoilerplate": "\\color{blue}",
+  "latexPreambleLocation": "preamble.sty",
+  "taskboneEnabled": false,
+  "taskboneAPIkey": "",
+  "pinnedScripts": [
+    "Extras/Excalidraw/Scripts/Downloaded/Deconstruct selected elements into new drawing.md"
+  ],
+  "sidepanelTabs": [],
+  "customPens": [
+    {
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "freedrawOnly": false,
+      "penOptions": {
+        "constantPressure": false,
+        "hasOutline": false,
+        "highlighter": false,
+        "options": {
+          "easing": "easeOutSine",
+          "end": {
+            "cap": true,
+            "easing": "linear",
+            "taper": 0
+          },
+          "smoothing": 0.5,
+          "start": {
+            "cap": true,
+            "easing": "linear",
+            "taper": 0
+          },
+          "streamline": 0.5,
+          "thinning": 0.6
+        },
+        "outlineWidth": 1
+      },
+      "roughness": 0,
+      "strokeColor": "#000000",
+      "strokeWidth": 0,
+      "type": "default"
+    },
+    {
+      "backgroundColor": "#FFC47C",
+      "fillStyle": "solid",
+      "freedrawOnly": true,
+      "penOptions": {
+        "constantPressure": true,
+        "hasOutline": true,
+        "highlighter": true,
+        "options": {
+          "easing": "linear",
+          "end": {
+            "cap": true,
+            "easing": "linear",
+            "taper": 0
+          },
+          "smoothing": 0.5,
+          "start": {
+            "cap": true,
+            "easing": "linear",
+            "taper": 0
+          },
+          "streamline": 0.5,
+          "thinning": 1
+        },
+        "outlineWidth": 4
+      },
+      "roughness": null,
+      "strokeColor": "#FFC47C",
+      "strokeWidth": 2,
+      "type": "highlighter"
+    },
+    {
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "freedrawOnly": false,
+      "penOptions": {
+        "constantPressure": true,
+        "hasOutline": false,
+        "highlighter": false,
+        "options": {
+          "easing": "linear",
+          "end": {
+            "cap": false,
+            "easing": "linear",
+            "taper": 5
+          },
+          "smoothing": 0.4,
+          "start": {
+            "cap": false,
+            "easing": "linear",
+            "taper": 5
+          },
+          "streamline": 0.4,
+          "thinning": -0.5
+        },
+        "outlineWidth": 1
+      },
+      "roughness": 0,
+      "strokeColor": "#3E6F8D",
+      "strokeWidth": 0.5,
+      "type": "finetip"
+    },
+    {
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "freedrawOnly": false,
+      "penOptions": {
+        "constantPressure": false,
+        "hasOutline": false,
+        "highlighter": false,
+        "options": {
+          "easing": "easeInOutSine",
+          "end": {
+            "cap": true,
+            "easing": "linear",
+            "taper": 1
+          },
+          "smoothing": 0.2,
+          "start": {
+            "cap": true,
+            "easing": "linear",
+            "taper": 150
+          },
+          "streamline": 0.2,
+          "thinning": 0.6
+        },
+        "outlineWidth": 1
+      },
+      "roughness": 0,
+      "strokeColor": "#000000",
+      "strokeWidth": 2,
+      "type": "fountain"
+    },
+    {
+      "backgroundColor": "#FF7C7C",
+      "fillStyle": "dashed",
+      "freedrawOnly": true,
+      "penOptions": {
+        "constantPressure": true,
+        "hasOutline": true,
+        "highlighter": false,
+        "options": {
+          "easing": "linear",
+          "end": {
+            "cap": true,
+            "easing": "linear",
+            "taper": 0
+          },
+          "smoothing": 0.5,
+          "start": {
+            "cap": true,
+            "easing": "linear",
+            "taper": 0
+          },
+          "streamline": 0.5,
+          "thinning": 1
+        },
+        "outlineWidth": 4
+      },
+      "roughness": 3,
+      "strokeColor": "#B83E3E",
+      "strokeWidth": 2,
+      "type": "marker"
+    },
+    {
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "freedrawOnly": true,
+      "penOptions": {
+        "constantPressure": true,
+        "hasOutline": false,
+        "highlighter": true,
+        "options": {
+          "easing": "linear",
+          "end": {
+            "cap": true,
+            "easing": "linear",
+            "taper": true
+          },
+          "smoothing": 0.5,
+          "start": {
+            "cap": true,
+            "easing": "linear",
+            "taper": 0
+          },
+          "streamline": 0.5,
+          "thinning": 1
+        },
+        "outlineWidth": 1
+      },
+      "roughness": null,
+      "strokeColor": "#CECDCC",
+      "strokeWidth": 0,
+      "type": "thick-thin"
+    },
+    {
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "freedrawOnly": true,
+      "penOptions": {
+        "constantPressure": true,
+        "hasOutline": false,
+        "highlighter": true,
+        "options": {
+          "easing": "linear",
+          "end": {
+            "cap": true,
+            "easing": "linear",
+            "taper": true
+          },
+          "smoothing": 0.5,
+          "start": {
+            "cap": true,
+            "easing": "linear",
+            "taper": true
+          },
+          "streamline": 0.5,
+          "thinning": 1
+        },
+        "outlineWidth": 1
+      },
+      "roughness": null,
+      "strokeColor": "#CECDCC",
+      "strokeWidth": 0,
+      "type": "thin-thick-thin"
+    },
+    {
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "freedrawOnly": false,
+      "penOptions": {
+        "constantPressure": false,
+        "hasOutline": false,
+        "highlighter": false,
+        "options": {
+          "easing": "easeOutSine",
+          "end": {
+            "cap": true,
+            "easing": "linear",
+            "taper": 0
+          },
+          "smoothing": 0.5,
+          "start": {
+            "cap": true,
+            "easing": "linear",
+            "taper": 0
+          },
+          "streamline": 0.5,
+          "thinning": 0.6
+        },
+        "outlineWidth": 1
+      },
+      "roughness": 0,
+      "strokeColor": "#000000",
+      "strokeWidth": 0,
+      "type": "default"
+    },
+    {
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "freedrawOnly": false,
+      "penOptions": {
+        "constantPressure": false,
+        "hasOutline": false,
+        "highlighter": false,
+        "options": {
+          "easing": "easeOutSine",
+          "end": {
+            "cap": true,
+            "easing": "linear",
+            "taper": 0
+          },
+          "smoothing": 0.5,
+          "start": {
+            "cap": true,
+            "easing": "linear",
+            "taper": 0
+          },
+          "streamline": 0.5,
+          "thinning": 0.6
+        },
+        "outlineWidth": 1
+      },
+      "roughness": 0,
+      "strokeColor": "#000000",
+      "strokeWidth": 0,
+      "type": "default"
+    },
+    {
+      "backgroundColor": "transparent",
+      "fillStyle": "hachure",
+      "freedrawOnly": false,
+      "penOptions": {
+        "constantPressure": false,
+        "hasOutline": false,
+        "highlighter": false,
+        "options": {
+          "easing": "easeOutSine",
+          "end": {
+            "cap": true,
+            "easing": "linear",
+            "taper": 0
+          },
+          "smoothing": 0.5,
+          "start": {
+            "cap": true,
+            "easing": "linear",
+            "taper": 0
+          },
+          "streamline": 0.5,
+          "thinning": 0.6
+        },
+        "outlineWidth": 1
+      },
+      "roughness": 0,
+      "strokeColor": "#000000",
+      "strokeWidth": 0,
+      "type": "default"
+    }
+  ],
+  "numberOfCustomPens": 0,
+  "pdfScale": 4,
+  "pdfBorderBox": true,
+  "pdfFrame": false,
+  "pdfGapSize": 20,
+  "pdfGroupPages": false,
+  "pdfLockAfterImport": true,
+  "pdfNumColumns": 1,
+  "pdfNumRows": 1,
+  "pdfDirection": "right",
+  "pdfImportScale": 0.3,
+  "gridSettings": {
+    "COLOR": "#000000",
+    "DYNAMIC_COLOR": true,
+    "GRID_DIRECTION": {
+      "horizontal": true,
+      "vertical": true
+    },
+    "OPACITY": 50
+  },
+  "laserSettings": {
+    "COLOR": "#ff0000",
+    "DECAY_LENGTH": 50,
+    "DECAY_TIME": 1000
+  },
+  "embeddableMarkdownDefaults": {
+    "backgroundColor": "#fff",
+    "backgroundMatchCanvas": false,
+    "backgroundMatchElement": true,
+    "backgroundOpacity": 60,
+    "borderColor": "#fff",
+    "borderMatchElement": true,
+    "borderOpacity": 0,
+    "filenameVisible": false,
+    "useObsidianDefaults": false
+  },
+  "markdownNodeOneClickEditing": false,
+  "canvasImmersiveEmbed": true,
+  "startupScriptPath": "",
+  "aiEnabled": true,
+  "aiVerboseLogging": false,
+  "aiProviderProfiles": {
+    "Anthropic": {
+      "apiKey": "",
+      "baseURL": "https://api.anthropic.com/v1",
+      "provider": "anthropic"
+    },
+    "Google Gemini": {
+      "apiKey": "",
+      "baseURL": "https://generativelanguage.googleapis.com/v1beta",
+      "provider": "google"
+    },
+    "OpenAI": {
+      "apiKey": "",
+      "baseURL": "https://api.openai.com/v1",
+      "provider": "openai"
+    },
+    "OpenAI-compatible": {
+      "apiKey": "",
+      "baseURL": "https://api.openai.com/v1",
+      "provider": "openai-compatible"
+    },
+    "xAI": {
+      "apiKey": "",
+      "baseURL": "https://api.x.ai/v1",
+      "provider": "xai"
+    }
+  },
+  "aiTextModelConfigs": {
+    "claude-sonnet-4-5": {
+      "endpoint": "",
+      "model": "claude-sonnet-4-5",
+      "multimodalSupport": true,
+      "providerId": "Anthropic"
+    },
+    "gemini-2.5-pro": {
+      "endpoint": "",
+      "model": "gemini-2.5-pro",
+      "multimodalSupport": true,
+      "providerId": "Google Gemini"
+    },
+    "gpt-3.5-turbo-1106": {
+      "endpoint": "",
+      "model": "gpt-3.5-turbo-1106",
+      "multimodalSupport": true,
+      "providerId": "OpenAI"
+    },
+    "gpt-5-mini": {
+      "endpoint": "",
+      "model": "gpt-5-mini",
+      "multimodalSupport": true,
+      "providerId": "OpenAI"
+    },
+    "grok-4-fast": {
+      "endpoint": "",
+      "model": "grok-4-fast",
+      "multimodalSupport": true,
+      "providerId": "xAI"
+    }
+  },
+  "aiImageModelConfigs": {
+    "dall-e-2": {
+      "model": "dall-e-2",
+      "providerId": "OpenAI",
+      "supportedSizes": [
+        "256x256",
+        "512x512",
+        "1024x1024"
+      ],
+      "supportsMaskImageEdits": true,
+      "supportsPromptImageTransforms": true
+    },
+    "dall-e-3": {
+      "model": "dall-e-3",
+      "providerId": "OpenAI",
+      "supportedSizes": [
+        "1024x1024",
+        "1792x1024",
+        "1024x1792"
+      ],
+      "supportsMaskImageEdits": false,
+      "supportsPromptImageTransforms": false
+    },
+    "gemini-2.5-flash-image": {
+      "model": "gemini-2.5-flash-image",
+      "providerId": "Google Gemini",
+      "supportedSizes": [
+        "1024x1024",
+        "848x1264",
+        "1264x848",
+        "896x1200",
+        "1200x896",
+        "928x1152",
+        "1152x928",
+        "768x1376",
+        "1376x768",
+        "1584x672"
+      ],
+      "supportsMaskImageEdits": false,
+      "supportsPromptImageTransforms": true
+    },
+    "gemini-3-pro-image-preview": {
+      "model": "gemini-3-pro-image-preview",
+      "providerId": "Google Gemini",
+      "supportedSizes": [
+        "1024x1024",
+        "2048x2048",
+        "4096x4096",
+        "848x1264",
+        "1696x2528",
+        "3392x5056",
+        "1264x848",
+        "2528x1696",
+        "5056x3392",
+        "896x1200",
+        "1792x2400",
+        "3584x4800",
+        "1200x896",
+        "2400x1792",
+        "4800x3584",
+        "928x1152",
+        "1856x2304",
+        "3712x4608",
+        "1152x928",
+        "2304x1856",
+        "4608x3712",
+        "768x1376",
+        "1536x2752",
+        "3072x5504",
+        "1376x768",
+        "2752x1536",
+        "5504x3072",
+        "1584x672",
+        "3168x1344",
+        "6336x2688"
+      ],
+      "supportsMaskImageEdits": false,
+      "supportsPromptImageTransforms": true
+    },
+    "gemini-3.1-flash-image-preview": {
+      "model": "gemini-3.1-flash-image-preview",
+      "providerId": "Google Gemini",
+      "supportedSizes": [
+        "512x512",
+        "1024x1024",
+        "2048x2048",
+        "4096x4096",
+        "424x632",
+        "848x1264",
+        "1696x2528",
+        "3392x5056",
+        "632x424",
+        "1264x848",
+        "2528x1696",
+        "5056x3392",
+        "448x600",
+        "896x1200",
+        "1792x2400",
+        "3584x4800",
+        "600x448",
+        "1200x896",
+        "2400x1792",
+        "4800x3584",
+        "464x576",
+        "928x1152",
+        "1856x2304",
+        "3712x4608",
+        "576x464",
+        "1152x928",
+        "2304x1856",
+        "4608x3712",
+        "384x688",
+        "768x1376",
+        "1536x2752",
+        "3072x5504",
+        "688x384",
+        "1376x768",
+        "2752x1536",
+        "5504x3072",
+        "792x168",
+        "1584x672",
+        "3168x1344",
+        "6336x2688",
+        "256x1024",
+        "512x2048",
+        "1024x4096",
+        "2048x8192",
+        "192x1536",
+        "384x3072",
+        "768x6144",
+        "1536x12288",
+        "1024x256",
+        "2048x512",
+        "4096x1024",
+        "8192x2048",
+        "1536x192",
+        "3072x384",
+        "6144x768",
+        "12288x1536"
+      ],
+      "supportsMaskImageEdits": false,
+      "supportsPromptImageTransforms": true
+    },
+    "gpt-image-1": {
+      "model": "gpt-image-1",
+      "providerId": "OpenAI",
+      "supportedSizes": [
+        "1024x1024",
+        "1536x1024",
+        "1024x1536"
+      ],
+      "supportsMaskImageEdits": true,
+      "supportsPromptImageTransforms": true
+    },
+    "gpt-image-1-mini": {
+      "model": "gpt-image-1-mini",
+      "providerId": "OpenAI",
+      "supportedSizes": [
+        "1024x1024",
+        "1536x1024",
+        "1024x1536"
+      ],
+      "supportsMaskImageEdits": true,
+      "supportsPromptImageTransforms": true
+    },
+    "gpt-image-1.5": {
+      "model": "gpt-image-1.5",
+      "providerId": "OpenAI",
+      "supportedSizes": [
+        "1024x1024",
+        "1536x1024",
+        "1024x1536"
+      ],
+      "supportsMaskImageEdits": true,
+      "supportsPromptImageTransforms": true
+    },
+    "gpt-image-2": {
+      "model": "gpt-image-2",
+      "providerId": "OpenAI",
+      "supportedSizes": [
+        "1024x1024",
+        "1536x1024",
+        "1024x1536",
+        "2048x2048"
+      ],
+      "supportsMaskImageEdits": true,
+      "supportsPromptImageTransforms": true
+    },
+    "grok-imagine-image-pro": {
+      "model": "grok-imagine-image-pro",
+      "providerId": "xAI",
+      "supportedSizes": [
+        "1024x1024"
+      ],
+      "supportsMaskImageEdits": false,
+      "supportsPromptImageTransforms": true
+    },
+    "grok-imagine-image-quality": {
+      "model": "grok-imagine-image-quality",
+      "providerId": "xAI",
+      "supportedSizes": [
+        "1024x1024"
+      ],
+      "supportsMaskImageEdits": false,
+      "supportsPromptImageTransforms": true
+    }
+  },
+  "aiDefaultTextModel": "gpt-3.5-turbo-1106",
+  "aiDefaultMultimodalModel": "gpt-5-mini",
+  "aiDefaultImageGenerationModel": "dall-e-3",
+  "aiDefaultMaxOutgoingTokens": 0,
+  "aiDefaultMaxResponseTokens": 0,
   "modifierKeyConfig": {
     "Mac": {
       "InternalDragAction": {
@@ -61007,6 +61177,12 @@
       }
     }
   },
+  "slidingPanesSupport": false,
+  "areaZoomLimit": 1,
+  "longPressDesktop": 500,
+  "longPressMobile": 500,
+  "doubleClickLinkOpenViewMode": true,
+  "rank": "Bronze",
   "modifierKeyOverrides": [
     {
       "key": "Enter",
@@ -61027,28 +61203,7 @@
       ]
     }
   ],
-  "numberOfCustomPens": 0,
-  "oEmbedAllowed": false,
-  "onceOffCompressFlagReset": true,
-  "onceOffGPTVersionReset": true,
-  "openInAdjacentPane": true,
-  "openInMainWorkspace": true,
-  "overrideObsidianFontSize": false,
-  "pageTransclusionCharLimit": 200,
-  "panWithRightMouseButton": false,
-  "parseTODO": false,
-  "pasteCodeBlockAs": "ask",
-  "patchCommentBlock": false,
-  "pdfBorderBox": true,
-  "pdfDirection": "right",
-  "pdfFrame": false,
-  "pdfGapSize": 20,
-  "pdfGroupPages": false,
-  "pdfImportScale": 0.3,
-  "pdfLockAfterImport": true,
-  "pdfNumColumns": 1,
-  "pdfNumRows": 1,
-  "pdfScale": 4,
+  "showSplashscreen": true,
   "pdfSettings": {
     "alignment": "center",
     "customPaperColor": "#ffffff",
@@ -61058,179 +61213,33 @@
     "pageSize": "A4",
     "paperColor": "white"
   },
-  "penModeCrosshairVisible": false,
-  "penModeDoubleTapEraser": true,
-  "penModeSingleFingerPanning": true,
-  "phoneFooterSafeAreaPadding": false,
-  "phoneUIMode": "mobile",
-  "pinnedScripts": [
-    "Extras/Excalidraw/Scripts/Downloaded/Deconstruct selected elements into new drawing.md"
-  ],
-  "pngExportScale": 3,
-  "previewImageType": "SVGIMG",
-  "previewMatchObsidianTheme": false,
-  "previousRelease": "1.7.18",
-  "rank": "Bronze",
-  "removeTransclusionQuoteSigns": true,
-  "renderImageInHoverPreviewForMDNotes": false,
-  "renderImageInMarkdownReadingMode": false,
-  "renderImageInMarkdownToPDF": false,
-  "renderingConcurrency": 3,
+  "disableContextMenu": false,
+  "additionalFonts": [],
+  "autosave": true,
+  "autosaveInterval": 15000,
+  "defaultTrayMode": false,
+  "fieldSuggestor": true,
+  "fixInfinitePreviewLoop": false,
+  "frameworkCatalog": [],
+  "frameworkCatalogCheckedAt": 0,
+  "frameworkFolder": "",
+  "frameworkInstalls": {},
+  "frameworksOnBlank": true,
+  "legacyVaultFontPath": null,
+  "loadCount": 1,
+  "mathjaxSourceURL": "https://cdn.jsdelivr.net/npm/mathjax@3.2.1/es5/tex-svg.js",
+  "onceOffGPTVersionReset": true,
+  "panWithRightMouseButton": false,
+  "pasteCodeBlockAs": "ask",
+  "patchCommentBlock": false,
   "runWYSIWYGpatch": false,
-  "scriptEngineSettings": {
-    "Downloaded/TheBrain-navigation": {
-      "Breadcrumbs-node background color": {
-        "description": "Any legal HTML color (#000000, rgb, color-name, etc.).",
-        "value": "#1E1F24"
-      },
-      "Breadcrumbs-node color": {
-        "description": "Any legal HTML color (#000000, rgb, color-name, etc.).",
-        "value": "#d669bc"
-      },
-      "Canvas color": {
-        "description": "Any legal HTML color (#000000, rgb, color-name, etc.).",
-        "value": "#2d3039"
-      },
-      "Central font size": {
-        "description": "Font size of the central node",
-        "value": 30
-      },
-      "Central-node background color": {
-        "description": "Any legal HTML color (#000000, rgb, color-name, etc.).",
-        "value": "#c7c400"
-      },
-      "Central-node color": {
-        "description": "Any legal HTML color (#000000, rgb, color-name, etc.).",
-        "value": "#2d3039"
-      },
-      "Confirmation prompt at startup": {
-        "description": "Prompt me to confirm starting of the script because it will overwrite the current active drawing. You can disable this warning by turning off this switch",
-        "value": false
-      },
-      "Display alias if available": {
-        "description": "Displays the page alias instead of the filename if it is specified in the page's front matter. ",
-        "value": false
-      },
-      "Font family": {
-        "value": "Normal",
-        "valueset": [
-          "Hand-drawn",
-          "Normal",
-          "Code",
-          "Fourth (custom) Font"
-        ]
-      },
-      "Font size": {
-        "description": "Font size of jumps, children and parents",
-        "value": 20
-      },
-      "Gate color": {
-        "description": "Any legal HTML color (#000000, rgb, color-name, etc.).",
-        "value": "white"
-      },
-      "Gate offset": {
-        "description": "The offset to the left and right of the parent and child gates.",
-        "value": 15
-      },
-      "Gate radius": {
-        "description": "The radius of the 3 small circles (alias: gates) serving as connection points for nodes",
-        "value": 5
-      },
-      "Graph settings JSON": {
-        "description": "This may contain two elements:\n\t<ol>\n\t  <li>A specification of your breadcrumbs hierarchy. Note, that if you have the Breadcrumbs plugin installed and enabled then <code>TheBrain-navigation</code> script will take your hierarchy settings from Breadcrumbs. If Breadcrumbs is disabled, this specification will be used.</li>\n\t  <li>Formatting of nodes based on page tags. You can specify special formatting rules for tags. If multiple tags are present on the page the first matching a specification will be used. You may provide partial specifications as well. e.g. if you only specify <code>prefix</code>, the other attributes will follow your default settings.</li>\n    </ol>\n\t<div style=\"user-select: text;background: #202020; overflow:auto;width:auto;border:solid gray;border-width:.1em .1em .1em .8em;padding:.2em .6em;\"><pre style=\"margin: 0; line-height: 125%\"><span style=\"color: #d0d0d0\">{</span>\n  <span style=\"color: #6ab825; font-weight: bold\">&quot;breadcrumbs&quot;</span><span style=\"color: #d0d0d0\">:</span> <span style=\"color: #d0d0d0\">{</span>\n    <span style=\"color: #6ab825; font-weight: bold\">&quot;down&quot;</span><span style=\"color: #d0d0d0\">:</span> <span style=\"color: #d0d0d0\">[</span><span style=\"color: #ed9d13\">&quot;children&quot;</span><span style=\"color: #d0d0d0\">,</span> <span style=\"color: #ed9d13\">&quot;child&quot;</span><span style=\"color: #d0d0d0\">],</span>\n    <span style=\"color: #6ab825; font-weight: bold\">&quot;up&quot;</span><span style=\"color: #d0d0d0\">:</span> <span style=\"color: #d0d0d0\">[</span><span style=\"color: #ed9d13\">&quot;parents&quot;</span><span style=\"color: #d0d0d0\">,</span> <span style=\"color: #ed9d13\">&quot;parent&quot;</span><span style=\"color: #d0d0d0\">],</span>\n    <span style=\"color: #6ab825; font-weight: bold\">&quot;jump&quot;</span><span style=\"color: #d0d0d0\">:</span> <span style=\"color: #d0d0d0\">[</span><span style=\"color: #ed9d13\">&quot;jump&quot;</span><span style=\"color: #d0d0d0\">,</span> <span style=\"color: #ed9d13\">&quot;jumps&quot;</span><span style=\"color: #d0d0d0\">]</span>\n  <span style=\"color: #d0d0d0\">},</span>\n  <span style=\"color: #6ab825; font-weight: bold\">&quot;tags&quot;</span><span style=\"color: #d0d0d0\">:</span> <span style=\"color: #d0d0d0\">{</span>\n    <span style=\"color: #6ab825; font-weight: bold\">&quot;#excalidraw&quot;</span><span style=\"color: #d0d0d0\">:</span> <span style=\"color: #d0d0d0\">{</span>\n      <span style=\"color: #6ab825; font-weight: bold\">&quot;nodeColor&quot;</span><span style=\"color: #d0d0d0\">:</span> <span style=\"color: #ed9d13\">&quot;hsl(59, 80%, 77%)&quot;</span><span style=\"color: #d0d0d0\">,</span>\n      <span style=\"color: #6ab825; font-weight: bold\">&quot;gateColor&quot;</span><span style=\"color: #d0d0d0\">:</span> <span style=\"color: #ed9d13\">&quot;#fd7e14&quot;</span><span style=\"color: #d0d0d0\">,</span>\n      <span style=\"color: #6ab825; font-weight: bold\">&quot;borderColor&quot;</span><span style=\"color: #d0d0d0\">:</span> <span style=\"color: #ed9d13\">&quot;black&quot;</span><span style=\"color: #d0d0d0\">,</span>\n      <span style=\"color: #6ab825; font-weight: bold\">&quot;backgroundColor&quot;</span><span style=\"color: #d0d0d0\">:</span> <span style=\"color: #ed9d13\">&quot;rgba(50,50,50,0.5)&quot;</span><span style=\"color: #d0d0d0\">,</span>\n      <span style=\"color: #6ab825; font-weight: bold\">&quot;prefix&quot;</span><span style=\"color: #d0d0d0\">:</span> <span style=\"color: #ed9d13\">&quot;🎨 &quot;</span>\n    <span style=\"color: #d0d0d0\">},</span>\n    <span style=\"color: #6ab825; font-weight: bold\">&quot;#dnp&quot;</span><span style=\"color: #d0d0d0\">:</span> <span style=\"color: #d0d0d0\">{</span>\n      <span style=\"color: #6ab825; font-weight: bold\">&quot;prefix&quot;</span><span style=\"color: #d0d0d0\">:</span> <span style=\"color: #ed9d13\">&quot;🗓 &quot;</span>\n    <span style=\"color: #d0d0d0\">}</span>\n  <span style=\"color: #d0d0d0\">}</span>\n<span style=\"color: #d0d0d0\">}</span>\n</pre></div>",
-        "height": "450px",
-        "value": "{\n  \"breadcrumbs\": {\n    \"down\": [\"child\", \"children\", \"offshoot\", \"tomorrow\", \"next\", \"influenced\"],\n    \"up\": [\"parent\", \"parents\", \"up\", \"MOC\", \"top\", \"LYT\", \"proto\", \"prev\", \"this week\"],\n    \"jump\": [\"jumps\", \"jump\", \"people\", \"relevant\", \"influences\", \"artifact\"]\n  },\n  \"tags\": {\n    \"#excalidraw\": {\n      \"nodeColor\": \"hsl(59, 80%, 77%)\",\n\t  \"gateColor\": \"#fd7e14\",\n\t  \"borderColor\": \"black\",\n\t  \"backgroundColor\": \"#2d3039\",\n\t  \"prefix\": \"🎨 \"\n    },\n    \"#people\": {\n      \"prefix\": \"👤 \"\n    },\n    \"#MOC\": {\n      \"prefix\": \"🗺 \"\n    },\n    \"#MOC/scope\": {\n      \"prefix\": \"🔬 \"\n    },\n    \"#concept\": {\n      \"prefix\": \"💡 \"\n    },\n    \"#dnp\": {\n      \"prefix\": \"🗓 \"\n    }\n  }\n}"
-      },
-      "Hide attachments": {
-        "description": "Hide attachments. Will only have an effect if Infer non-Breadcrumbs links is turned on.",
-        "value": true
-      },
-      "Infer non-Breadcrumbs links": {
-        "description": "Links on the page are children, backlinks to the page are parents. Breadcrumbs take priority.",
-        "value": true
-      },
-      "Link color": {
-        "description": "Any legal HTML color (#000000, rgb, color-name, etc.).",
-        "value": "#5dbcd2"
-      },
-      "Max label length": {
-        "description": "Maximum number of characters to display from node title. Longer nodes will end with '...'",
-        "value": 30
-      },
-      "Max number of nodes/domain": {
-        "description": "Maximum number of items to show in each domain: parents, children, siblings, jumps.",
-        "value": 40
-      },
-      "Non-breadcrumbs-node background color": {
-        "description": "Any legal HTML color (#000000, rgb, color-name, etc.).",
-        "value": "#1E1F24"
-      },
-      "Non-breadcrumbs-node color": {
-        "description": "Any legal HTML color (#000000, rgb, color-name, etc.).",
-        "value": "#67c073"
-      },
-      "Padding": {
-        "description": "Padding of the node rectangle",
-        "value": 10
-      },
-      "Rectangle stroke sharpness": {
-        "value": "round",
-        "valueset": [
-          "sharp",
-          "round"
-        ]
-      },
-      "Siblings font size": {
-        "description": "Font size of siblings",
-        "value": 15
-      },
-      "Stroke roughness": {
-        "value": "Architect",
-        "valueset": [
-          "Architect",
-          "Artist",
-          "Cartoonist"
-        ]
-      },
-      "Virtual-node background color": {
-        "description": "Any legal HTML color (#000000, rgb, color-name, etc.).",
-        "value": "#1E1F24"
-      },
-      "Virtual-node color": {
-        "description": "Any legal HTML color (#000000, rgb, color-name, etc.).",
-        "value": "#b9adff"
-      }
-    }
-  },
-  "scriptFolderPath": "Atlas/Special/Excalidraw/Scripts",
   "showDrawingEmbedToolbar": true,
-  "showLinkBrackets": true,
   "showNewDrawingInEmptyTab": true,
-  "showNewVersionNotification": true,
-  "showReleaseNotes": false,
   "showRibbonIcon": true,
-  "showSecondOrderLinks": true,
-  "showSplashscreen": true,
-  "showTabTitlebarButtons": true,
   "sidepanelOpenInPopout": false,
-  "sidepanelTabs": [],
-  "slidingPanesSupport": false,
-  "startupScriptPath": "",
-  "storeScriptFilesAsJavaScript": false,
-  "syncElementLinkWithText": false,
-  "syncExcalidraw": false,
-  "tabletFooterSafeAreaPadding": false,
-  "tabletUIMode": "compact",
   "taskboneAPIKeySecret": "",
   "taskboneAPIKeySource": "settings",
-  "taskboneAPIkey": "",
-  "taskboneEnabled": false,
-  "templateFilePath": "Atlas/Special/Excalidraw/Template, Plain.excalidraw",
   "thumbnailRenamePolicy": "unset",
-  "todo": "☐",
-  "urlPrefix": "🌐",
-  "useDeclarativeSettings": true,
-  "useExcalidrawExtension": true,
   "userFonts": {
     "favorites": [],
     "folder": "",
@@ -61240,14 +61249,5 @@
     "registry": [],
     "setupComplete": false
   },
-  "visualResources": {},
-  "width": "700",
-  "wordWrappingDefault": 0,
-  "zoomMax": 30,
-  "zoomMin": 0.1,
-  "zoomStep": 0.05,
-  "zoomToFitMaxLevel": 2,
-  "zoomToFitOnOpen": true,
-  "zoomToFitOnResize": true,
-  "zoteroCompatibility": false
+  "visualResources": {}
 }
