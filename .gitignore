@@ -10,3 +10,6 @@ conflict-files-obsidian-git.md
 
 # macOS
 .DS_Store
+
+.obsidian/core-plugins.json
+.obsidian/plugins/callout-manager/data.json

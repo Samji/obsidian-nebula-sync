@@ -57,6 +57,7 @@ const SUPPORTED_EMBED_FILE_TYPES = [
     ".ogv",
     ".pdf",
 ];
+const VAULT_FOLDER_ACTION = "file-link";
 
 class FileLinkSettingTab extends obsidian.PluginSettingTab {
     plugin;
@@ -200,7 +201,10 @@ function requireTypeUtils () {
 	if (hasRequiredTypeUtils) return typeUtils;
 	hasRequiredTypeUtils = 1;
 	Object.defineProperty(typeUtils, "__esModule", { value: true });
-	typeUtils.deserialize = typeUtils.serialize = typeUtils.isSerializableObject = typeUtils.isPromise = void 0;
+	typeUtils.isPromise = isPromise;
+	typeUtils.isSerializableObject = isSerializableObject;
+	typeUtils.serialize = serialize;
+	typeUtils.deserialize = deserialize;
 	const electron_1 = require$$0;
 	function isPromise(val) {
 	    return (val &&
@@ -212,7 +216,6 @@ function requireTypeUtils () {
 	        val.constructor.resolve &&
 	        val.constructor.resolve instanceof Function);
 	}
-	typeUtils.isPromise = isPromise;
 	const serializableTypes = [
 	    Boolean,
 	    Number,
@@ -226,7 +229,6 @@ function requireTypeUtils () {
 	function isSerializableObject(value) {
 	    return value === null || ArrayBuffer.isView(value) || serializableTypes.some(type => value instanceof type);
 	}
-	typeUtils.isSerializableObject = isSerializableObject;
 	const objectMap = function (source, mapper) {
 	    const sourceEntries = Object.entries(source);
 	    const targetEntries = sourceEntries.map(([key, val]) => [key, mapper(val)]);
@@ -241,7 +243,12 @@ function requireTypeUtils () {
 	    if (scaleFactors.length === 1) {
 	        const scaleFactor = scaleFactors[0];
 	        const size = image.getSize(scaleFactor);
-	        const buffer = image.toBitmap({ scaleFactor });
+	        // A raw bitmap is read back using `size`, which is in DIPs, so it only
+	        // round-trips at scale factor 1. Otherwise send a PNG, which carries its
+	        // own pixel dimensions.
+	        const buffer = scaleFactor === 1
+	            ? image.toBitmap({ scaleFactor })
+	            : image.toPNG({ scaleFactor });
 	        representations.push({ scaleFactor, size, buffer });
 	    }
 	    else {
@@ -291,7 +298,6 @@ function requireTypeUtils () {
 	        return value;
 	    }
 	}
-	typeUtils.serialize = serialize;
 	function deserialize(value) {
 	    if (value && value.__ELECTRON_SERIALIZED_NativeImage__) {
 	        return deserializeNativeImage(value);
@@ -309,7 +315,6 @@ function requireTypeUtils () {
 	        return value;
 	    }
 	}
-	typeUtils.deserialize = deserialize;
 	return typeUtils;
 }
 
@@ -344,22 +349,23 @@ var hasRequiredModuleNames;
 function requireModuleNames () {
 	if (hasRequiredModuleNames) return moduleNames;
 	hasRequiredModuleNames = 1;
-	(function (exports$1) {
+	(function (exports) {
 		var _a, _b;
-		Object.defineProperty(exports$1, "__esModule", { value: true });
-		exports$1.browserModuleNames = exports$1.commonModuleNames = void 0;
+		Object.defineProperty(exports, "__esModule", { value: true });
+		exports.browserModuleNames = exports.commonModuleNames = void 0;
 		const get_electron_binding_1 = requireGetElectronBinding();
-		exports$1.commonModuleNames = [
+		exports.commonModuleNames = [
 		    'clipboard',
 		    'nativeImage',
 		    'shell',
 		];
-		exports$1.browserModuleNames = [
+		exports.browserModuleNames = [
 		    'app',
 		    'autoUpdater',
 		    'BaseWindow',
 		    'BrowserView',
 		    'BrowserWindow',
+		    'ClipboardItem',
 		    'contentTracing',
 		    'crashReporter',
 		    'dialog',
@@ -381,6 +387,7 @@ function requireModuleNames () {
 		    'screen',
 		    'session',
 		    'ServiceWorkerMain',
+		    'sharedTexture',
 		    'ShareMenu',
 		    'systemPreferences',
 		    'TopLevelWindow',
@@ -391,13 +398,13 @@ function requireModuleNames () {
 		    'webContents',
 		    'WebContentsView',
 		    'webFrameMain',
-		].concat(exports$1.commonModuleNames);
-		const features = get_electron_binding_1.getElectronBinding('features');
+		].concat(exports.commonModuleNames);
+		const features = (0, get_electron_binding_1.getElectronBinding)('features');
 		if (((_a = features === null || features === void 0 ? void 0 : features.isDesktopCapturerEnabled) === null || _a === void 0 ? void 0 : _a.call(features)) !== false) {
-		    exports$1.browserModuleNames.push('desktopCapturer');
+		    exports.browserModuleNames.push('desktopCapturer');
 		}
 		if (((_b = features === null || features === void 0 ? void 0 : features.isViewApiEnabled) === null || _b === void 0 ? void 0 : _b.call(features)) !== false) {
-		    exports$1.browserModuleNames.push('ImageView');
+		    exports.browserModuleNames.push('ImageView');
 		} 
 	} (moduleNames));
 	return moduleNames;
@@ -408,9 +415,13 @@ var hasRequiredRemote;
 function requireRemote () {
 	if (hasRequiredRemote) return remote;
 	hasRequiredRemote = 1;
-	(function (exports$1) {
-		Object.defineProperty(exports$1, "__esModule", { value: true });
-		exports$1.createFunctionWithReturnValue = exports$1.getGlobal = exports$1.getCurrentWebContents = exports$1.getCurrentWindow = exports$1.getBuiltin = void 0;
+	(function (exports) {
+		Object.defineProperty(exports, "__esModule", { value: true });
+		exports.getBuiltin = getBuiltin;
+		exports.getCurrentWindow = getCurrentWindow;
+		exports.getCurrentWebContents = getCurrentWebContents;
+		exports.getGlobal = getGlobal;
+		exports.createFunctionWithReturnValue = createFunctionWithReturnValue;
 		const callbacks_registry_1 = requireCallbacksRegistry();
 		const type_utils_1 = requireTypeUtils();
 		const electron_1 = require$$0;
@@ -423,7 +434,7 @@ function requireRemote () {
 		    const ref = remoteObjectCache.get(id);
 		    if (ref !== undefined && ref.deref() === undefined) {
 		        remoteObjectCache.delete(id);
-		        electron_1.ipcRenderer.send("REMOTE_BROWSER_DEREFERENCE" /* BROWSER_DEREFERENCE */, contextId, id, 0);
+		        electron_1.ipcRenderer.send("REMOTE_BROWSER_DEREFERENCE" /* IPC_MESSAGES.BROWSER_DEREFERENCE */, contextId, id, 0);
 		    }
 		});
 		const electronIds = new WeakMap();
@@ -443,7 +454,7 @@ function requireRemote () {
 		    return value;
 		}
 		function getContextId() {
-		    const v8Util = get_electron_binding_1.getElectronBinding('v8_util');
+		    const v8Util = (0, get_electron_binding_1.getElectronBinding)('v8_util');
 		    if (v8Util) {
 		        return v8Util.getHiddenValue(commonjsGlobal, 'contextId');
 		    }
@@ -458,7 +469,7 @@ function requireRemote () {
 		// sent, we also listen to the "render-view-deleted" event in the main process
 		// to guard that situation.
 		process.on('exit', () => {
-		    const command = "REMOTE_BROWSER_CONTEXT_RELEASE" /* BROWSER_CONTEXT_RELEASE */;
+		    const command = "REMOTE_BROWSER_CONTEXT_RELEASE" /* IPC_MESSAGES.BROWSER_CONTEXT_RELEASE */;
 		    electron_1.ipcRenderer.send(command, contextId);
 		});
 		const IS_REMOTE_PROXY = Symbol('is-remote-proxy');
@@ -473,7 +484,7 @@ function requireRemote () {
 		            };
 		        }
 		        if (value && value.constructor && value.constructor.name === 'NativeImage') {
-		            return { type: 'nativeimage', value: type_utils_1.serialize(value) };
+		            return { type: 'nativeimage', value: (0, type_utils_1.serialize)(value) };
 		        }
 		        else if (Array.isArray(value)) {
 		            visited.add(value);
@@ -490,14 +501,14 @@ function requireRemote () {
 		                value
 		            };
 		        }
-		        else if (type_utils_1.isSerializableObject(value)) {
+		        else if ((0, type_utils_1.isSerializableObject)(value)) {
 		            return {
 		                type: 'value',
 		                value
 		            };
 		        }
 		        else if (typeof value === 'object') {
-		            if (type_utils_1.isPromise(value)) {
+		            if ((0, type_utils_1.isPromise)(value)) {
 		                return {
 		                    type: 'promise',
 		                    then: valueToMeta(function (onFulfilled, onRejected) {
@@ -563,10 +574,10 @@ function requireRemote () {
 		            const remoteMemberFunction = function (...args) {
 		                let command;
 		                if (this && this.constructor === remoteMemberFunction) {
-		                    command = "REMOTE_BROWSER_MEMBER_CONSTRUCTOR" /* BROWSER_MEMBER_CONSTRUCTOR */;
+		                    command = "REMOTE_BROWSER_MEMBER_CONSTRUCTOR" /* IPC_MESSAGES.BROWSER_MEMBER_CONSTRUCTOR */;
 		                }
 		                else {
-		                    command = "REMOTE_BROWSER_MEMBER_CALL" /* BROWSER_MEMBER_CALL */;
+		                    command = "REMOTE_BROWSER_MEMBER_CALL" /* IPC_MESSAGES.BROWSER_MEMBER_CALL */;
 		                }
 		                const ret = electron_1.ipcRenderer.sendSync(command, contextId, metaId, member.name, wrapArgs(args));
 		                return metaToValue(ret);
@@ -585,14 +596,14 @@ function requireRemote () {
 		        }
 		        else if (member.type === 'get') {
 		            descriptor.get = () => {
-		                const command = "REMOTE_BROWSER_MEMBER_GET" /* BROWSER_MEMBER_GET */;
+		                const command = "REMOTE_BROWSER_MEMBER_GET" /* IPC_MESSAGES.BROWSER_MEMBER_GET */;
 		                const meta = electron_1.ipcRenderer.sendSync(command, contextId, metaId, member.name);
 		                return metaToValue(meta);
 		            };
 		            if (member.writable) {
 		                descriptor.set = (value) => {
 		                    const args = wrapArgs([value]);
-		                    const command = "REMOTE_BROWSER_MEMBER_SET" /* BROWSER_MEMBER_SET */;
+		                    const command = "REMOTE_BROWSER_MEMBER_SET" /* IPC_MESSAGES.BROWSER_MEMBER_SET */;
 		                    const meta = electron_1.ipcRenderer.sendSync(command, contextId, metaId, member.name, args);
 		                    if (meta != null)
 		                        metaToValue(meta);
@@ -621,7 +632,7 @@ function requireRemote () {
 		        if (loaded)
 		            return;
 		        loaded = true;
-		        const command = "REMOTE_BROWSER_MEMBER_GET" /* BROWSER_MEMBER_GET */;
+		        const command = "REMOTE_BROWSER_MEMBER_GET" /* IPC_MESSAGES.BROWSER_MEMBER_GET */;
 		        const meta = electron_1.ipcRenderer.sendSync(command, contextId, metaId, name);
 		        setObjectMembers(remoteMemberFunction, remoteMemberFunction, meta.id, meta.members);
 		    };
@@ -667,7 +678,7 @@ function requireRemote () {
 		        return meta.members.map((member) => metaToValue(member));
 		    }
 		    else if (meta.type === 'nativeimage') {
-		        return type_utils_1.deserialize(meta.value);
+		        return (0, type_utils_1.deserialize)(meta.value);
 		    }
 		    else if (meta.type === 'buffer') {
 		        return Buffer.from(meta.value.buffer, meta.value.byteOffset, meta.value.byteLength);
@@ -699,10 +710,10 @@ function requireRemote () {
 		            const remoteFunction = function (...args) {
 		                let command;
 		                if (this && this.constructor === remoteFunction) {
-		                    command = "REMOTE_BROWSER_CONSTRUCTOR" /* BROWSER_CONSTRUCTOR */;
+		                    command = "REMOTE_BROWSER_CONSTRUCTOR" /* IPC_MESSAGES.BROWSER_CONSTRUCTOR */;
 		                }
 		                else {
-		                    command = "REMOTE_BROWSER_FUNCTION_CALL" /* BROWSER_FUNCTION_CALL */;
+		                    command = "REMOTE_BROWSER_FUNCTION_CALL" /* IPC_MESSAGES.BROWSER_FUNCTION_CALL */;
 		                }
 		                const obj = electron_1.ipcRenderer.sendSync(command, contextId, meta.id, wrapArgs(args));
 		                return metaToValue(obj);
@@ -746,7 +757,7 @@ function requireRemote () {
 		        }
 		        else {
 		            // Message sent to an un-exist context, notify the error to main process.
-		            electron_1.ipcRenderer.send("REMOTE_BROWSER_WRONG_CONTEXT_ERROR" /* BROWSER_WRONG_CONTEXT_ERROR */, contextId, passedContextId, id);
+		            electron_1.ipcRenderer.send("REMOTE_BROWSER_WRONG_CONTEXT_ERROR" /* IPC_MESSAGES.BROWSER_WRONG_CONTEXT_ERROR */, contextId, passedContextId, id);
 		        }
 		    });
 		}
@@ -759,49 +770,45 @@ function requireRemote () {
 		    return target.stack;
 		}
 		// Browser calls a callback in renderer.
-		handleMessage("REMOTE_RENDERER_CALLBACK" /* RENDERER_CALLBACK */, (id, args) => {
+		handleMessage("REMOTE_RENDERER_CALLBACK" /* IPC_MESSAGES.RENDERER_CALLBACK */, (id, args) => {
 		    callbacksRegistry.apply(id, metaToValue(args));
 		});
 		// A callback in browser is released.
-		handleMessage("REMOTE_RENDERER_RELEASE_CALLBACK" /* RENDERER_RELEASE_CALLBACK */, (id) => {
+		handleMessage("REMOTE_RENDERER_RELEASE_CALLBACK" /* IPC_MESSAGES.RENDERER_RELEASE_CALLBACK */, (id) => {
 		    callbacksRegistry.remove(id);
 		});
-		exports$1.require = (module) => {
-		    const command = "REMOTE_BROWSER_REQUIRE" /* BROWSER_REQUIRE */;
+		exports.require = (module) => {
+		    const command = "REMOTE_BROWSER_REQUIRE" /* IPC_MESSAGES.BROWSER_REQUIRE */;
 		    const meta = electron_1.ipcRenderer.sendSync(command, contextId, module, getCurrentStack());
 		    return metaToValue(meta);
 		};
 		// Alias to remote.require('electron').xxx.
 		function getBuiltin(module) {
-		    const command = "REMOTE_BROWSER_GET_BUILTIN" /* BROWSER_GET_BUILTIN */;
+		    const command = "REMOTE_BROWSER_GET_BUILTIN" /* IPC_MESSAGES.BROWSER_GET_BUILTIN */;
 		    const meta = electron_1.ipcRenderer.sendSync(command, contextId, module, getCurrentStack());
 		    return metaToValue(meta);
 		}
-		exports$1.getBuiltin = getBuiltin;
 		function getCurrentWindow() {
-		    const command = "REMOTE_BROWSER_GET_CURRENT_WINDOW" /* BROWSER_GET_CURRENT_WINDOW */;
+		    const command = "REMOTE_BROWSER_GET_CURRENT_WINDOW" /* IPC_MESSAGES.BROWSER_GET_CURRENT_WINDOW */;
 		    const meta = electron_1.ipcRenderer.sendSync(command, contextId, getCurrentStack());
 		    return metaToValue(meta);
 		}
-		exports$1.getCurrentWindow = getCurrentWindow;
 		// Get current WebContents object.
 		function getCurrentWebContents() {
-		    const command = "REMOTE_BROWSER_GET_CURRENT_WEB_CONTENTS" /* BROWSER_GET_CURRENT_WEB_CONTENTS */;
+		    const command = "REMOTE_BROWSER_GET_CURRENT_WEB_CONTENTS" /* IPC_MESSAGES.BROWSER_GET_CURRENT_WEB_CONTENTS */;
 		    const meta = electron_1.ipcRenderer.sendSync(command, contextId, getCurrentStack());
 		    return metaToValue(meta);
 		}
-		exports$1.getCurrentWebContents = getCurrentWebContents;
 		// Get a global object in browser.
 		function getGlobal(name) {
-		    const command = "REMOTE_BROWSER_GET_GLOBAL" /* BROWSER_GET_GLOBAL */;
+		    const command = "REMOTE_BROWSER_GET_GLOBAL" /* IPC_MESSAGES.BROWSER_GET_GLOBAL */;
 		    const meta = electron_1.ipcRenderer.sendSync(command, contextId, name, getCurrentStack());
 		    return metaToValue(meta);
 		}
-		exports$1.getGlobal = getGlobal;
 		// Get the process object in browser.
-		Object.defineProperty(exports$1, 'process', {
+		Object.defineProperty(exports, 'process', {
 		    enumerable: true,
-		    get: () => exports$1.getGlobal('process')
+		    get: () => exports.getGlobal('process')
 		});
 		// Create a function that will return the specified value when called in browser.
 		function createFunctionWithReturnValue(returnValue) {
@@ -809,11 +816,10 @@ function requireRemote () {
 		    isReturnValue.add(func);
 		    return func;
 		}
-		exports$1.createFunctionWithReturnValue = createFunctionWithReturnValue;
 		const addBuiltinProperty = (name) => {
-		    Object.defineProperty(exports$1, name, {
+		    Object.defineProperty(exports, name, {
 		        enumerable: true,
-		        get: () => exports$1.getBuiltin(name)
+		        get: () => exports.getBuiltin(name)
 		    });
 		};
 		module_names_1.browserModuleNames
@@ -827,21 +833,25 @@ var hasRequiredRenderer$1;
 function requireRenderer$1 () {
 	if (hasRequiredRenderer$1) return renderer$1;
 	hasRequiredRenderer$1 = 1;
-	(function (exports$1) {
+	(function (exports) {
 		var __createBinding = (renderer$1 && renderer$1.__createBinding) || (Object.create ? (function(o, m, k, k2) {
 		    if (k2 === undefined) k2 = k;
-		    Object.defineProperty(o, k2, { enumerable: true, get: function() { return m[k]; } });
+		    var desc = Object.getOwnPropertyDescriptor(m, k);
+		    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+		      desc = { enumerable: true, get: function() { return m[k]; } };
+		    }
+		    Object.defineProperty(o, k2, desc);
 		}) : (function(o, m, k, k2) {
 		    if (k2 === undefined) k2 = k;
 		    o[k2] = m[k];
 		}));
-		var __exportStar = (renderer$1 && renderer$1.__exportStar) || function(m, exports$1) {
-		    for (var p in m) if (p !== "default" && !Object.prototype.hasOwnProperty.call(exports$1, p)) __createBinding(exports$1, m, p);
+		var __exportStar = (renderer$1 && renderer$1.__exportStar) || function(m, exports) {
+		    for (var p in m) if (p !== "default" && !Object.prototype.hasOwnProperty.call(exports, p)) __createBinding(exports, m, p);
 		};
-		Object.defineProperty(exports$1, "__esModule", { value: true });
+		Object.defineProperty(exports, "__esModule", { value: true });
 		if (process.type === 'browser')
 		    throw new Error(`"@electron/remote" cannot be required in the browser process. Instead require("@electron/remote/main").`);
-		__exportStar(requireRemote(), exports$1); 
+		__exportStar(requireRemote(), exports); 
 	} (renderer$1));
 	return renderer$1;
 }
@@ -909,11 +919,30 @@ class FileEmbeder {
         const linkPath = this.settings.linkFolder
             ? pathInfo.dir
             : pathInfo.fullPath;
-        return this.formatMarkdownLink(prefix, linkText, linkPath);
+        return this.formatMarkdownLink(prefix, linkText, this.getFileUri(linkPath));
     }
-    formatMarkdownLink(prefix, text, path) {
+    getFolderMarkdownLink(folderPath, vaultPath, printPrefix) {
+        const pathInfo = this.getPathInformation(folderPath);
+        const prefix = printPrefix ? this.settings.linkPrefix : "";
+        const relativePath = path__namespace.relative(vaultPath, pathInfo.fullPath);
+        const isInVault = relativePath !== ".." &&
+            !relativePath.startsWith(".." + path__namespace.sep) &&
+            !path__namespace.isAbsolute(relativePath);
+        // Vault folders get a relative link that the plugin opens
+        const uri = isInVault
+            ? `obsidian://${VAULT_FOLDER_ACTION}?folder=${encodeURIComponent(relativePath.split(path__namespace.sep).join("/"))}`
+            : this.getFileUri(pathInfo.fullPath);
+        return this.formatMarkdownLink(prefix, pathInfo.filename, uri);
+    }
+    getFileUri(filePath) {
+        // UNC paths (\\server\share) put the server into the host part of the URI
+        return filePath.startsWith("\\\\")
+            ? `file:${filePath.replace(/\\/g, "/")}`
+            : `file:///${filePath}`;
+    }
+    formatMarkdownLink(prefix, text, uri) {
         const space = prefix && prefix !== "!" ? " " : "";
-        return `${prefix}${space}[${text}](<file:///${path}>)\n`;
+        return `${prefix}${space}[${text}](<${uri}>)\n`;
     }
 }
 
@@ -921,6 +950,7 @@ class FileLinkModal extends obsidian.Modal {
     plugin;
     selectedFilesDiv = document.createElement("div");
     filePaths = [];
+    folderPaths = [];
     constructor(app, plugin) {
         super(app);
         this.plugin = plugin;
@@ -933,9 +963,15 @@ class FileLinkModal extends obsidian.Modal {
         const fileSelectionSection = mainContainer.createEl("div", {
             cls: "bfl-selection-section",
         });
-        const fileButton = fileSelectionSection.createEl("button", {
+        const selectButtons = fileSelectionSection.createEl("div", {
+            cls: "bfl-select-buttons",
+        });
+        const fileButton = selectButtons.createEl("button", {
             text: "Select files",
             cls: "mod-cta",
+        });
+        const folderButton = selectButtons.createEl("button", {
+            text: "Select folders",
         });
         this.selectedFilesDiv = fileSelectionSection.createEl("div", {
             cls: "bfl-selected-files",
@@ -993,36 +1029,54 @@ class FileLinkModal extends obsidian.Modal {
                 });
                 if (!result.canceled && result.filePaths.length > 0) {
                     this.filePaths = result.filePaths;
-                    this.displaySelectedFiles(this.filePaths);
+                    this.displaySelectedFiles([...this.filePaths, ...this.folderPaths]);
                 }
             }
             catch (error) {
                 new obsidian.Notice("Error selecting files: " + error.message);
             }
         });
+        folderButton.addEventListener("click", async () => {
+            try {
+                const result = await rendererExports.dialog.showOpenDialog({
+                    properties: ["openDirectory", "multiSelections"],
+                });
+                if (!result.canceled && result.filePaths.length > 0) {
+                    this.folderPaths = result.filePaths;
+                    this.displaySelectedFiles([...this.filePaths, ...this.folderPaths]);
+                }
+            }
+            catch (error) {
+                new obsidian.Notice("Error selecting folders: " + error.message);
+            }
+        });
         submitButton.addEventListener("click", () => {
-            if (this.filePaths.length > 0) {
+            const linkCount = this.filePaths.length + this.folderPaths.length;
+            if (linkCount > 0) {
                 // Update settings
                 this.plugin.settings.linkFolder = checkboxFileFolder.checked;
                 this.plugin.settings.useFolderName = checkboxFolderName.checked;
                 this.plugin.settings.showFileEnding = checkboxFileEnding.checked;
                 this.plugin.settings.embedFile = checkboxEmbed.checked;
                 const fe = new FileEmbeder(this.plugin.settings);
+                let linkString = "";
                 if (checkboxEmbed.checked) {
                     this.filePaths.forEach((file) => {
-                        const embedMarkdownLink = fe.getEmbedMarkdownLink(file);
-                        this.addAtCursor(embedMarkdownLink);
+                        linkString += fe.getEmbedMarkdownLink(file);
                     });
                 }
                 else {
-                    let linkString = "";
                     this.filePaths.forEach((file) => {
-                        linkString += fe.getMarkdownLink(file, this.filePaths.length > 1);
+                        linkString += fe.getMarkdownLink(file, linkCount > 1);
                     });
-                    this.addAtCursor(linkString);
                 }
+                // Folders cannot be embedded, so they are always links
+                this.folderPaths.forEach((folder) => {
+                    linkString += fe.getFolderMarkdownLink(folder, this.plugin.vaultPath, linkCount > 1 && !checkboxEmbed.checked);
+                });
+                this.addAtCursor(linkString);
                 this.close();
-                new obsidian.Notice(`Added ${this.filePaths.length} file link(s)`);
+                new obsidian.Notice(`Added ${linkCount} link(s)`);
             }
             else {
                 new obsidian.Notice("No files selected");
@@ -1072,8 +1126,36 @@ class FileLinkModal extends obsidian.Modal {
     }
 }
 
-const FILE_URI_REGEX = /file:\/\/[^\s)>"]+/g;
-async function findBrokenFileLinks(vault) {
+function getVaultFolderPath(vaultPath, relativePath) {
+    const folderPath = path__namespace.resolve(vaultPath, relativePath);
+    const relativeToVault = path__namespace.relative(vaultPath, folderPath);
+    if (relativeToVault === ".." ||
+        relativeToVault.startsWith(".." + path__namespace.sep) ||
+        path__namespace.isAbsolute(relativeToVault)) {
+        throw new Error(`Folder is outside of the vault: ${relativePath}`);
+    }
+    return folderPath;
+}
+async function openVaultFolder(vaultPath, params) {
+    try {
+        const folderPath = getVaultFolderPath(vaultPath, params.folder ?? "");
+        if (!fs__namespace.existsSync(folderPath)) {
+            throw new Error(`Folder does not exist: ${params.folder}`);
+        }
+        const error = await rendererExports.shell.openPath(folderPath);
+        if (error) {
+            throw new Error(error);
+        }
+    }
+    catch (error) {
+        new obsidian.Notice("Could not open folder. " + error.message);
+    }
+}
+
+// Links in angle brackets may contain spaces
+const FILE_URI_REGEX = /<(file:\/\/[^>\n]+)>|file:\/\/[^\s)>"]+/g;
+const VAULT_FOLDER_URI_REGEX = new RegExp(`obsidian://${VAULT_FOLDER_ACTION}\\?[^\\s)>"]*`, "g");
+async function findBrokenFileLinks(vault, vaultPath) {
     const results = new Map();
     const files = vault.getMarkdownFiles();
     for (const file of files) {
@@ -1082,9 +1164,39 @@ async function findBrokenFileLinks(vault) {
         let match;
         FILE_URI_REGEX.lastIndex = 0;
         while ((match = FILE_URI_REGEX.exec(content)) !== null) {
+            const uri = match[1] ?? match[0];
+            try {
+                const url = new URL(uri);
+                const pathname = decodeURIComponent(url.pathname);
+                // A host means a UNC path: file://server/share -> \\server\share
+                // A drive letter loses its leading slash: /C:/Users -> C:/Users
+                const filePath = url.host
+                    ? `\\\\${url.host}${pathname.replace(/\//g, "\\")}`
+                    : pathname.replace(/^\/([A-Za-z]:)/, "$1");
+                if (!fs__namespace.existsSync(filePath)) {
+                    broken.push(uri);
+                }
+            }
+            catch (error) {
+                // A link that is no valid URI cannot be opened either
+                if (!(error instanceof TypeError || error instanceof URIError)) {
+                    throw error;
+                }
+                broken.push(uri);
+            }
+        }
+        VAULT_FOLDER_URI_REGEX.lastIndex = 0;
+        while ((match = VAULT_FOLDER_URI_REGEX.exec(content)) !== null) {
             const uri = match[0];
-            const filePath = decodeURIComponent(new URL(uri).pathname);
-            if (!fs__namespace.existsSync(filePath)) {
+            const relativePath = new URL(uri).searchParams.get("folder");
+            try {
+                if (relativePath === null ||
+                    !fs__namespace.existsSync(getVaultFolderPath(vaultPath, relativePath))) {
+                    broken.push(uri);
+                }
+            }
+            catch {
+                // The path points outside of the vault
                 broken.push(uri);
             }
         }
@@ -1128,9 +1240,17 @@ class BrokenLinksModal extends obsidian.Modal {
 
 class FileLink extends obsidian.Plugin {
     settings = DEFAULT_SETTINGS;
+    vaultPath = "";
     async onload() {
         console.log("loading plugin file-link");
         await this.loadSettings();
+        const adapter = this.app.vault.adapter;
+        if (!(adapter instanceof obsidian.FileSystemAdapter)) {
+            new obsidian.Notice("Better File Link needs a vault on the local file system.");
+            return;
+        }
+        this.vaultPath = adapter.getBasePath();
+        this.registerObsidianProtocolHandler(VAULT_FOLDER_ACTION, (params) => openVaultFolder(this.vaultPath, params));
         this.addSettingTab(new FileLinkSettingTab(this.app, this));
         this.addCommand({
             id: "add-file-link",
@@ -1144,7 +1264,7 @@ class FileLink extends obsidian.Plugin {
             name: "Check for broken file links",
             callback: async () => {
                 new obsidian.Notice("Scanning for broken file links...");
-                const brokenLinks = await findBrokenFileLinks(this.app.vault);
+                const brokenLinks = await findBrokenFileLinks(this.app.vault, this.vaultPath);
                 if (brokenLinks.size === 0) {
                     new obsidian.Notice("No broken file links found.");
                     return;
