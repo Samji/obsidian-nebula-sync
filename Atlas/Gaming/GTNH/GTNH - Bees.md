@@ -112,7 +112,7 @@ Rooted - forest drones
 
 ### Farmerly
 Farmed - meadows drone
-Fermented - meadows drone
+==🟢Fermented - meadows drone==
 
 ### Rural
 ==🟢Farmerly - unweary drone==
