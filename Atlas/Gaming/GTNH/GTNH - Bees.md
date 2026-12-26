@@ -92,14 +92,20 @@ Energetic - excited drone
 ### Ethereal
 Aware - attuned drones
 
+### Farmerley
+==🔴Agrarian - Industrious==
+==🔴Bovine - Water==
+==🔴Caffeinated - Tropical Drone==
+==🔴Fermented - Meadows==
+
 ### Fiendish
 Furious - embittered drone
 
-### Industrious - stabilizing
+### Industrious
 Stannum - forest drones
 Cuprum - meadows drone
 Icy - wintry drone
-Aluminum - cultivated drones
+==🟠Aluminum - cultivated drones==
 
 ### Eldritch
 Rooted - forest drones
@@ -109,7 +115,7 @@ Farmed - meadows drone
 Fermented - meadows drone
 
 ### Rural
-==Farmerly - unweary drone==
+==🟢Farmerly - unweary drone==
 Fossilised - primeval drone
 Sugary - sweetened drone
 Peat - clay drone
