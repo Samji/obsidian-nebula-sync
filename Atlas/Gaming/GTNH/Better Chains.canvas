@@ -9,7 +9,8 @@
 		{"id":"e54586518b04ecd7","type":"file","file":"x/Images/HV - VCF - Titanium Ingot.png","x":-100,"y":760,"width":400,"height":342},
 		{"id":"afa4b6bdcd092158","type":"file","file":"x/Images/HV - LCR - Magnesium Chloride Processing.png","x":320,"y":385,"width":400,"height":342},
 		{"id":"86c231c80f43dd05","type":"file","file":"x/Images/LV - E - Salt Electrolysis.png","x":740,"y":385,"width":400,"height":342},
-		{"id":"38357fef92b700ed","x":320,"y":760,"width":820,"height":280,"type":"text","text":"4 x CL = 8 x salt = 4 x CL\n2 Carbon Dust = 2 x Monoxide = 2 x Carbon Dust\n2 x Magnesium Dust = 6 Magnesium Chloride Dust = 2 x Magnesium Dust\n4 x Lithium Dust = 8 x Salt = 4 x Lithium Dust"}
+		{"id":"38357fef92b700ed","x":320,"y":760,"width":820,"height":280,"type":"text","text":"4 x CL = 8 x salt = 4 x CL\n2 Carbon Dust = 2 x Monoxide = 2 x Carbon Dust\n2 x Magnesium Dust = 6 Magnesium Chloride Dust = 2 x Magnesium Dust\n4 x Lithium Dust = 8 x Salt = 4 x Lithium Dust"},
+		{"id":"e480bf8f45b4b28c","x":-964,"y":766,"width":400,"height":342,"type":"file","file":"x/Images/LV - LCR - Iron III Chloride.png"}
 	],
 	"edges":[]
 }
