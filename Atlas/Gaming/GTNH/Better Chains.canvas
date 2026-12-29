@@ -19,7 +19,13 @@
 		{"id":"84b8ece049ee1c27","type":"file","file":"x/Images/LV - LCR - Methane.png","x":369,"y":-1240,"width":400,"height":338},
 		{"id":"0d9dc9ec38bad641","type":"file","file":"x/Images/LV - LCR - Chloroform.png","x":1480,"y":-720,"width":400,"height":340},
 		{"id":"3ee4845ed364f296","type":"file","file":"x/Images/HV - LCR - Hydrofluoric Acid.png","x":-60,"y":-864,"width":400,"height":342},
-		{"id":"5d335b97380604f3","type":"file","file":"x/Images/MV - E - Bastnasite Electrolysis - Flourine.png","x":-480,"y":-864,"width":400,"height":308}
+		{"id":"95acc4a9ca1466cf","type":"file","file":"x/Images/LV - LCR - Molten PTFE.png","x":800,"y":-860,"width":400,"height":342},
+		{"id":"5d335b97380604f3","type":"file","file":"x/Images/MV - E - Bastnasite Electrolysis - Flourine.png","x":-480,"y":-847,"width":400,"height":308}
 	],
-	"edges":[]
+	"edges":[
+		{"id":"d2f44fb7934590e1","fromNode":"84b8ece049ee1c27","fromSide":"bottom","toNode":"931a9775181f6ecb","toSide":"top"},
+		{"id":"c9b22746db61c71d","fromNode":"3ee4845ed364f296","fromSide":"right","toNode":"931a9775181f6ecb","toSide":"left"},
+		{"id":"54af6ba7c6f6ee24","fromNode":"5d335b97380604f3","fromSide":"right","toNode":"3ee4845ed364f296","toSide":"left"},
+		{"id":"d5155ac866b8f7d4","fromNode":"931a9775181f6ecb","fromSide":"right","toNode":"95acc4a9ca1466cf","toSide":"left"}
+	]
 }
