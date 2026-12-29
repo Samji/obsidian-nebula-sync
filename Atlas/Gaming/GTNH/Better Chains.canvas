@@ -22,7 +22,7 @@
 		{"id":"84b8ece049ee1c27","type":"file","file":"x/Images/LV - LCR - Methane.png","x":369,"y":-480,"width":400,"height":338},
 		{"id":"9de93e3498a2005e","type":"file","file":"x/Images/LV - E - HCL Electrolysis.png","x":369,"y":-1240,"width":400,"height":340},
 		{"id":"1e298e10b1f05d54","type":"file","file":"x/Images/LV - LCR - Hydrofluoric Acid.png","x":-60,"y":-863,"width":400,"height":341},
-		{"id":"862d924db329b78f","x":800,"y":-480,"width":400,"height":338,"type":"text","text":"72 x Flourine -> 27000L moltem PTFE\n72,000 x Hydrogen\n216 HCL -> 216 CL + 216,000 Hydrogen\n36 Methane = 36 Carbon + 144,000L Hydrogen\n\nHydrogen perfect loop\nChlorine perfect Loop\n\n72,000 Flourine\n"}
+		{"id":"862d924db329b78f","x":800,"y":-480,"width":400,"height":338,"type":"text","text":"72 x Flourine -> 27000L moltem PTFE\n72,000 x Hydrogen\n216 HCL -> 216 CL + 216,000 Hydrogen\n36 Methane = 36 Carbon + 144,000L Hydrogen\n\nHydrogen perfect loop\nChlorine perfect Loop\n\n72,000 Flourine (216 Bastnasite Ore / 3 stacks + 24 )\n72,000 + 144,000 = 216,000 Hydrogen\n216,000 Chlorine\n36 Carbon Dust"}
 	],
 	"edges":[
 		{"id":"d5155ac866b8f7d4","fromNode":"931a9775181f6ecb","fromSide":"right","toNode":"95acc4a9ca1466cf","toSide":"left"},
