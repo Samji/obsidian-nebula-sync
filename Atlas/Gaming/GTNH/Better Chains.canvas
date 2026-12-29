@@ -15,10 +15,11 @@
 		{"id":"a26d850a468952db","type":"file","file":"x/Images/EV - CB - Crushed Ilmenite to Rutile Dust.png","x":-1120,"y":-99,"width":400,"height":340},
 		{"id":"e87d87d235de6dc3","type":"file","file":"x/Images/MV - C - Ilmenite slag Dust Reprocessing (Tantalum Manganese Nobium).png","x":-700,"y":-100,"width":400,"height":341},
 		{"id":"8fd9dd0eb25c2057","type":"file","file":"x/Images/LV - E - Green Vitriol Water to Sulfuric Acid.png","x":-700,"y":280,"width":400,"height":339},
-		{"id":"3ee4845ed364f296","type":"file","file":"x/Images/HV - LCR - Hydrofluoric Acid.png","x":369,"y":-474,"width":400,"height":342},
-		{"id":"5d335b97380604f3","type":"file","file":"x/Images/MV - E - Bastnasite Electrolysis - Flourine.png","x":-60,"y":-474,"width":400,"height":308},
-		{"id":"84b8ece049ee1c27","type":"file","file":"x/Images/LV - LCR - Methane.png","x":-60,"y":-860,"width":400,"height":338},
-		{"id":"0d9dc9ec38bad641","x":369,"y":-474,"width":400,"height":340,"type":"file","file":"x/Images/Pasted image 20261229101044.png"}
+		{"id":"931a9775181f6ecb","type":"file","file":"x/Images/MV - LCR - Tetrafluoroethylene.png","x":369,"y":-860,"width":400,"height":338},
+		{"id":"84b8ece049ee1c27","type":"file","file":"x/Images/LV - LCR - Methane.png","x":369,"y":-1240,"width":400,"height":338},
+		{"id":"0d9dc9ec38bad641","type":"file","file":"x/Images/LV - LCR - Chloroform.png","x":1480,"y":-720,"width":400,"height":340},
+		{"id":"3ee4845ed364f296","type":"file","file":"x/Images/HV - LCR - Hydrofluoric Acid.png","x":-60,"y":-864,"width":400,"height":342},
+		{"id":"5d335b97380604f3","type":"file","file":"x/Images/MV - E - Bastnasite Electrolysis - Flourine.png","x":-480,"y":-864,"width":400,"height":308}
 	],
 	"edges":[]
 }
