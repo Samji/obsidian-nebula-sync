@@ -1,6 +1,6 @@
 {
 	"nodes":[
-		{"id":"bd9730bac600cda0","x":-1140,"y":-120,"width":860,"height":759,"type":"group","label":"Ilmenite to Rutile Dust"},
+		{"id":"bd9730bac600cda0","type":"group","x":-1140,"y":-120,"width":860,"height":759,"label":"Ilmenite to Rutile Dust"},
 		{"id":"87cda450812c4474","type":"file","file":"x/Images/HV - LCR - TitaniumTetraChloride Recipe.png","x":-100,"y":-22,"width":400,"height":343},
 		{"id":"2b2b5d04ed03940d","type":"file","file":"x/Images/MV - E - Carbon Monoxide Electrolysis.png","x":320,"y":-20,"width":400,"height":341},
 		{"id":"70209eb578840fcb","type":"file","file":"x/Images/HV - EBF - Hot Titanium Ingot.png","x":-100,"y":360,"width":400,"height":367},
@@ -14,7 +14,11 @@
 		{"id":"ea730f33ca8c550f","type":"file","file":"x/Images/LV - LCR - Sulfuric Acid.png","x":-964,"y":1140,"width":400,"height":341},
 		{"id":"a26d850a468952db","type":"file","file":"x/Images/EV - CB - Crushed Ilmenite to Rutile Dust.png","x":-1120,"y":-99,"width":400,"height":340},
 		{"id":"e87d87d235de6dc3","type":"file","file":"x/Images/MV - C - Ilmenite slag Dust Reprocessing (Tantalum Manganese Nobium).png","x":-700,"y":-100,"width":400,"height":341},
-		{"id":"8fd9dd0eb25c2057","type":"file","file":"x/Images/LV - E - Green Vitriol Water to Sulfuric Acid.png","x":-700,"y":280,"width":400,"height":339}
+		{"id":"8fd9dd0eb25c2057","type":"file","file":"x/Images/LV - E - Green Vitriol Water to Sulfuric Acid.png","x":-700,"y":280,"width":400,"height":339},
+		{"id":"3ee4845ed364f296","type":"file","file":"x/Images/HV - LCR - Hydrofluoric Acid.png","x":369,"y":-474,"width":400,"height":342},
+		{"id":"5d335b97380604f3","type":"file","file":"x/Images/MV - E - Bastnasite Electrolysis - Flourine.png","x":-60,"y":-474,"width":400,"height":308},
+		{"id":"84b8ece049ee1c27","type":"file","file":"x/Images/LV - LCR - Methane.png","x":-60,"y":-860,"width":400,"height":338},
+		{"id":"0d9dc9ec38bad641","x":369,"y":-474,"width":400,"height":340,"type":"file","file":"x/Images/Pasted image 20261229101044.png"}
 	],
 	"edges":[]
 }
