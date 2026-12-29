@@ -13,7 +13,7 @@
 		{"id":"7fe9db96eef9d97f","type":"file","file":"x/Images/LV - LCR - Iron III Chloride.png","x":-964,"y":766,"width":400,"height":342},
 		{"id":"8c8f4797dc3d3dc3","type":"file","file":"x/Images/LV - LCR - Hydrochloric Acid.png","x":-1380,"y":766,"width":400,"height":342},
 		{"id":"e2f2283e0f767300","type":"file","file":"x/Images/LV - LCR - Hydrogen Sulphide.png","x":-1380,"y":1140,"width":400,"height":342},
-		{"id":"ea730f33ca8c550f","x":-964,"y":1140,"width":400,"height":341,"type":"file","file":"x/Images/LV - LCR - Sulfuric Acid.png"}
+		{"id":"ea730f33ca8c550f","type":"file","file":"x/Images/LV - LCR - Sulfuric Acid.png","x":-964,"y":1140,"width":400,"height":341}
 	],
 	"edges":[]
 }
