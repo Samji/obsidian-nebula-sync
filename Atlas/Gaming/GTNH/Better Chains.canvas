@@ -1,20 +1,11 @@
 {
 	"nodes":[
 		{"id":"bd9730bac600cda0","type":"group","x":-1140,"y":-120,"width":860,"height":759,"label":"Ilmenite to Rutile Dust"},
-		{"id":"87cda450812c4474","type":"file","file":"x/Images/HV - LCR - TitaniumTetraChloride Recipe.png","x":-100,"y":-22,"width":400,"height":343},
-		{"id":"2b2b5d04ed03940d","type":"file","file":"x/Images/MV - E - Carbon Monoxide Electrolysis.png","x":320,"y":-20,"width":400,"height":341},
-		{"id":"70209eb578840fcb","type":"file","file":"x/Images/HV - EBF - Hot Titanium Ingot.png","x":-100,"y":360,"width":400,"height":367},
-		{"id":"e54586518b04ecd7","type":"file","file":"x/Images/HV - VCF - Titanium Ingot.png","x":-100,"y":760,"width":400,"height":342},
-		{"id":"afa4b6bdcd092158","type":"file","file":"x/Images/HV - LCR - Magnesium Chloride Processing.png","x":320,"y":385,"width":400,"height":342},
-		{"id":"86c231c80f43dd05","type":"file","file":"x/Images/LV - E - Salt Electrolysis.png","x":740,"y":385,"width":400,"height":342},
-		{"id":"38357fef92b700ed","type":"text","text":"4 x CL = 8 x salt = 4 x CL\n2 Carbon Dust = 2 x Monoxide = 2 x Carbon Dust\n2 x Magnesium Dust = 6 Magnesium Chloride Dust = 2 x Magnesium Dust\n4 x Lithium Dust = 8 x Salt = 4 x Lithium Dust","x":320,"y":760,"width":820,"height":280},
 		{"id":"7fe9db96eef9d97f","type":"file","file":"x/Images/LV - LCR - Iron III Chloride.png","x":-964,"y":766,"width":400,"height":342},
 		{"id":"8c8f4797dc3d3dc3","type":"file","file":"x/Images/LV - LCR - Hydrochloric Acid.png","x":-1380,"y":766,"width":400,"height":342},
 		{"id":"e2f2283e0f767300","type":"file","file":"x/Images/LV - LCR - Hydrogen Sulphide.png","x":-1380,"y":1140,"width":400,"height":342},
 		{"id":"ea730f33ca8c550f","type":"file","file":"x/Images/LV - LCR - Sulfuric Acid.png","x":-964,"y":1140,"width":400,"height":341},
 		{"id":"a26d850a468952db","type":"file","file":"x/Images/EV - CB - Crushed Ilmenite to Rutile Dust.png","x":-1120,"y":-99,"width":400,"height":340},
-		{"id":"e87d87d235de6dc3","type":"file","file":"x/Images/MV - C - Ilmenite slag Dust Reprocessing (Tantalum Manganese Nobium).png","x":-700,"y":-100,"width":400,"height":341},
-		{"id":"8fd9dd0eb25c2057","type":"file","file":"x/Images/LV - E - Green Vitriol Water to Sulfuric Acid.png","x":-700,"y":280,"width":400,"height":339},
 		{"id":"931a9775181f6ecb","type":"file","file":"x/Images/MV - LCR - Tetrafluoroethylene.png","x":369,"y":-860,"width":400,"height":338},
 		{"id":"0d9dc9ec38bad641","type":"file","file":"x/Images/LV - LCR - Chloroform.png","x":1480,"y":-720,"width":400,"height":340},
 		{"id":"95acc4a9ca1466cf","type":"file","file":"x/Images/LV - LCR - Molten PTFE.png","x":800,"y":-860,"width":400,"height":342},
@@ -22,7 +13,16 @@
 		{"id":"84b8ece049ee1c27","type":"file","file":"x/Images/LV - LCR - Methane.png","x":369,"y":-480,"width":400,"height":338},
 		{"id":"9de93e3498a2005e","type":"file","file":"x/Images/LV - E - HCL Electrolysis.png","x":369,"y":-1240,"width":400,"height":340},
 		{"id":"1e298e10b1f05d54","type":"file","file":"x/Images/LV - LCR - Hydrofluoric Acid.png","x":-60,"y":-863,"width":400,"height":341},
-		{"id":"862d924db329b78f","x":800,"y":-480,"width":400,"height":338,"type":"text","text":"72 x Flourine -> 27000L moltem PTFE\n72,000 x Hydrogen\n216 HCL -> 216 CL + 216,000 Hydrogen\n36 Methane = 36 Carbon + 144,000L Hydrogen\n\nHydrogen perfect loop\nChlorine perfect Loop\n\n72,000 Flourine (216 Bastnasite Ore / 3 stacks + 24 )\n72,000 + 144,000 = 216,000 Hydrogen\n216,000 Chlorine\n36 Carbon Dust\n125,000 Oxygen?"}
+		{"id":"862d924db329b78f","type":"text","text":"72 x Flourine -> 27000L moltem PTFE\n72,000 x Hydrogen\n216 HCL -> 216 CL + 216,000 Hydrogen\n36 Methane = 36 Carbon + 144,000L Hydrogen\n\nHydrogen perfect loop\nChlorine perfect Loop\n\n72,000 Flourine (216 Bastnasite Ore / 3 stacks + 24 )\n72,000 + 144,000 = 216,000 Hydrogen\n216,000 Chlorine\n36 Carbon Dust\n125,000 Oxygen?","x":800,"y":-480,"width":400,"height":338},
+		{"id":"87cda450812c4474","type":"file","file":"x/Images/HV - LCR - TitaniumTetraChloride Recipe.png","x":-100,"y":-22,"width":400,"height":343},
+		{"id":"2b2b5d04ed03940d","type":"file","file":"x/Images/MV - E - Carbon Monoxide Electrolysis.png","x":320,"y":-20,"width":400,"height":341},
+		{"id":"70209eb578840fcb","type":"file","file":"x/Images/HV - EBF - Hot Titanium Ingot.png","x":-100,"y":360,"width":400,"height":367},
+		{"id":"e54586518b04ecd7","type":"file","file":"x/Images/HV - VCF - Titanium Ingot.png","x":-100,"y":760,"width":400,"height":342},
+		{"id":"afa4b6bdcd092158","type":"file","file":"x/Images/HV - LCR - Magnesium Chloride Processing.png","x":320,"y":385,"width":400,"height":342},
+		{"id":"86c231c80f43dd05","type":"file","file":"x/Images/LV - E - Salt Electrolysis.png","x":740,"y":385,"width":400,"height":342},
+		{"id":"38357fef92b700ed","type":"text","text":"4 x CL = 8 x salt = 4 x CL\n2 Carbon Dust = 2 x Monoxide = 2 x Carbon Dust\n2 x Magnesium Dust = 6 Magnesium Chloride Dust = 2 x Magnesium Dust\n4 x Lithium Dust = 8 x Salt = 4 x Lithium Dust","x":320,"y":760,"width":820,"height":280},
+		{"id":"e87d87d235de6dc3","type":"file","file":"x/Images/MV - C - Ilmenite slag Dust Reprocessing (Tantalum Manganese Nobium).png","x":-700,"y":-100,"width":400,"height":341},
+		{"id":"8fd9dd0eb25c2057","type":"file","file":"x/Images/LV - E - Green Vitriol Water to Sulfuric Acid.png","x":-700,"y":280,"width":400,"height":339}
 	],
 	"edges":[
 		{"id":"d5155ac866b8f7d4","fromNode":"931a9775181f6ecb","fromSide":"right","toNode":"95acc4a9ca1466cf","toSide":"left"},
